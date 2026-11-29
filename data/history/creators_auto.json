@@ -250,14 +250,15 @@
   "verified": false
  },
  "almu_yousef": {
+  "apify_feed": "2026-11-29",
   "business": false,
   "checked": "2026-11-28",
   "first_seen": "2026-11-28",
   "followers": 27631,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 9,
+  "repo_reels": 6,
+  "seen": 9,
   "verified": false
  },
  "alpha_tek_sl": {
@@ -298,6 +299,11 @@
   "repo_reels": 0,
   "seen": 7,
   "verified": true
+ },
+ "andrea.cybersecurity": {
+  "first_seen": "2026-11-29",
+  "followers": null,
+  "seen": 1
  },
  "andycufari": {
   "business": false,
@@ -456,24 +462,26 @@
   "verified": true
  },
  "baroi.ai": {
+  "apify_feed": "2026-11-29",
   "business": false,
   "checked": "2026-10-31",
   "first_seen": "2026-10-24",
   "followers": 7277,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 9,
+  "repo_reels": 3,
+  "seen": 9,
   "verified": false
  },
  "baroobi.inc": {
+  "apify_feed": "2026-11-29",
   "business": false,
   "checked": "2026-11-01",
   "followers": 46146,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "baskaranbuilds.tamil": {
@@ -862,6 +870,11 @@
   "repo_reels": 1,
   "seen": 15,
   "verified": true
+ },
+ "elbecariodemurphy.ia": {
+  "first_seen": "2026-11-29",
+  "followers": null,
+  "seen": 1
  },
  "emmanuelsamms": {
   "business": false,
@@ -1390,6 +1403,11 @@
   "seen": 1,
   "verified": false
  },
+ "luatech.ia": {
+  "first_seen": "2026-11-29",
+  "followers": null,
+  "seen": 1
+ },
  "madetoscale2026": {
   "first_seen": "2026-10-27",
   "followers": null,
@@ -1797,6 +1815,11 @@
   "followers": null,
   "seen": 1
  },
+ "prompteafacil": {
+  "first_seen": "2026-11-29",
+  "followers": null,
+  "seen": 1
+ },
  "qendresahhoti": {
   "business": true,
   "checked": "2026-11-02",
@@ -2192,6 +2215,11 @@
   "seen": 1,
   "verified": true
  },
+ "soymauroads": {
+  "first_seen": "2026-11-29",
+  "followers": null,
+  "seen": 1
+ },
  "spark_tech_dose": {
   "business": false,
   "checked": "2026-11-08",
@@ -2559,6 +2587,17 @@
   "probe": "pending",
   "via": "yournishaant"
  },
+ "umertells": {
+  "business": false,
+  "checked": "2026-11-29",
+  "first_seen": "2026-11-29",
+  "followers": 14146,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "upcodestudios": {
   "business": true,
   "checked": "2026-11-12",
@@ -2611,6 +2650,11 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": true
+ },
+ "veltex_digital": {
+  "first_seen": "2026-11-29",
+  "followers": null,
+  "seen": 1
  },
  "vibe_arc__": {
   "business": false,
