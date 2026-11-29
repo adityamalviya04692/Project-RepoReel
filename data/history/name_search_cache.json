@@ -4,6 +4,10 @@
 "stars": 1
 },
 "1-billion-byte": null,
+"1-click": {
+"full_name": "nolanaatama/sd-1click-colab",
+"stars": 1077
+},
 "1-flash": {
 "full_name": "dibingfa/flash-linux0.11-talk",
 "stars": 22670
@@ -39,6 +43,10 @@
 "20-25": {
 "full_name": "DmitryRyumin/ICCV-2023-25-Papers",
 "stars": 973
+},
+"20-second": {
+"full_name": "PacktPublishing/Game-Development-Patterns-with-Unity-2021-Second-Edition",
+"stars": 200
 },
 "200-a-month": {
 "full_name": "1379388971/aid_2009_month02",
@@ -716,6 +724,10 @@
 "full_name": "hamzafarooq/building-llm-applications-from-scratch",
 "stars": 2391
 },
+"app-level": {
+"full_name": "ioticos/ioticos_god_level_app",
+"stars": 149
+},
 "appdesign": {
 "full_name": "wdther/APPdesignerPractice",
 "stars": 50
@@ -980,6 +992,10 @@
 "stars": 32
 },
 "burnstubbornfat": null,
+"business": {
+"full_name": "easychen/one-person-businesses-methodology",
+"stars": 8397
+},
 "businessautomation": {
 "full_name": "redhat-cop/businessautomation-cop",
 "stars": 62
@@ -1152,6 +1168,10 @@
 "full_name": "aiindonesiaart/cinematicvideo-promptgenerator",
 "stars": 0
 },
+"claud": {
+"full_name": "anthropics/claude-code",
+"stars": 157461
+},
 "claude-style": {
 "full_name": "Nwflower/dsh-claude-style",
 "stars": 736
@@ -1191,6 +1211,10 @@
 "claudeultra": {
 "full_name": "miao1114/K5-L3B-DAY10-ClaudeUltraX20-PoCtoPilotGate1",
 "stars": 0
+},
+"clawdbot": {
+"full_name": "m1heng/clawdbot-feishu",
+"stars": 4216
 },
 "clerkauth": {
 "full_name": "umairjameel321/clerkauthv5nextjs",
@@ -1589,6 +1613,14 @@
 "full_name": "ArcticEnrichmentCenter/DFCD-cyberdeck-files",
 "stars": 772
 },
+"cyberdefense": {
+"full_name": "Orange-Cyberdefense/GOAD",
+"stars": 8681
+},
+"cyberinvestigation": {
+"full_name": "umars1221/cyberinvestigationtool",
+"stars": 0
+},
 "cyberlearning": {
 "full_name": "sakimai/Cyberlearning",
 "stars": 1
@@ -1617,6 +1649,10 @@
 "d-tier": {
 "full_name": "microsoft/ActiveDirectoryTierModel",
 "stars": 416
+},
+"d4vinci": {
+"full_name": "D4Vinci/Scrapling",
+"stars": 106963
 },
 "dadbodtofitbod": null,
 "dark": {
@@ -1756,6 +1792,10 @@
 },
 "dehradunstudents": null,
 "delhicolleges": null,
+"delve": {
+"full_name": "go-delve/delve",
+"stars": 24990
+},
 "deny": {
 "full_name": "EmbarkStudios/cargo-deny",
 "stars": 2472
@@ -1898,6 +1938,14 @@
 "digitalcreator": {
 "full_name": "DigitalCreator/Psychof4th",
 "stars": 1
+},
+"digitalforensics": {
+"full_name": "davidhowell-tx/PS-DigitalForensics",
+"stars": 56
+},
+"digitalinvestigation": {
+"full_name": "Dooris07/DigitalInvestigation",
+"stars": 0
 },
 "digitaltools": {
 "full_name": "DigitalTools/nltk-book",
@@ -2217,6 +2265,10 @@
 "stars": 1
 },
 "followforfollowback": null,
+"forensicinvestigation": {
+"full_name": "RohithS001/ForensicInvestigation",
+"stars": 0
+},
 "form-filling": {
 "full_name": "1lck/AI-Resume-Form-Filling-Assistant",
 "stars": 226
@@ -2932,6 +2984,10 @@
 "full_name": "clemera/helm-ido-like-guide",
 "stars": 95
 },
+"idm": {
+"full_name": "WindowsAddict/IDM-Activation-Script",
+"stars": 7654
+},
 "ieee": {
 "full_name": "bastibl/gr-ieee802-11",
 "stars": 920
@@ -2951,6 +3007,10 @@
 "imagineart": {
 "full_name": "mairajfatima/imagineart-checkout-clarity-case-study",
 "stars": 1
+},
+"incidentresponse": {
+"full_name": "disruptops/IncidentResponseGenerator",
+"stars": 43
 },
 "india": {
 "full_name": "covid19india/covid19india.github.io",
@@ -3210,6 +3270,18 @@
 "full_name": "MuhammadMoinFaisal/LargeLanguageModelsProjects",
 "stars": 387
 },
+"latent-spaces": {
+"full_name": "latent-spaces/brag",
+"stars": 22889
+},
+"launchvideo": {
+"full_name": "Leonxlnx/claude-launchvideo",
+"stars": 199
+},
+"lazy": {
+"full_name": "jesseduffield/lazygit",
+"stars": 84165
+},
 "leadgeneration": {
 "full_name": "MagnIeeT/leadGenerationAgentADK",
 "stars": 55
@@ -3301,6 +3373,10 @@
 "legaltech": {
 "full_name": "Vaquill-AI/awesome-legaltech",
 "stars": 261
+},
+"leverage": {
+"full_name": "Filip-Podstavec/claude-leverage",
+"stars": 69
 },
 "libreoffice": {
 "full_name": "LibreOffice/core",
@@ -3666,6 +3742,10 @@
 "full_name": "somigupta/MNITJaipurTrainingSom",
 "stars": 0
 },
+"mobileforensics": {
+"full_name": "partlowjoe/Mobileforensics",
+"stars": 29
+},
 "mockinterviewapp": {
 "full_name": "prernakumar/MockInterviewApp",
 "stars": 0
@@ -3750,6 +3830,10 @@
 "multi-ai": {
 "full_name": "techjarves/Uncensored-Local-AI-Multiplatform",
 "stars": 1517
+},
+"multi-connection": {
+"full_name": "opencomputeproject/OCP-Multipath-Reliable-Connection",
+"stars": 34
 },
 "multi-step": {
 "full_name": "Marcosfitzsimons/multi-step-form",
@@ -4381,6 +4465,10 @@
 "full_name": "yoloshii/privacy-first-network",
 "stars": 62
 },
+"privacyfirst": {
+"full_name": "Namitjain07/PrivacyFirst-Android-Native",
+"stars": 4
+},
 "privateai": {
 "full_name": "privateai/deid-examples",
 "stars": 92
@@ -4517,6 +4605,10 @@
 "stars": 1755
 },
 "punjabuniversities": null,
+"pymobiledevice3": {
+"full_name": "doronz88/pymobiledevice3",
+"stars": 3113
+},
 "pyspark": {
 "full_name": "AlexIoannides/pyspark-example-project",
 "stars": 2122
@@ -5154,6 +5246,10 @@
 "full_name": "fastapi/full-stack-fastapi-template",
 "stars": 46134
 },
+"stage": {
+"full_name": "browserbase/stagehand",
+"stars": 26179
+},
 "startup": {
 "full_name": "ZachGoldberg/Startup-CTO-Handbook",
 "stars": 14218
@@ -5478,6 +5574,10 @@
 "full_name": "ThreatHuntingProject/ThreatHunting",
 "stars": 1899
 },
+"three-part": {
+"full_name": "dgreenheck/threejs-particle-fluids",
+"stars": 357
+},
 "threejs": {
 "full_name": "img2threejs/img2threejs",
 "stars": 21991
@@ -5565,6 +5665,10 @@
 "full_name": "visualbruno/ComfyUI-Trellis2",
 "stars": 882
 },
+"trend": {
+"full_name": "sansan0/TrendRadar",
+"stars": 63948
+},
 "trendingnow": {
 "full_name": "nQaze/TrendingNow",
 "stars": 4
@@ -5580,6 +5684,10 @@
 "tubeguruji": {
 "full_name": "mdshorif-islam/TubeGuruji",
 "stars": 0
+},
+"tutor": {
+"full_name": "HKUDS/DeepTutor",
+"stars": 64166
 },
 "tv-style": {
 "full_name": "eTakazawa/stylegan-wasm-with-tvm",
@@ -5886,6 +5994,10 @@
 "full_name": "WebAssembly/design",
 "stars": 11631
 },
+"webautomation": {
+"full_name": "hiromia006/webAutomationWithSelenium",
+"stars": 42
+},
 "webcam": {
 "full_name": "ngxson/smolvlm-realtime-webcam",
 "stars": 5600
@@ -6005,6 +6117,10 @@
 "windowslinux": {
 "full_name": "karthik558/WindowsLinuxConfig",
 "stars": 17
+},
+"windowstools": {
+"full_name": "antatura/WindowsTools",
+"stars": 54
 },
 "wisperflow": {
 "full_name": "ydvSajal/Not_Wisperflow",
