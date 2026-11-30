@@ -1,20 +1,20 @@
 {
  "last": {
-  "finished": "2026-11-29T12:21:13+00:00",
-  "seconds": 1501.3,
+  "finished": "2026-11-30T14:06:05+00:00",
+  "seconds": 1589.9,
   "stages": [
    {
     "name": "discover \u00b7 GitHub search",
-    "seconds": 310.08,
+    "seconds": 364.98,
     "rows": {
-     "repos": 4252
+     "repos": 4256
     }
    },
    {
     "name": "hn \u00b7 Algolia mentions",
-    "seconds": 71.66,
+    "seconds": 21.37,
     "rows": {
-     "repos_mentioned": 2858
+     "repos_mentioned": 2863
     }
    },
    {
@@ -28,74 +28,74 @@
    },
    {
     "name": "reels \u00b7 discover on Instagram",
-    "seconds": 92.83,
+    "seconds": 52.78,
     "rows": {
-     "fetched": 39,
-     "history": 574,
-     "creators_seen": 320
+     "fetched": 51,
+     "history": 586,
+     "creators_seen": 329
     }
    },
    {
     "name": "enrich \u00b7 GitHub GraphQL",
-    "seconds": 763.87,
+    "seconds": 842.39,
     "rows": {
-     "repos": 4387,
-     "from_hn_or_reels": 139
+     "repos": 4394,
+     "from_hn_or_reels": 142
     }
    },
    {
     "name": "silver \u00b7 DuckDB transforms",
-    "seconds": 0.5,
+    "seconds": 0.42,
     "rows": {
-     "repos": 4386,
-     "snapshots": 160283,
-     "snapshot_days": 37
+     "repos": 4393,
+     "snapshots": 164676,
+     "snapshot_days": 38
     }
    },
    {
     "name": "embed \u00b7 all-MiniLM-L6-v2",
-    "seconds": 128.58,
+    "seconds": 162.65,
     "rows": {
-     "vectors": 4386,
+     "vectors": 4393,
      "dims": 384
     }
    },
    {
     "name": "match \u00b7 reels \u2192 repos",
-    "seconds": 76.48,
+    "seconds": 73.55,
     "rows": {
-     "reels": 574,
-     "matched": 130,
+     "reels": 586,
+     "matched": 135,
      "review_queue": 0
     }
    },
    {
     "name": "extend \u00b7 repos found in reels",
-    "seconds": 3.39,
+    "seconds": 4.16,
     "rows": {
-     "added": 13
+     "added": 16
     }
    },
    {
     "name": "creators \u00b7 discover & vet",
-    "seconds": 7.53,
+    "seconds": 15.71,
     "rows": {
-     "creators": 208,
-     "followers_filled": 1
+     "creators": 210,
+     "followers_filled": 2
     }
    },
    {
     "name": "score \u00b7 health, momentum, trust",
-    "seconds": 1.17,
+    "seconds": 0.99,
     "rows": {
-     "repos": 4399,
-     "creators": 208,
-     "eligible_creators": 9
+     "repos": 4409,
+     "creators": 210,
+     "eligible_creators": 8
     }
    },
    {
     "name": "quality \u00b7 checks",
-    "seconds": 0.02,
+    "seconds": 0.01,
     "rows": {
      "passed": 9,
      "warnings": 1,
@@ -104,7 +104,7 @@
    },
    {
     "name": "eval \u00b7 golden queries",
-    "seconds": 0.9,
+    "seconds": 0.95,
     "rows": {
      "queries": 12,
      "hit1": 0.417,
@@ -114,10 +114,10 @@
    },
    {
     "name": "gold \u00b7 publish site data",
-    "seconds": 18.25,
+    "seconds": 21.76,
     "rows": {
      "files": 7,
-     "repos": 4399
+     "repos": 4409
     }
    }
   ],
@@ -125,7 +125,7 @@
    {
     "name": "catalog not empty",
     "status": "pass",
-    "detail": "4399 repositories"
+    "detail": "4409 repositories"
    },
    {
     "name": "unique repositories",
@@ -145,17 +145,17 @@
    {
     "name": "embeddings aligned",
     "status": "pass",
-    "detail": "4399 vectors for 4399 repos"
+    "detail": "4409 vectors for 4409 repos"
    },
    {
     "name": "catalog size stable",
     "status": "pass",
-    "detail": "4402 \u2192 4399 (-0%)"
+    "detail": "4399 \u2192 4409 (+0%)"
    },
    {
     "name": "reels reference known creators",
     "status": "pass",
-    "detail": "574 reels, 208 creators"
+    "detail": "586 reels, 210 creators"
    },
    {
     "name": "reels reference known repositories",
@@ -165,7 +165,7 @@
    {
     "name": "every reel matched to a repo",
     "status": "warn",
-    "detail": "464 unmatched (see review queue)"
+    "detail": "471 unmatched (see review queue)"
    },
    {
     "name": "plausible star velocity",
@@ -283,9 +283,9 @@
      ],
      "first_hit": null,
      "top3": [
+      "jamiepine/voicebox",
       "debpalash/voicestudio",
-      "cjpais/handy",
-      "jamiepine/voicebox"
+      "cjpais/handy"
      ]
     },
     {
@@ -350,16 +350,10 @@
     }
    ]
   },
-  "catalog": 4399,
-  "snapshot_days": 37
+  "catalog": 4409,
+  "snapshot_days": 38
  },
  "history": [
-  {
-   "finished": "2026-10-30T10:26:51+00:00",
-   "seconds": 1581.9,
-   "catalog": 4331,
-   "failed": 0
-  },
   {
    "finished": "2026-10-31T10:00:12+00:00",
    "seconds": 1245.8,
@@ -532,6 +526,12 @@
    "finished": "2026-11-29T12:21:13+00:00",
    "seconds": 1501.3,
    "catalog": 4399,
+   "failed": 0
+  },
+  {
+   "finished": "2026-11-30T14:06:05+00:00",
+   "seconds": 1589.9,
+   "catalog": 4409,
    "failed": 0
   }
  ]

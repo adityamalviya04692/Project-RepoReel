@@ -72,7 +72,7 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 6,
+  "seen": 7,
   "verified": false
  },
  "adilet.mrkt": {
@@ -144,6 +144,11 @@
   "seen": 9,
   "verified": true
  },
+ "ai.zygis": {
+  "first_seen": "2026-11-30",
+  "followers": null,
+  "seen": 1
+ },
  "ai_afterhoursss": {
   "apify_feed": "2026-11-25",
   "business": false,
@@ -165,6 +170,17 @@
   "first_seen": "2026-10-23",
   "kept": 0,
   "seen": 1
+ },
+ "aiminutes1": {
+  "business": false,
+  "checked": "2026-11-30",
+  "first_seen": "2026-11-30",
+  "followers": 2105,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
  },
  "aiseedhibaat": {
   "first_seen": "2026-11-10",
@@ -381,6 +397,11 @@
   "seen": 10,
   "verified": false
  },
+ "automance_": {
+  "first_seen": "2026-11-30",
+  "followers": null,
+  "seen": 1
+ },
  "automation.normie": {
   "apify_feed": "2026-11-26",
   "business": false,
@@ -485,16 +506,18 @@
   "verified": true
  },
  "baskaranbuilds.tamil": {
+  "apify_feed": "2026-11-30",
   "business": false,
   "checked": "2026-11-05",
   "followers": 18670,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 4,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "bennett.spooner": {
+  "apify_feed": "2026-11-30",
   "business": false,
   "checked": "2026-11-03",
   "first_seen": "2026-10-24",
@@ -502,28 +525,30 @@
   "followers_source": "apify",
   "kept": 8,
   "repo_reels": 0,
-  "seen": 8,
+  "seen": 15,
   "verified": true
  },
  "billy.coder": {
+  "apify_feed": "2026-11-30",
   "business": false,
   "checked": "2026-11-03",
   "followers": 8016,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 4,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "botsgone.wild": {
+  "apify_feed": "2026-11-30",
   "business": false,
   "checked": "2026-11-15",
   "first_seen": "2026-11-15",
   "followers": 1633,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 5,
+  "repo_reels": 5,
+  "seen": 9,
   "verified": true
  },
  "brokerfull1": {
@@ -745,6 +770,11 @@
  "daily_lyyf": {
   "first_seen": "2026-10-23",
   "kept": 0,
+  "seen": 1
+ },
+ "damirvibecode": {
+  "first_seen": "2026-11-30",
+  "followers": null,
   "seen": 1
  },
  "daniel.cross.ai": {
@@ -975,6 +1005,11 @@
   "followers": null,
   "seen": 1
  },
+ "gtvardovsky": {
+  "first_seen": "2026-11-30",
+  "followers": null,
+  "seen": 1
+ },
  "guipaulinooo": {
   "business": false,
   "checked": "2026-10-27",
@@ -1092,6 +1127,17 @@
   "first_seen": "2026-11-07",
   "followers": null,
   "seen": 1
+ },
+ "hyugalabs": {
+  "business": false,
+  "checked": "2026-11-30",
+  "first_seen": "2026-11-30",
+  "followers": 1161,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
  },
  "igao.ia": {
   "first_seen": "2026-10-28",
@@ -1323,7 +1369,7 @@
  "leoerdman.ai": {
   "first_seen": "2026-11-08",
   "followers": null,
-  "seen": 1
+  "seen": 2
  },
  "leonyxai": {
   "business": true,
@@ -1633,7 +1679,7 @@
   "followers_source": "apify",
   "kept": 23,
   "repo_reels": 9,
-  "seen": 23,
+  "seen": 24,
   "verified": true
  },
  "nirmalrathaur.ai": {
@@ -1833,6 +1879,11 @@
  },
  "r.lovakumar": {
   "first_seen": "2026-11-23",
+  "followers": null,
+  "seen": 1
+ },
+ "rabotaet.samo": {
+  "first_seen": "2026-11-30",
   "followers": null,
   "seen": 1
  },
@@ -2550,6 +2601,11 @@
   "seen": 1,
   "verified": true
  },
+ "tony.shev.ai": {
+  "first_seen": "2026-11-30",
+  "followers": null,
+  "seen": 1
+ },
  "totaledvann": {
   "business": false,
   "checked": "2026-11-11",
@@ -2682,6 +2738,11 @@
   "followers": null,
   "probe": "pending",
   "via": "vibe_arc__"
+ },
+ "vladimir_sukhov_": {
+  "first_seen": "2026-11-30",
+  "followers": null,
+  "seen": 1
  },
  "wassimyounes_": {
   "business": false,

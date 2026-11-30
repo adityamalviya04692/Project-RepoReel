@@ -5,44 +5,44 @@
   "graph_hashtags": "not configured",
   "topics": [
    {
-    "q": "opensourcetools",
+    "q": "opensource",
     "kind": "hashtag",
     "reels": 11,
     "kept": 1
    },
    {
-    "q": "github",
+    "q": "claudecode",
     "kind": "hashtag",
     "reels": 11,
-    "kept": 0
+    "kept": 1
    }
   ],
-  "fetched": 39,
-  "kept": 19,
+  "fetched": 51,
+  "kept": 12,
   "rejected": {
-   "not_english": 6,
-   "off_topic": 6
+   "not_english": 7,
+   "off_topic": 24
   },
   "feeds": {
    "graph": 0,
-   "apify": 3
+   "apify": 4
   },
-  "ocr": 18,
+  "ocr": 28,
   "budget": {
-   "used": 0.8850825289572268,
+   "used": 1.0292899360490302,
    "plan_cap": 5.0,
    "resets": "2026-12-22T23:59:59.999Z"
   },
-  "allowance": 53,
-  "repo_creators": 203,
-  "creators_seen": 320,
+  "allowance": 54,
+  "repo_creators": 205,
+  "creators_seen": 329,
   "history_pages": 0,
   "pauses": 0,
   "backfilled_creators": 0,
   "candidates": 0,
   "boost_usd": 0.0
  },
- "history_reels": 574,
- "shown_reels": 574,
- "matched_reels": 110
+ "history_reels": 586,
+ "shown_reels": 585,
+ "matched_reels": 114
 }
