@@ -87,6 +87,17 @@
   "seen": 3,
   "verified": false
  },
+ "adrienbeyk": {
+  "business": false,
+  "checked": "2026-12-01",
+  "first_seen": "2026-12-01",
+  "followers": 11859,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
+ },
  "agilesingh.ai": {
   "apify_feed": "2026-10-29",
   "business": false,
@@ -172,14 +183,15 @@
   "seen": 1
  },
  "aiminutes1": {
+  "apify_feed": "2026-12-01",
   "business": false,
   "checked": "2026-11-30",
   "first_seen": "2026-11-30",
   "followers": 2105,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 2,
+  "repo_reels": 2,
+  "seen": 8,
   "verified": false
  },
  "aiseedhibaat": {
@@ -516,6 +528,17 @@
   "seen": 9,
   "verified": true
  },
+ "benkimball.ai": {
+  "business": false,
+  "checked": "2026-12-01",
+  "first_seen": "2026-12-01",
+  "followers": 57786,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
+ },
  "bennett.spooner": {
   "apify_feed": "2026-11-30",
   "business": false,
@@ -567,35 +590,38 @@
   "seen": 1
  },
  "buildwithai.club": {
+  "apify_feed": "2026-12-01",
   "business": false,
   "checked": "2026-10-25",
   "followers": 43703,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 5,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "buildwithneej": {
+  "apify_feed": "2026-12-01",
   "business": false,
   "checked": "2026-10-24",
   "first_seen": "2026-10-24",
   "followers": 19803,
   "followers_source": "apify",
-  "kept": 20,
-  "repo_reels": 6,
-  "seen": 20,
+  "kept": 24,
+  "repo_reels": 4,
+  "seen": 28,
   "verified": true
  },
  "buildwithomkar": {
+  "apify_feed": "2026-12-01",
   "business": false,
   "checked": "2026-10-25",
   "first_seen": "2026-10-24",
   "followers": 11636,
   "followers_source": "apify",
-  "kept": 13,
-  "repo_reels": 2,
-  "seen": 13,
+  "kept": 16,
+  "repo_reels": 3,
+  "seen": 20,
   "verified": true
  },
  "builtbyprajwal": {
@@ -1074,6 +1100,17 @@
   "seen": 1,
   "verified": false
  },
+ "hayderdotdev": {
+  "business": false,
+  "checked": "2026-12-01",
+  "first_seen": "2026-12-01",
+  "followers": 6462,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "heysansser": {
   "business": true,
   "checked": "2026-10-30",
@@ -1179,6 +1216,17 @@
   "checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "followers": 33540,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
+ "it_munch": {
+  "business": true,
+  "checked": "2026-12-01",
+  "first_seen": "2026-12-01",
+  "followers": 6958,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
@@ -1682,6 +1730,17 @@
   "seen": 24,
   "verified": true
  },
+ "nicksadler.io": {
+  "business": false,
+  "checked": "2026-12-01",
+  "first_seen": "2026-12-01",
+  "followers": 135513,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
+ },
  "nirmalrathaur.ai": {
   "business": false,
   "checked": "2026-10-26",
@@ -1823,6 +1882,17 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": false
+ },
+ "pragmaticcoder.ai": {
+  "business": false,
+  "checked": "2026-12-01",
+  "first_seen": "2026-12-01",
+  "followers": 23161,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": true
  },
  "pranathi.rai": {
   "business": false,
@@ -2262,7 +2332,7 @@
   "followers": 1338,
   "followers_source": "apify",
   "kept": 1,
-  "repo_reels": 0,
+  "repo_reels": 1,
   "seen": 1,
   "verified": true
  },
@@ -2320,6 +2390,17 @@
   "first_seen": "2026-11-08",
   "followers": null,
   "seen": 2
+ },
+ "supermoderno.tv": {
+  "business": true,
+  "checked": "2026-12-01",
+  "first_seen": "2026-12-01",
+  "followers": 30164,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
  },
  "swerikcodes": {
   "business": false,
@@ -2596,9 +2677,9 @@
   "first_seen": "2026-10-30",
   "followers": 4823,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 2,
   "verified": true
  },
  "tony.shev.ai": {
