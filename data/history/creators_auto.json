@@ -88,14 +88,15 @@
   "verified": false
  },
  "adrienbeyk": {
+  "apify_feed": "2026-12-03",
   "business": false,
   "checked": "2026-12-01",
   "first_seen": "2026-12-01",
   "followers": 11859,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 7,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 8,
   "verified": true
  },
  "agilesingh.ai": {
@@ -529,14 +530,15 @@
   "verified": true
  },
  "benkimball.ai": {
+  "apify_feed": "2026-12-03",
   "business": false,
   "checked": "2026-12-01",
   "first_seen": "2026-12-01",
   "followers": 57786,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "bennett.spooner": {
@@ -625,6 +627,7 @@
   "verified": true
  },
  "builtbyprajwal": {
+  "apify_feed": "2026-12-03",
   "business": false,
   "checked": "2026-11-08",
   "first_seen": "2026-10-24",
@@ -641,23 +644,25 @@
   "seen": 1
  },
  "canwebuildthis": {
+  "apify_feed": "2026-12-03",
   "business": false,
   "checked": "2026-10-28",
   "followers": 58902,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "carter.keel.me": {
+  "apify_feed": "2026-12-03",
   "business": false,
   "checked": "2026-11-11",
   "followers": 9286,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "carterperez.dev": {
@@ -752,9 +757,9 @@
   "checked": "2026-10-25",
   "followers": 50170,
   "followers_source": "apify",
-  "kept": 4,
+  "kept": 5,
   "repo_reels": 1,
-  "seen": 4,
+  "seen": 5,
   "verified": false
  },
  "cursorhub": {
@@ -1725,9 +1730,9 @@
   "first_seen": "2026-10-24",
   "followers": 716610,
   "followers_source": "apify",
-  "kept": 23,
+  "kept": 24,
   "repo_reels": 9,
-  "seen": 24,
+  "seen": 25,
   "verified": true
  },
  "nicksadler.io": {
@@ -1942,9 +1947,9 @@
   "first_seen": "2026-11-02",
   "followers": 16260,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 2,
+  "seen": 3,
   "verified": true
  },
  "r.lovakumar": {
@@ -2608,9 +2613,9 @@
   "first_seen": "2026-10-23",
   "followers": 224421,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 2,
+  "seen": 3,
   "verified": true
  },
  "theromanknox": {

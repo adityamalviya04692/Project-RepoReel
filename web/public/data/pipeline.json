@@ -1,20 +1,20 @@
 {
  "last": {
-  "finished": "2026-12-01T21:33:38+00:00",
-  "seconds": 1838.2,
+  "finished": "2026-12-03T02:41:00+00:00",
+  "seconds": 1513.4,
   "stages": [
    {
     "name": "discover \u00b7 GitHub search",
-    "seconds": 377.23,
+    "seconds": 367.43,
     "rows": {
-     "repos": 4262
+     "repos": 4260
     }
    },
    {
     "name": "hn \u00b7 Algolia mentions",
-    "seconds": 20.91,
+    "seconds": 21.68,
     "rows": {
-     "repos_mentioned": 2949
+     "repos_mentioned": 2987
     }
    },
    {
@@ -28,74 +28,74 @@
    },
    {
     "name": "reels \u00b7 discover on Instagram",
-    "seconds": 119.8,
+    "seconds": 167.48,
     "rows": {
-     "fetched": 43,
-     "history": 606,
+     "fetched": 50,
+     "history": 618,
      "creators_seen": 336
     }
    },
    {
     "name": "enrich \u00b7 GitHub GraphQL",
-    "seconds": 961.83,
+    "seconds": 747.62,
     "rows": {
-     "repos": 4402,
-     "from_hn_or_reels": 145
+     "repos": 4401,
+     "from_hn_or_reels": 146
     }
    },
    {
     "name": "silver \u00b7 DuckDB transforms",
-    "seconds": 0.49,
+    "seconds": 0.4,
     "rows": {
-     "repos": 4400,
-     "snapshots": 169076,
-     "snapshot_days": 39
+     "repos": 4399,
+     "snapshots": 173475,
+     "snapshot_days": 40
     }
    },
    {
     "name": "embed \u00b7 all-MiniLM-L6-v2",
-    "seconds": 185.03,
+    "seconds": 115.22,
     "rows": {
-     "vectors": 4400,
+     "vectors": 4399,
      "dims": 384
     }
    },
    {
     "name": "match \u00b7 reels \u2192 repos",
-    "seconds": 82.77,
+    "seconds": 43.39,
     "rows": {
-     "reels": 606,
-     "matched": 140,
+     "reels": 618,
+     "matched": 141,
      "review_queue": 0
     }
    },
    {
     "name": "extend \u00b7 repos found in reels",
-    "seconds": 5.19,
+    "seconds": 4.13,
     "rows": {
      "added": 19
     }
    },
    {
     "name": "creators \u00b7 discover & vet",
-    "seconds": 24.25,
+    "seconds": 0.02,
     "rows": {
      "creators": 217,
-     "followers_filled": 7
+     "followers_filled": 0
     }
    },
    {
     "name": "score \u00b7 health, momentum, trust",
-    "seconds": 1.21,
+    "seconds": 0.88,
     "rows": {
-     "repos": 4419,
+     "repos": 4418,
      "creators": 217,
-     "eligible_creators": 8
+     "eligible_creators": 9
     }
    },
    {
     "name": "quality \u00b7 checks",
-    "seconds": 0.01,
+    "seconds": 0.02,
     "rows": {
      "passed": 9,
      "warnings": 1,
@@ -104,20 +104,20 @@
    },
    {
     "name": "eval \u00b7 golden queries",
-    "seconds": 1.51,
+    "seconds": 0.68,
     "rows": {
      "queries": 12,
      "hit1": 0.333,
      "hit3": 0.417,
-     "mrr": 0.391
+     "mrr": 0.401
     }
    },
    {
     "name": "gold \u00b7 publish site data",
-    "seconds": 24.76,
+    "seconds": 17.08,
     "rows": {
      "files": 7,
-     "repos": 4419
+     "repos": 4418
     }
    }
   ],
@@ -125,7 +125,7 @@
    {
     "name": "catalog not empty",
     "status": "pass",
-    "detail": "4419 repositories"
+    "detail": "4418 repositories"
    },
    {
     "name": "unique repositories",
@@ -145,17 +145,17 @@
    {
     "name": "embeddings aligned",
     "status": "pass",
-    "detail": "4419 vectors for 4419 repos"
+    "detail": "4418 vectors for 4418 repos"
    },
    {
     "name": "catalog size stable",
     "status": "pass",
-    "detail": "4409 \u2192 4419 (+0%)"
+    "detail": "4419 \u2192 4418 (-0%)"
    },
    {
     "name": "reels reference known creators",
     "status": "pass",
-    "detail": "606 reels, 217 creators"
+    "detail": "618 reels, 217 creators"
    },
    {
     "name": "reels reference known repositories",
@@ -165,7 +165,7 @@
    {
     "name": "every reel matched to a repo",
     "status": "warn",
-    "detail": "487 unmatched (see review queue)"
+    "detail": "499 unmatched (see review queue)"
    },
    {
     "name": "plausible star velocity",
@@ -177,7 +177,7 @@
    "queries": 12,
    "hit1": 0.333,
    "hit3": 0.417,
-   "mrr": 0.391,
+   "mrr": 0.401,
    "rows": [
     {
      "query": "an AI agent that can use my web browser and click around websites for me",
@@ -284,8 +284,8 @@
      "first_hit": null,
      "top3": [
       "jamiepine/voicebox",
-      "debpalash/voicestudio",
-      "cjpais/handy"
+      "cjpais/handy",
+      "debpalash/voicestudio"
      ]
     },
     {
@@ -297,7 +297,7 @@
       "anthropics/claude-code",
       "sst/opencode"
      ],
-     "first_hit": 9,
+     "first_hit": 8,
      "top3": [
       "cline/cline",
       "qwenlm/qwen-code",
@@ -326,7 +326,7 @@
       "microsoft/autogen",
       "joaomdmoura/crewAI"
      ],
-     "first_hit": null,
+     "first_hit": 10,
      "top3": [
       "mvschwarz/openrig",
       "ashishpatel26/500-ai-agents-projects",
@@ -350,16 +350,10 @@
     }
    ]
   },
-  "catalog": 4419,
-  "snapshot_days": 39
+  "catalog": 4418,
+  "snapshot_days": 40
  },
  "history": [
-  {
-   "finished": "2026-11-01T11:02:05+00:00",
-   "seconds": 2082.6,
-   "catalog": 4340,
-   "failed": 0
-  },
   {
    "finished": "2026-11-02T11:31:51+00:00",
    "seconds": 1548.4,
@@ -532,6 +526,12 @@
    "finished": "2026-12-01T21:33:38+00:00",
    "seconds": 1838.2,
    "catalog": 4419,
+   "failed": 0
+  },
+  {
+   "finished": "2026-12-03T02:41:00+00:00",
+   "seconds": 1513.4,
+   "catalog": 4418,
    "failed": 0
   }
  ]
