@@ -170,6 +170,10 @@
 "full_name": "msitarzewski/agency-agents",
 "stars": 163668
 },
+"agent": {
+"full_name": "NousResearch/hermes-agent",
+"stars": 267830
+},
 "agent-built": {
 "full_name": "amosgyamfi/agent_built_swiftui_apps",
 "stars": 63
@@ -177,6 +181,10 @@
 "agent-friendly": {
 "full_name": "janwilmake/agent-friendly",
 "stars": 33
+},
+"agent-scripts": {
+"full_name": "steipete/agent-scripts",
+"stars": 7581
 },
 "agent-to-agent": {
 "full_name": "NirDiamant/agents-towards-production",
@@ -451,6 +459,14 @@
 "aipentest": {
 "full_name": "SunZhimin2021/AIPentest",
 "stars": 128
+},
+"aipersonality": {
+"full_name": "ParisNeo/PyAIPersonality",
+"stars": 56
+},
+"aiplugins": {
+"full_name": "SharpAI/SharpAIPlugins",
+"stars": 3
 },
 "aiprivacy": {
 "full_name": "JariPesonen/AIPrivacyChecklist",
@@ -2815,6 +2831,10 @@
 "full_name": "xai-org/grok-1",
 "stars": 52223
 },
+"grok-bot": {
+"full_name": "b-nnett/grok-bot-0.18-reconstructed",
+"stars": 3569
+},
 "grokbot": {
 "full_name": "unicodef1wn/grokbot-field-notes",
 "stars": 648
@@ -3113,6 +3133,10 @@
 "full_name": "Instagram/IGListKit",
 "stars": 13076
 },
+"instagramautomation": {
+"full_name": "nang-dev/InstagramAutomation",
+"stars": 62
+},
 "instagramgrowth": {
 "full_name": "LondheShubham153/instagramGrowth",
 "stars": 5
@@ -3276,6 +3300,10 @@
 "kimi": {
 "full_name": "MoonshotAI/kimi-cli",
 "stars": 11422
+},
+"kimi-k3-in-c": {
+"full_name": "FareedKhan-dev/kimi-k3-in-c",
+"stars": 12913
 },
 "kimiai": {
 "full_name": "Kimiaiz/Kimiaiz",
@@ -3699,6 +3727,11 @@
 "full_name": "ASHR12/ManusAI_OptimalHohmannTransferOrbit",
 "stars": 4
 },
+"manychat": {
+"full_name": "paulmil11/manychat-lite-cloudflare",
+"stars": 182
+},
+"manychatalternative": null,
 "mappinginterface": {
 "full_name": "VinceNaude/CRMD_MappingInterface",
 "stars": 0
@@ -3710,6 +3743,10 @@
 "mario": {
 "full_name": "marionettejs/marionette",
 "stars": 7049
+},
+"market-making": {
+"full_name": "KodAgge/Reinforcement-Learning-for-Market-Making",
+"stars": 263
 },
 "marketing": {
 "full_name": "coreyhaines31/marketingskills",
@@ -3777,6 +3814,10 @@
 "meta.": {
 "full_name": "FoundationAgents/MetaGPT",
 "stars": 71004
+},
+"metamuse": {
+"full_name": "Innei/MetaMuse",
+"stars": 24
 },
 "mid-session": {
 "full_name": "akrabat/rka-slim-session-middleware",
@@ -4229,6 +4270,10 @@
 "full_name": "kbykb/OpenAI-Compatible-API-Proxy-for-Z",
 "stars": 200
 },
+"openaicodex": {
+"full_name": "gittmaan/openaicodexcodeautocomplete",
+"stars": 7
+},
 "openaidots": {
 "full_name": "tecxbro/openaidotsonimessage",
 "stars": 0
@@ -4261,6 +4306,10 @@
 "openjarvis": {
 "full_name": "open-jarvis/OpenJarvis",
 "stars": 19803
+},
+"openoutreach": {
+"full_name": "eracle/OpenOutreach",
+"stars": 3924
 },
 "openproject": {
 "full_name": "opf/openproject",
@@ -4530,6 +4579,10 @@
 },
 "plutostack": {
 "full_name": "plutostack/varify",
+"stars": 0
+},
+"ponytailai": {
+"full_name": "47thtechcorner/RayCodes_PonytailAI",
 "stars": 0
 },
 "pop-ups": {
@@ -5744,6 +5797,10 @@
 "terminalcoding": {
 "full_name": "iam-prowiser/TerminalCodingAgent",
 "stars": 0
+},
+"tesla": {
+"full_name": "teslamate-org/teslamate",
+"stars": 9350
 },
 "testautomation": {
 "full_name": "narayananpalani/testautomation",

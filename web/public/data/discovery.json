@@ -5,36 +5,36 @@
   "graph_hashtags": "not configured",
   "topics": [
    {
-    "q": "opensourceai",
-    "kind": "hashtag",
+    "q": "github project",
+    "kind": "keyword",
     "reels": 11,
-    "kept": 8
+    "kept": 3
    },
    {
-    "q": "github repo",
-    "kind": "keyword",
-    "reels": 1,
-    "kept": 0
+    "q": "githubrepo",
+    "kind": "hashtag",
+    "reels": 11,
+    "kept": 1
    }
   ],
-  "fetched": 43,
-  "kept": 20,
+  "fetched": 50,
+  "kept": 12,
   "rejected": {
-   "not_english": 2,
-   "off_topic": 16
+   "not_english": 0,
+   "off_topic": 23
   },
   "feeds": {
    "graph": 0,
-   "apify": 4
+   "apify": 5
   },
-  "ocr": 30,
+  "ocr": 34,
   "budget": {
-   "used": 1.1501375912843619,
+   "used": 1.3136629539246907,
    "plan_cap": 5.0,
    "resets": "2026-12-22T23:59:59.999Z"
   },
-  "allowance": 54,
-  "repo_creators": 212,
+  "allowance": 57,
+  "repo_creators": 210,
   "creators_seen": 336,
   "history_pages": 0,
   "pauses": 0,
@@ -42,7 +42,7 @@
   "candidates": 0,
   "boost_usd": 0.0
  },
- "history_reels": 606,
- "shown_reels": 605,
+ "history_reels": 618,
+ "shown_reels": 617,
  "matched_reels": 118
 }
