@@ -434,9 +434,9 @@
   "first_seen": "2026-11-07",
   "followers": 1250,
   "followers_source": "apify",
-  "kept": 7,
+  "kept": 8,
   "repo_reels": 2,
-  "seen": 8,
+  "seen": 9,
   "verified": false
  },
  "avani.codes": {
@@ -666,13 +666,14 @@
   "verified": false
  },
  "carterperez.dev": {
+  "apify_feed": "2026-12-04",
   "business": false,
   "checked": "2026-11-06",
   "followers": 203294,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "chanti.dev": {
@@ -681,16 +682,18 @@
   "seen": 1
  },
  "charlieautomates": {
+  "apify_feed": "2026-12-04",
   "business": false,
   "checked": "2026-10-24",
   "followers": 54184,
   "followers_source": "apify",
-  "kept": 15,
+  "kept": 20,
   "repo_reels": 4,
-  "seen": 15,
+  "seen": 23,
   "verified": true
  },
  "cindie.zhu": {
+  "apify_feed": "2026-12-04",
   "business": true,
   "checked": "2026-11-27",
   "first_seen": "2026-11-27",
@@ -701,7 +704,19 @@
   "seen": 1,
   "verified": true
  },
+ "cindiezhu": {
+  "business": true,
+  "checked": "2026-12-04",
+  "first_seen": "2026-12-04",
+  "followers": 344847,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 8,
+  "verified": true
+ },
  "codecraftman_": {
+  "apify_feed": "2026-12-04",
   "business": false,
   "checked": "2026-11-25",
   "first_seen": "2026-11-25",
@@ -713,13 +728,14 @@
   "verified": false
  },
  "codedale.tech": {
+  "apify_feed": "2026-12-04",
   "business": false,
   "checked": "2026-11-13",
   "followers": 57424,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "codersoni": {
