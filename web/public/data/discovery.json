@@ -5,44 +5,44 @@
   "graph_hashtags": "not configured",
   "topics": [
    {
-    "q": "github project",
-    "kind": "keyword",
+    "q": "githubprojects",
+    "kind": "hashtag",
     "reels": 11,
-    "kept": 3
+    "kept": 0
    },
    {
-    "q": "githubrepo",
+    "q": "opensourcetools",
     "kind": "hashtag",
     "reels": 11,
     "kept": 1
    }
   ],
-  "fetched": 50,
-  "kept": 12,
+  "fetched": 45,
+  "kept": 7,
   "rejected": {
    "not_english": 0,
-   "off_topic": 23
+   "off_topic": 26
   },
   "feeds": {
    "graph": 0,
    "apify": 5
   },
-  "ocr": 34,
+  "ocr": 31,
   "budget": {
-   "used": 1.3136629539246907,
+   "used": 1.4510842957517154,
    "plan_cap": 5.0,
    "resets": "2026-12-22T23:59:59.999Z"
   },
   "allowance": 57,
-  "repo_creators": 210,
-  "creators_seen": 336,
+  "repo_creators": 208,
+  "creators_seen": 337,
   "history_pages": 0,
   "pauses": 0,
   "backfilled_creators": 0,
   "candidates": 0,
   "boost_usd": 0.0
  },
- "history_reels": 618,
- "shown_reels": 617,
+ "history_reels": 625,
+ "shown_reels": 624,
  "matched_reels": 118
 }

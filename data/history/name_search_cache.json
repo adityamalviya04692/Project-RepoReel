@@ -121,6 +121,10 @@
 "full_name": "wirecardBrasil/bank-account-validator-js",
 "stars": 123
 },
+"ace-step": {
+"full_name": "ACE-Music/ACE-Step-1.5",
+"stars": 15457
+},
 "ad-blocker": {
 "full_name": "Xeroday/Spotify-Ad-Blocker",
 "stars": 1836
@@ -539,6 +543,10 @@
 "aiskills": {
 "full_name": "microsoft/AISkillsForWindows",
 "stars": 176
+},
+"aitips": {
+"full_name": "ChiefInnovator/aitips",
+"stars": 0
 },
 "aitohuman": {
 "full_name": "DaffTzy5912/AItoHuman",
@@ -1232,6 +1240,10 @@
 "full_name": "MarceloCFerraz/ClaudeCertifiedArchitect",
 "stars": 6
 },
+"claudeconnectors": {
+"full_name": "taskramenai/claudeconnectorskillheadless",
+"stars": 0
+},
 "claudefable5": {
 "full_name": "CristianSifuentes/_ClaudeFable5",
 "stars": 1
@@ -1470,6 +1482,10 @@
 "computervision": {
 "full_name": "microsoft/computervision-recipes",
 "stars": 9888
+},
+"connectors": {
+"full_name": "microsoft/PowerPlatformConnectors",
+"stars": 1306
 },
 "constraint-driven-development": {
 "full_name": "alexbunardzic/constraints-driven-software-development",
@@ -2031,6 +2047,10 @@
 "dolphinai": {
 "full_name": "hwyba28/DolphinAir-Web-Site",
 "stars": 1
+},
+"done.": {
+"full_name": "gsd-build/get-shit-done",
+"stars": 64090
 },
 "doom-scrolling": {
 "full_name": "Pixel04M/Doom-Scrolling",
@@ -2640,6 +2660,10 @@
 "gamejam": {
 "full_name": "bitbrain/godot-gamejam",
 "stars": 815
+},
+"games": {
+"full_name": "leereilly/games",
+"stars": 25024
 },
 "gaming": {
 "full_name": "andrewmd5/Borderless-Gaming",
@@ -3948,6 +3972,10 @@
 "full_name": "motiondivision/motion",
 "stars": 34753
 },
+"motionbricks": {
+"full_name": "NVlabs/motionbricks",
+"stars": 1819
+},
 "motiondesign": {
 "full_name": "Yusuke57/MotionDesignFES",
 "stars": 34
@@ -4487,6 +4515,10 @@
 "full_name": "yearn/tokenized-strategy-periphery",
 "stars": 173
 },
+"perplexity": {
+"full_name": "helallao/perplexity-ai",
+"stars": 2024
+},
 "pewdiepie": {
 "full_name": "pewdiepie-archdaemon/dionysus",
 "stars": 3504
@@ -4673,6 +4705,10 @@
 "product-market": {
 "full_name": "soumyadip007/E-Marketplace-for-buying-and-reselling-products-Web-Project-Using-JSP-Servlet-Jstl-Security-Jdbc",
 "stars": 79
+},
+"productanalytics": {
+"full_name": "PavelBaboshkin/ProductAnalyticsInterview",
+"stars": 5
 },
 "production-grade": {
 "full_name": "FareedKhan-dev/production-grade-agentic-system",
