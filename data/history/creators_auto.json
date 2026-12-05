@@ -200,6 +200,11 @@
   "followers": null,
   "seen": 1
  },
+ "aishift.id": {
+  "first_seen": "2026-12-05",
+  "followers": null,
+  "seen": 1
+ },
  "aistart_up": {
   "first_seen": "2026-10-24",
   "kept": 0,
@@ -739,23 +744,25 @@
   "verified": false
  },
  "codersoni": {
+  "apify_feed": "2026-12-05",
   "business": false,
   "checked": "2026-11-02",
   "followers": 221126,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 4,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "codewithtoushif": {
+  "apify_feed": "2026-12-05",
   "business": false,
   "checked": "2026-11-01",
   "followers": 87191,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 5,
+  "repo_reels": 1,
+  "seen": 9,
   "verified": false
  },
  "codexx.02": {
@@ -769,13 +776,14 @@
   "seen": 2
  },
  "cracked.artificial": {
+  "apify_feed": "2026-12-05",
   "business": false,
   "checked": "2026-10-25",
   "followers": 50170,
   "followers_source": "apify",
-  "kept": 5,
-  "repo_reels": 1,
-  "seen": 5,
+  "kept": 10,
+  "repo_reels": 2,
+  "seen": 12,
   "verified": false
  },
  "cursorhub": {
@@ -784,14 +792,15 @@
   "seen": 1
  },
  "cybernarad": {
+  "apify_feed": "2026-12-05",
   "business": false,
   "checked": "2026-11-05",
   "first_seen": "2026-11-05",
   "followers": 12137,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "cyberpranshu_official": {
@@ -833,6 +842,17 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": false
+ },
+ "darveloff": {
+  "business": false,
+  "checked": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "followers": 25816,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
  },
  "decodingai.vs": {
   "business": false,
@@ -890,6 +910,11 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": false
+ },
+ "difathenextlevel": {
+  "first_seen": "2026-12-05",
+  "followers": null,
+  "seen": 1
  },
  "donimas": {
   "first_seen": "2026-10-23",
@@ -1008,6 +1033,11 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": true
+ },
+ "galihry.id": {
+  "first_seen": "2026-12-05",
+  "followers": null,
+  "seen": 1
  },
  "git.radar": {
   "business": false,
@@ -1243,6 +1273,11 @@
   "seen": 1,
   "verified": false
  },
+ "isnan.lab": {
+  "first_seen": "2026-12-05",
+  "followers": null,
+  "seen": 1
+ },
  "it_munch": {
   "business": true,
   "checked": "2026-12-01",
@@ -1278,6 +1313,11 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": false
+ },
+ "jaloliddin_si": {
+  "first_seen": "2026-12-05",
+  "followers": null,
+  "seen": 1
  },
  "jayantigoyal": {
   "business": false,
@@ -1331,6 +1371,11 @@
   "first_seen": "2026-10-28",
   "followers": null,
   "seen": 2
+ },
+ "jordan.djebali": {
+  "first_seen": "2026-12-05",
+  "followers": null,
+  "seen": 1
  },
  "kategari_chinmai": {
   "business": false,
@@ -1387,7 +1432,7 @@
  "khadafimuhayat": {
   "first_seen": "2026-11-08",
   "followers": null,
-  "seen": 1
+  "seen": 3
  },
  "krishna.ai_9": {
   "business": false,
@@ -1399,6 +1444,17 @@
   "repo_reels": 1,
   "seen": 1,
   "verified": false
+ },
+ "kshitiz.kamal": {
+  "business": false,
+  "checked": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "followers": 10684,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
  },
  "kunalthinks_ai": {
   "business": false,
@@ -1782,6 +1838,17 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": false
+ },
+ "nivedan.ai": {
+  "business": false,
+  "checked": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "followers": 562613,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
  },
  "nolimitswill": {
   "first_seen": "2026-10-24",
@@ -2434,6 +2501,17 @@
   "seen": 1,
   "verified": true
  },
+ "switch_and_click": {
+  "business": false,
+  "checked": "2026-12-05",
+  "first_seen": "2026-12-05",
+  "followers": 424999,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "sybrainsofficial": {
   "first_seen": "2026-11-15",
   "followers": null,
@@ -2469,6 +2547,11 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": false
+ },
+ "tannrap": {
+  "first_seen": "2026-12-05",
+  "followers": null,
+  "seen": 1
  },
  "techinsixty": {
   "business": false,
