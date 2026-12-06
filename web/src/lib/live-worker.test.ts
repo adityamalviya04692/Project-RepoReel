@@ -39,4 +39,29 @@ describe('live worker launch guards', () => {
     await worker.fetch(req(), env());
     expect(fetch).toHaveBeenCalledTimes(1);
   });
+  it('enforces per-IP hourly rate limit', async () => {
+    const fetch = vi.fn().mockImplementation(async (url: string) =>
+      url.includes('/limits')
+        ? Response.json({ data: { current: { monthlyUsageUsd: 0 }, limits: { maxMonthlyUsageUsd: 5 } } })
+        : Response.json([])
+    );
+    vi.stubGlobal('fetch', fetch);
+    const e = env();
+    for (let i = 0; i < 15; i++) {
+      const r = await worker.fetch(
+        new Request(`https://worker.test/live?q=tool${i}`, {
+          headers: { Origin: 'https://example.com', 'CF-Connecting-IP': '9.9.9.9' },
+        }),
+        e
+      );
+      expect(r.status).toBe(200);
+    }
+    const limited = await worker.fetch(
+      new Request('https://worker.test/live?q=tool16', {
+        headers: { Origin: 'https://example.com', 'CF-Connecting-IP': '9.9.9.9' },
+      }),
+      e
+    );
+    expect(limited.status).toBe(429);
+  });
 });

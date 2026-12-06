@@ -23,10 +23,13 @@ function loadEmbedJs(): Promise<void> {
   }));
 }
 
+const safeHttpUrl = (raw?: string | null) => (raw && /^https?:\/\//i.test(raw) ? raw : '#');
+
 export default function ReelEmbed({ reel, creator }: { reel: Reel; creator?: Creator }) {
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
   const box = useRef<HTMLDivElement>(null);
+  const safeReelUrl = safeHttpUrl(reel.url);
   useEffect(() => {
     if (!playing) return;
     loadEmbedJs()
@@ -37,8 +40,8 @@ export default function ReelEmbed({ reel, creator }: { reel: Reel; creator?: Cre
     <figure className="reel">
       {playing && !failed ? (
         <div ref={box} className="reel-embed">
-          <blockquote className="instagram-media" data-instgrm-permalink={reel.url} data-instgrm-version="14" style={{ margin: 0, width: '100%' }}>
-            <a href={reel.url} target="_blank" rel="noreferrer">View this reel on Instagram</a>
+          <blockquote className="instagram-media" data-instgrm-permalink={safeReelUrl} data-instgrm-version="14" style={{ margin: 0, width: '100%' }}>
+            <a href={safeReelUrl} target="_blank" rel="noreferrer">View this reel on Instagram</a>
           </blockquote>
         </div>
       ) : (
@@ -52,7 +55,7 @@ export default function ReelEmbed({ reel, creator }: { reel: Reel; creator?: Cre
       )}
       <figcaption>
         {creator && <span className={`trust ${creator.badge}`}>{creator.badge === 'top' ? 'Top creator' : creator.badge === 'verified' ? 'Verified' : 'Pending'} · {Math.round(creator.trust * 100)}</span>}
-        <a href={reel.url} target="_blank" rel="noreferrer">Open on Instagram ↗</a>
+        <a href={safeReelUrl} target="_blank" rel="noreferrer">Open on Instagram ↗</a>
       </figcaption>
     </figure>
   );

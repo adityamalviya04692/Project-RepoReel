@@ -11,9 +11,12 @@ import ReelEmbed from './ReelEmbed';
    spring, and rubber-bands if pulled upward past its resting point. */
 
 const project = (v: number, d = 0.998) => ((v / 1000) * d) / (1 - d);
+const safeHttpUrl = (raw?: string | null) => (raw && /^https?:\/\//i.test(raw) ? raw : undefined);
 
 export default function RepoSheet({ data, row, onClose, onOpen }: { data: Data; row: number; onClose: () => void; onOpen: (row: number) => void }) {
   const r = data.repos[row];
+  const safeHp = safeHttpUrl(r.hp);
+  const safeHnUrl = safeHttpUrl(r.hn?.url);
   const [owner, name] = r.n.split('/');
   const y = useMotionValue(window.innerHeight);
   const scrim = useTransform(y, [0, window.innerHeight * 0.9], [1, 0]);
@@ -73,7 +76,7 @@ export default function RepoSheet({ data, row, onClose, onOpen }: { data: Data; 
           <HealthStrip r={r} />
           <div className="sheet-actions">
             <a className="btn primary" href={`https://github.com/${r.n}`} target="_blank" rel="noreferrer">Open on GitHub</a>
-            {r.hp && <a className="btn secondary" href={r.hp} target="_blank" rel="noreferrer">Website</a>}
+            {safeHp && <a className="btn secondary" href={safeHp} target="_blank" rel="noreferrer">Website</a>}
           </div>
 
           <div className="stats">
@@ -107,7 +110,7 @@ export default function RepoSheet({ data, row, onClose, onOpen }: { data: Data; 
           {r.hn && (
             <section>
               <h4>Discussion</h4>
-              <a className="hn" href={r.hn.url} target="_blank" rel="noreferrer">
+              <a className="hn" href={safeHnUrl ?? '#'} target="_blank" rel="noreferrer">
                 <b>{r.hn.title}</b>
                 <span>Hacker News · {r.hn.points} points · {r.hn.count} {r.hn.count === 1 ? 'story' : 'stories'} this month ↗</span>
               </a>

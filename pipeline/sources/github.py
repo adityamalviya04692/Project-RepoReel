@@ -1,6 +1,7 @@
 """GitHub source: discovery through the Search API, enrichment through batched GraphQL."""
 from __future__ import annotations
 
+import re
 import time
 import json
 from pathlib import Path
@@ -11,6 +12,12 @@ from ..http import gh_headers, request
 
 SEARCH = "https://api.github.com/search/repositories"
 GRAPHQL = "https://api.github.com/graphql"
+_GH_SLUG_RE = re.compile(r"^[A-Za-z0-9._-]+$")
+
+
+def _safe_http_url(raw: Optional[str]) -> str:
+    val = str(raw or "").strip()
+    return val if re.match(r"^https?://", val, re.IGNORECASE) else ""
 
 
 def discover(log=print) -> dict[str, dict]:
@@ -56,8 +63,8 @@ def _flatten(n: dict) -> dict:
         "repo_id": n["id"],
         "full_name": n["nameWithOwner"],
         "description": n.get("description") or "",
-        "url": n["url"],
-        "homepage": n.get("homepageUrl") or "",
+        "url": _safe_http_url(n.get("url")),
+        "homepage": _safe_http_url(n.get("homepageUrl")),
         "stars": n["stargazerCount"],
         "forks": n["forkCount"],
         "archived": n["isArchived"],
@@ -115,13 +122,18 @@ def enrich(node_ids: Iterable[str], batch: int = 40, log=print, checkpoint: Opti
 
 def lookup(full_names: Iterable[str]) -> list[dict]:
     """Enriches repos known only by name (from Hacker News or curated reels). Missing repos are skipped."""
-    names = [n for n in dict.fromkeys(full_names) if "/" in n]
+    names = []
+    for raw in dict.fromkeys(full_names):
+        if raw.count("/") != 1:
+            continue
+        owner, repo = raw.split("/", 1)
+        if _GH_SLUG_RE.match(owner) and _GH_SLUG_RE.match(repo):
+            names.append((owner, repo))
     out: list[dict] = []
     for i in range(0, len(names), 25):
         parts = []
-        for j, name in enumerate(names[i : i + 25]):
-            owner, repo = name.split("/", 1)
-            parts.append(f'r{j}: repository(owner: {owner!r}, name: {repo!r}) {{ {_FIELDS} }}'.replace("'", '"'))
+        for j, (owner, repo) in enumerate(names[i : i + 25]):
+            parts.append(f"r{j}: repository(owner: {json.dumps(owner)}, name: {json.dumps(repo)}) {{ {_FIELDS} }}")
         try:
             data = _graphql("query { " + " ".join(parts) + " }", {})
         except RuntimeError:

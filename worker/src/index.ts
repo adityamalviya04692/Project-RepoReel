@@ -26,8 +26,16 @@ export function keywords(q: string): string {
 
 function cors(env: Env, req: Request): Record<string, string> {
   const origin = req.headers.get('Origin') ?? '';
-  const allowed = origin === env.ALLOWED_ORIGIN || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
-  return { 'Access-Control-Allow-Origin': allowed ? origin : env.ALLOWED_ORIGIN, 'Access-Control-Allow-Methods': 'GET', 'Content-Type': 'application/json' };
+  const allowed = Boolean(origin) && (origin === env.ALLOWED_ORIGIN || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(origin));
+  const headers: Record<string, string> = {
+    'Access-Control-Allow-Methods': 'GET, OPTIONS',
+    'Content-Type': 'application/json',
+    Vary: 'Origin',
+  };
+  if (allowed) {
+    headers['Access-Control-Allow-Origin'] = origin;
+  }
+  return headers;
 }
 
 async function budgetOk(env: Env): Promise<boolean> {
@@ -60,6 +68,14 @@ export default {
     const key = `kw:${kw}`;
     const hit = await env.CACHE.get(key);
     if (hit) return new Response(hit, { headers: { ...headers, 'X-Cache': 'hit' } });
+
+    const ip = req.headers.get('CF-Connecting-IP') ?? 'unknown';
+    const hourKey = `ip:${ip}:${new Date().toISOString().slice(0, 13)}`;
+    const ipUsed = Number((await env.CACHE.get(hourKey)) ?? 0);
+    if (!Number.isFinite(ipUsed) || ipUsed >= 15) {
+      return new Response(JSON.stringify({ keywords: kw, reels: [], note: 'hourly per-visitor limit reached' }), { status: 429, headers });
+    }
+    await env.CACHE.put(hourKey, String(ipUsed + 1), { expirationTtl: 3600 });
 
     const today = new Date().toISOString().slice(0, 10);
     const used = Number((await env.CACHE.get(`count:${today}`)) ?? 0);
