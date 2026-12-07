@@ -10,6 +10,7 @@ import Phone from '../components/Phone';
 import ReelResult from '../components/ReelResult';
 import RepoCard from '../components/RepoCard';
 import AddReel from '../components/AddReel';
+import ChatPanel from '../components/ChatPanel';
 import { LIVE_URL, liveSearch } from '../lib/live';
 
 const EXAMPLES = [
@@ -54,6 +55,8 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
   const [qvec, setQvec] = useState<Float32Array | null>(null);
   const [active, setActive] = useState<string | null>(null);
   const [adding, setAdding] = useState(false);
+  const [chatOpen, setChatOpen] = useState(false);
+  const [pinned, setPinned] = useState<ReelItem | null>(null);
   const [live, setLive] = useState<{ q: string; items: ReelItem[]; state: 'idle' | 'searching' | 'done'; note?: string }>({ q: '', items: [], state: 'idle' });
   const [modelP, setModelP] = useState(isReady() ? 1 : 0);
   const box = useRef<HTMLTextAreaElement>(null);
@@ -130,7 +133,11 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [query, qvec, indexStrong]);
 
-  const feed = query.trim() ? shownReels.map((h) => h.item) : items;
+  const baseFeed = query.trim() ? shownReels.map((h) => h.item) : items;
+  const feed = useMemo(
+    () => (pinned && !baseFeed.some((f) => f.key === pinned.key) ? [pinned, ...baseFeed] : baseFeed),
+    [pinned, baseFeed],
+  );
   useEffect(() => {
     if (!feed.length) setActive(null);
     else if (!active || !feed.some((f) => f.key === active)) setActive(feed[0].key);
@@ -142,6 +149,12 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
     setActive(k);
     if (innerWidth < 834) document.querySelector('.phone-col')?.scrollIntoView({ behavior: 'smooth' });
   };
+  // From the AI chatbot: ensure shard reels are present in the phone feed, then play immediately.
+  const watchReelItem = useCallback((item: ReelItem) => {
+    setPinned(item);
+    setActive(item.key);
+    if (innerWidth < 1150) document.querySelector('.phone-col')?.scrollIntoView({ behavior: 'smooth' });
+  }, []);
 
   const submit = (q: string) => {
     setQuery(q.trim());
@@ -183,6 +196,7 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
               <div className="ask-bar">
                 {searching && <button type="button" className="link" onClick={() => (setDraft(''), setQuery(''))}>Clear</button>}
                 <span className={`mode${modelP >= 1 ? ' on' : ''}`}>{modelP >= 1 ? '● understands meaning' : modelP > 0 ? `loading language model ${Math.round(modelP * 100)}%` : ''}</span>
+                <button type="button" className="btn small ghost" onClick={() => setChatOpen(true)}>Ask AI</button>
                 <button className="btn primary" disabled={!draft.trim()}>Find the reel</button>
               </div>
             </form>
@@ -293,6 +307,16 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
         </>
       )}
       <AddReel data={data} open={adding} onClose={() => setAdding(false)} onChange={() => setVersion((v) => v + 1)} />
+      <ChatPanel
+        data={data}
+        pool={pool}
+        bm25={bm25}
+        open={chatOpen}
+        onOpenChange={setChatOpen}
+        activeReelKey={active}
+        onWatchReel={watchReelItem}
+        onOpenRepo={onOpen}
+      />
     </>
   );
 }
