@@ -5,44 +5,44 @@
   "graph_hashtags": "not configured",
   "topics": [
    {
-    "q": "github",
-    "kind": "hashtag",
-    "reels": 11,
-    "kept": 0
+    "q": "free github tool",
+    "kind": "keyword",
+    "reels": 13,
+    "kept": 5
    },
    {
-    "q": "opensource",
-    "kind": "hashtag",
-    "reels": 11,
-    "kept": 4
+    "q": "github project",
+    "kind": "keyword",
+    "reels": 13,
+    "kept": 1
    }
   ],
-  "fetched": 49,
-  "kept": 17,
+  "fetched": 58,
+  "kept": 14,
   "rejected": {
-   "not_english": 9,
-   "off_topic": 18
+   "not_english": 11,
+   "off_topic": 16
   },
   "feeds": {
    "graph": 0,
    "apify": 4
   },
-  "ocr": 31,
+  "ocr": 30,
   "budget": {
-   "used": 1.6031573434204982,
+   "used": 1.7659331101042832,
    "plan_cap": 5.0,
    "resets": "2026-12-22T23:59:59.999Z"
   },
-  "allowance": 57,
-  "repo_creators": 212,
-  "creators_seen": 348,
+  "allowance": 65,
+  "repo_creators": 215,
+  "creators_seen": 358,
   "history_pages": 0,
   "pauses": 0,
   "backfilled_creators": 0,
   "candidates": 0,
   "boost_usd": 0.0
  },
- "history_reels": 642,
- "shown_reels": 641,
- "matched_reels": 120
+ "history_reels": 656,
+ "shown_reels": 655,
+ "matched_reels": 119
 }

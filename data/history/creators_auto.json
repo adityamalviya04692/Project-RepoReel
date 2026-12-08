@@ -53,6 +53,11 @@
   "seen": 9,
   "verified": true
  },
+ "abdurrehman.io": {
+  "first_seen": "2026-12-08",
+  "followers": null,
+  "seen": 1
+ },
  "abyane_nb": {
   "first_seen": "2026-11-03",
   "followers": null,
@@ -378,7 +383,7 @@
   "followers": 18693,
   "followers_source": "apify",
   "kept": 6,
-  "repo_reels": 1,
+  "repo_reels": 0,
   "seen": 8,
   "verified": false
  },
@@ -519,7 +524,7 @@
   "followers": 46146,
   "followers_source": "apify",
   "kept": 3,
-  "repo_reels": 0,
+  "repo_reels": 1,
   "seen": 9,
   "verified": true
  },
@@ -541,9 +546,9 @@
   "first_seen": "2026-12-01",
   "followers": 57786,
   "followers_source": "apify",
-  "kept": 3,
-  "repo_reels": 1,
-  "seen": 9,
+  "kept": 4,
+  "repo_reels": 2,
+  "seen": 10,
   "verified": false
  },
  "bennett.spooner": {
@@ -789,7 +794,7 @@
  "cursorhub": {
   "first_seen": "2026-10-24",
   "kept": 0,
-  "seen": 1
+  "seen": 2
  },
  "cybernarad": {
   "apify_feed": "2026-12-05",
@@ -804,23 +809,25 @@
   "verified": true
  },
  "cyberpranshu_official": {
+  "apify_feed": "2026-12-08",
   "business": false,
   "checked": "2026-11-10",
   "followers": 9090,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 5,
   "verified": false
  },
  "cybersecurity.aman": {
+  "apify_feed": "2026-12-08",
   "business": false,
   "checked": "2026-11-12",
   "followers": 35327,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "daily_lyyf": {
@@ -834,24 +841,26 @@
   "seen": 1
  },
  "daniel.cross.ai": {
+  "apify_feed": "2026-12-08",
   "business": false,
   "checked": "2026-10-29",
   "followers": 7541,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "darveloff": {
+  "apify_feed": "2026-12-08",
   "business": false,
   "checked": "2026-12-05",
   "first_seen": "2026-12-05",
   "followers": 25816,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 7,
+  "repo_reels": 1,
+  "seen": 9,
   "verified": true
  },
  "decodingai.vs": {
@@ -916,6 +925,11 @@
   "followers": null,
   "seen": 1
  },
+ "distractedbanda": {
+  "first_seen": "2026-12-08",
+  "followers": null,
+  "seen": 2
+ },
  "donimas": {
   "first_seen": "2026-10-23",
   "kept": 0,
@@ -972,6 +986,11 @@
   "repo_reels": 1,
   "seen": 15,
   "verified": true
+ },
+ "el_cuarto_404": {
+  "first_seen": "2026-12-08",
+  "followers": null,
+  "seen": 1
  },
  "elbecariodemurphy.ia": {
   "first_seen": "2026-11-29",
@@ -1046,7 +1065,7 @@
   "followers": 26766,
   "followers_source": "apify",
   "kept": 1,
-  "repo_reels": 1,
+  "repo_reels": 0,
   "seen": 2,
   "verified": false
  },
@@ -1206,6 +1225,12 @@
   "seen": 2,
   "verified": true
  },
+ "higgsfield.ai": {
+  "first_seen": "2026-12-08",
+  "followers": null,
+  "probe": "pending",
+  "via": "darveloff"
+ },
  "hiracontrol": {
   "first_seen": "2026-10-23",
   "kept": 0,
@@ -1293,6 +1318,17 @@
   "first_seen": "2026-10-24",
   "kept": 0,
   "seen": 2
+ },
+ "jackk_flick": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 26477,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
  },
  "jacky_west": {
   "first_seen": "2026-11-08",
@@ -1542,6 +1578,17 @@
   "seen": 1,
   "verified": true
  },
+ "lisaworldverse": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 69818,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "livdawnson": {
   "business": false,
   "checked": "2026-11-25",
@@ -1552,6 +1599,11 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": false
+ },
+ "localhostvicky": {
+  "first_seen": "2026-12-08",
+  "followers": null,
+  "seen": 1
  },
  "lore.of.ai": {
   "business": false,
@@ -1578,6 +1630,17 @@
   "first_seen": "2026-11-29",
   "followers": null,
   "seen": 1
+ },
+ "lukegarvai": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 14211,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
  },
  "madetoscale2026": {
   "first_seen": "2026-10-27",
@@ -1802,9 +1865,9 @@
   "first_seen": "2026-10-24",
   "followers": 716610,
   "followers_source": "apify",
-  "kept": 24,
-  "repo_reels": 9,
-  "seen": 25,
+  "kept": 25,
+  "repo_reels": 7,
+  "seen": 26,
   "verified": true
  },
  "nicksadler.io": {
@@ -2387,6 +2450,17 @@
   "seen": 1,
   "verified": false
  },
+ "skillwars.ai": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 19271,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
+ },
  "skyeluai": {
   "business": true,
   "checked": "2026-10-27",
@@ -2423,6 +2497,11 @@
   "repo_reels": 1,
   "seen": 1,
   "verified": true
+ },
+ "sohail_systems": {
+  "first_seen": "2026-12-08",
+  "followers": null,
+  "seen": 1
  },
  "soymauroads": {
   "first_seen": "2026-11-29",
@@ -2771,7 +2850,7 @@
   "followers": 1672,
   "followers_source": "apify",
   "kept": 1,
-  "repo_reels": 1,
+  "repo_reels": 0,
   "seen": 1,
   "verified": false
  },

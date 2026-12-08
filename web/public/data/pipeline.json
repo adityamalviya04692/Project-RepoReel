@@ -1,20 +1,20 @@
 {
  "last": {
-  "finished": "2026-12-05T12:19:28+00:00",
-  "seconds": 1368.4,
+  "finished": "2026-12-08T06:03:51+00:00",
+  "seconds": 1662.1,
   "stages": [
    {
     "name": "discover \u00b7 GitHub search",
-    "seconds": 315.56,
+    "seconds": 340.49,
     "rows": {
-     "repos": 4269
+     "repos": 4274
     }
    },
    {
     "name": "hn \u00b7 Algolia mentions",
-    "seconds": 48.33,
+    "seconds": 19.98,
     "rows": {
-     "repos_mentioned": 3009
+     "repos_mentioned": 3045
     }
    },
    {
@@ -28,74 +28,85 @@
    },
    {
     "name": "reels \u00b7 discover on Instagram",
-    "seconds": 83.41,
+    "seconds": 103.73,
     "rows": {
-     "fetched": 49,
-     "history": 642,
-     "creators_seen": 348
+     "fetched": 58,
+     "history": 656,
+     "creators_seen": 358
     }
    },
    {
     "name": "enrich \u00b7 GitHub GraphQL",
-    "seconds": 691.06,
+    "seconds": 708.5,
     "rows": {
-     "repos": 4410,
+     "repos": 4415,
      "from_hn_or_reels": 146
     }
    },
    {
     "name": "silver \u00b7 DuckDB transforms",
-    "seconds": 0.39,
+    "seconds": 0.51,
     "rows": {
-     "repos": 4407,
-     "snapshots": 182288,
-     "snapshot_days": 42
+     "repos": 4412,
+     "snapshots": 186700,
+     "snapshot_days": 43
     }
    },
    {
     "name": "embed \u00b7 all-MiniLM-L6-v2",
-    "seconds": 113.68,
+    "seconds": 134.84,
     "rows": {
-     "vectors": 4407,
+     "vectors": 4412,
      "dims": 384
     }
    },
    {
     "name": "match \u00b7 reels \u2192 repos",
-    "seconds": 41.81,
+    "seconds": 219.88,
     "rows": {
-     "reels": 642,
+     "reels": 656,
      "matched": 144,
      "review_queue": 0
     }
    },
    {
     "name": "extend \u00b7 repos found in reels",
-    "seconds": 5.9,
+    "seconds": 4.6,
     "rows": {
      "added": 21
     }
    },
    {
-    "name": "creators \u00b7 discover & vet",
-    "seconds": 26.16,
+    "name": "audit \u00b7 summaries & missing repos",
+    "seconds": 53.87,
     "rows": {
-     "creators": 222,
+     "audited": 656,
+     "cached": 0,
+     "llm": 0,
+     "fallback": 656,
+     "inferred_repos": 434
+    }
+   },
+   {
+    "name": "creators \u00b7 discover & vet",
+    "seconds": 19.33,
+    "rows": {
+     "creators": 226,
      "followers_filled": 4
     }
    },
    {
     "name": "score \u00b7 health, momentum, trust",
-    "seconds": 0.91,
+    "seconds": 1.26,
     "rows": {
-     "repos": 4428,
-     "creators": 222,
-     "eligible_creators": 10
+     "repos": 4433,
+     "creators": 226,
+     "eligible_creators": 9
     }
    },
    {
     "name": "quality \u00b7 checks",
-    "seconds": 0.01,
+    "seconds": 0.02,
     "rows": {
      "passed": 9,
      "warnings": 1,
@@ -104,20 +115,20 @@
    },
    {
     "name": "eval \u00b7 golden queries",
-    "seconds": 0.9,
+    "seconds": 1.18,
     "rows": {
      "queries": 12,
-     "hit1": 0.25,
+     "hit1": 0.333,
      "hit3": 0.417,
-     "mrr": 0.352
+     "mrr": 0.392
     }
    },
    {
     "name": "gold \u00b7 publish site data",
-    "seconds": 16.21,
+    "seconds": 27.78,
     "rows": {
      "files": 7,
-     "repos": 4428
+     "repos": 4433
     }
    }
   ],
@@ -125,7 +136,7 @@
    {
     "name": "catalog not empty",
     "status": "pass",
-    "detail": "4428 repositories"
+    "detail": "4433 repositories"
    },
    {
     "name": "unique repositories",
@@ -145,17 +156,17 @@
    {
     "name": "embeddings aligned",
     "status": "pass",
-    "detail": "4428 vectors for 4428 repos"
+    "detail": "4433 vectors for 4433 repos"
    },
    {
     "name": "catalog size stable",
     "status": "pass",
-    "detail": "4425 \u2192 4428 (+0%)"
+    "detail": "4428 \u2192 4433 (+0%)"
    },
    {
     "name": "reels reference known creators",
     "status": "pass",
-    "detail": "642 reels, 222 creators"
+    "detail": "656 reels, 226 creators"
    },
    {
     "name": "reels reference known repositories",
@@ -165,7 +176,7 @@
    {
     "name": "every reel matched to a repo",
     "status": "warn",
-    "detail": "521 unmatched (see review queue)"
+    "detail": "536 unmatched (see review queue)"
    },
    {
     "name": "plausible star velocity",
@@ -175,19 +186,19 @@
   ],
   "eval": {
    "queries": 12,
-   "hit1": 0.25,
+   "hit1": 0.333,
    "hit3": 0.417,
-   "mrr": 0.352,
+   "mrr": 0.392,
    "rows": [
     {
      "query": "an AI agent that can use my web browser and click around websites for me",
      "expect": [
       "browser-use/browser-use"
      ],
-     "first_hit": 2,
+     "first_hit": 1,
      "top3": [
-      "jackwener/opencli",
       "browser-use/browser-use",
+      "jackwener/opencli",
       "citrolabs/ego-lite"
      ]
     },
@@ -283,9 +294,9 @@
      ],
      "first_hit": null,
      "top3": [
-      "debpalash/voicestudio",
       "jamiepine/voicebox",
-      "cjpais/handy"
+      "cjpais/handy",
+      "openmoss/moss-tts"
      ]
     },
     {
@@ -297,7 +308,7 @@
       "anthropics/claude-code",
       "sst/opencode"
      ],
-     "first_hit": 7,
+     "first_hit": null,
      "top3": [
       "cline/cline",
       "qwenlm/qwen-code",
@@ -326,7 +337,7 @@
       "microsoft/autogen",
       "joaomdmoura/crewAI"
      ],
-     "first_hit": null,
+     "first_hit": 8,
      "top3": [
       "mvschwarz/openrig",
       "ashishpatel26/500-ai-agents-projects",
@@ -344,22 +355,16 @@
      "first_hit": null,
      "top3": [
       "cjpais/handy",
-      "debpalash/voicestudio",
-      "openwhispr/openwhispr"
+      "openwhispr/openwhispr",
+      "koljab/realtimestt"
      ]
     }
    ]
   },
-  "catalog": 4428,
-  "snapshot_days": 42
+  "catalog": 4433,
+  "snapshot_days": 43
  },
  "history": [
-  {
-   "finished": "2026-11-05T11:23:10+00:00",
-   "seconds": 1632.3,
-   "catalog": 4348,
-   "failed": 0
-  },
   {
    "finished": "2026-11-06T11:14:20+00:00",
    "seconds": 1326.5,
@@ -532,6 +537,12 @@
    "finished": "2026-12-05T12:19:28+00:00",
    "seconds": 1368.4,
    "catalog": 4428,
+   "failed": 0
+  },
+  {
+   "finished": "2026-12-08T06:03:51+00:00",
+   "seconds": 1662.1,
+   "catalog": 4433,
    "failed": 0
   }
  ]

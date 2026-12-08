@@ -12,6 +12,10 @@
 "full_name": "dibingfa/flash-linux0.11-talk",
 "stars": 22670
 },
+"1-momth": {
+"full_name": "Ramazanovakrom0723/4-momth-11",
+"stars": 0
+},
 "1-turbo": {
 "full_name": "MiSTer-devel/TurboGrafx16_MiSTer",
 "stars": 108
@@ -40,6 +44,10 @@
 "full_name": "reindex-ot/15-Seconds-Online-ADB-Installer-and-Updater-jp",
 "stars": 38
 },
+"2-line": {
+"full_name": "Backblaze/B2_Command_Line_Tool",
+"stars": 642
+},
 "20-25": {
 "full_name": "DmitryRyumin/ICCV-2023-25-Papers",
 "stars": 973
@@ -52,9 +60,17 @@
 "full_name": "1379388971/aid_2009_month02",
 "stars": 0
 },
+"3-email": {
+"full_name": "0x4447/0x4447_product_s3_email",
+"stars": 3055
+},
 "30-day": {
 "full_name": "Asabeneh/30-Days-Of-Python",
 "stars": 77029
+},
+"32-bit": {
+"full_name": "geo-tp/ESP32-Bit-Pirate",
+"stars": 6503
 },
 "3d-model-anything": {
 "full_name": "wesbos/3d-model-anything",
@@ -96,6 +112,7 @@
 "full_name": "kenken64/7monthIndicator",
 "stars": 2
 },
+"744-billion-parameter": null,
 "8-bit": {
 "full_name": "TheOrcDev/8bitcn-ui",
 "stars": 2089
@@ -218,6 +235,11 @@
 "full_name": "asinghcsu/AgenticRAG-Survey",
 "stars": 1747
 },
+"agpl-3": {
+"full_name": "PyQt6/agpl3",
+"stars": 3
+},
+"agpl-30": null,
 "ai-assisted": {
 "full_name": "iam-veeramalla/ai-assisted-devops",
 "stars": 929
@@ -476,12 +498,20 @@
 "full_name": "ParisNeo/PyAIPersonality",
 "stars": 56
 },
+"aiplatform": {
+"full_name": "googleapis/python-aiplatform",
+"stars": 912
+},
 "aiplugins": {
 "full_name": "SharpAI/SharpAIPlugins",
 "stars": 3
 },
 "aiprivacy": {
 "full_name": "JariPesonen/AIPrivacyChecklist",
+"stars": 3
+},
+"aiproductivity": {
+"full_name": "SwissTonyStark/AIProductivityAgent",
 "stars": 3
 },
 "aiprogramming": {
@@ -658,6 +688,7 @@
 "stars": 0
 },
 "akash94ai": null,
+"alberta719": null,
 "algorithmicagility": null,
 "algorithmictrading": {
 "full_name": "JerBouma/AlgorithmicTrading",
@@ -757,6 +788,10 @@
 "full_name": "corretto/hotpatch-for-apache-log4j2",
 "stars": 497
 },
+"apache-200": {
+"full_name": "seanpm2001/AI2001_Category-Source_Code-SC-ApacheConf",
+"stars": 2
+},
 "api": {
 "full_name": "public-apis/public-apis",
 "stars": 491832
@@ -825,6 +860,10 @@
 "full_name": "jyip/ArenaSkill",
 "stars": 0
 },
+"arm64": {
+"full_name": "alephsecurity/xnu-qemu-arm64",
+"stars": 1465
+},
 "artcraft": {
 "full_name": "storytold/artcraft",
 "stars": 36244
@@ -851,6 +890,7 @@
 "full_name": "Asana/Drawsana",
 "stars": 691
 },
+"aself-hosted": null,
 "astra": {
 "full_name": "astralapp/astral",
 "stars": 3592
@@ -909,6 +949,10 @@
 "full_name": "justeat/AutomationTools",
 "stars": 51
 },
+"autotune": {
+"full_name": "andrewmcgr/klipper_tmc_autotune",
+"stars": 1074
+},
 "awake": {
 "full_name": "newmarcel/KeepingYouAwake",
 "stars": 7027
@@ -917,6 +961,10 @@
 "b-roll": {
 "full_name": "rollup/rollup-plugin-babel",
 "stars": 698
+},
+"b16": {
+"full_name": "devopsinsiders/azure-devops-b16-crash-course",
+"stars": 33
 },
 "b200": {
 "full_name": "Int21-AI/KDA-B200",
@@ -1073,13 +1121,29 @@
 "full_name": "QuintenBallard/BusinessOwnersInChicago",
 "stars": 1
 },
+"buttons": {
+"full_name": "alexwolfe/Buttons",
+"stars": 4987
+},
 "by-sa": {
 "full_name": "SAGAR-TAMANG/ultron-by-sagar-builds",
 "stars": 1035
 },
+"c0018": {
+"full_name": "Ma-Tao007/c00187-ssm-lvyouziyuan",
+"stars": 1
+},
+"c0068": {
+"full_name": "c006852/c006852",
+"stars": 0
+},
 "c99": {
 "full_name": "libav/c99-to-c89",
 "stars": 275
+},
+"calculator": {
+"full_name": "microsoft/calculator",
+"stars": 31104
 },
 "calendly": {
 "full_name": "tcampb/react-calendly",
@@ -1237,6 +1301,10 @@
 "full_name": "anthropics/claude-code",
 "stars": 157461
 },
+"claude-plugin": {
+"full_name": "anthropics/claude-plugins-official",
+"stars": 49394
+},
 "claude-style": {
 "full_name": "Nwflower/dsh-claude-style",
 "stars": 736
@@ -1365,6 +1433,10 @@
 "full_name": "Orcomp/CodeAutomation",
 "stars": 0
 },
+"codecloud": {
+"full_name": "CodeAvecAsnit/codecloud",
+"stars": 16
+},
 "codeislife": {
 "full_name": "hasanbakhtiar/CodeIsLife",
 "stars": 4
@@ -1412,6 +1484,10 @@
 "codingagents": {
 "full_name": "SylphAI-Inc/codingagents.md",
 "stars": 45
+},
+"codingai": {
+"full_name": "123-YUYUYU/codingAide",
+"stars": 3
 },
 "codingcommunity": {
 "full_name": "shengchengchao/CodingCommunity",
@@ -1468,6 +1544,10 @@
 "full_name": "BigPig-Bro/CodingTools",
 "stars": 15
 },
+"col2": {
+"full_name": "ChinmayMittal/COL226-Programming-Languages",
+"stars": 5
+},
 "coldemail": {
 "full_name": "mak-raiaan/ColdEmailPhDMSc",
 "stars": 130
@@ -1500,6 +1580,7 @@
 "full_name": "microsoft/computervision-recipes",
 "stars": 9888
 },
+"comvarvids-unavallable": null,
 "connectors": {
 "full_name": "microsoft/PowerPlatformConnectors",
 "stars": 1306
@@ -1515,6 +1596,10 @@
 "content": {
 "full_name": "danilowoz/react-content-loader",
 "stars": 13999
+},
+"contentautomation": {
+"full_name": "ContentAutomation/TwitchCompilationCreator",
+"stars": 280
 },
 "contentcreation": {
 "full_name": "Krish01agrawal/motia-ContentCreation-Agent",
@@ -1544,6 +1629,10 @@
 "contentstrategy": {
 "full_name": "JenWike/contentstrategy",
 "stars": 2
+},
+"context-adaptive": {
+"full_name": "thierrydumas/context_adaptive_neural_network_based_prediction",
+"stars": 23
 },
 "context-focused": {
 "full_name": "Kunal88591/Privacy-Focused-Context-Aware-Digital-Wellbeing-System",
@@ -1992,6 +2081,7 @@
 "full_name": "farlee2121/DevEssentialsBlog",
 "stars": 1
 },
+"device-widtt": null,
 "devlife": {
 "full_name": "naoxink/devlife",
 "stars": 37
@@ -2032,6 +2122,10 @@
 "full_name": "cathrynlavery/diagram-design",
 "stars": 67787
 },
+"didfin": {
+"full_name": "SarahRex666/didfinal",
+"stars": 0
+},
 "digitalart": {
 "full_name": "Dinghow/Dinghow_DigitalArt_Notes",
 "stars": 12
@@ -2059,6 +2153,10 @@
 "dinov3": {
 "full_name": "facebookresearch/dinov3",
 "stars": 11660
+},
+"display": {
+"full_name": "waydabber/BetterDisplay",
+"stars": 34875
 },
 "diyhacker": null,
 "diyserver": {
@@ -2194,6 +2292,10 @@
 "full_name": "elevenlabs/elevenlabs-python",
 "stars": 3154
 },
+"ema-based": {
+"full_name": "mixmaxhq/role-based-email-addresses",
+"stars": 76
+},
 "emailfinder": {
 "full_name": "Josue87/EmailFinder",
 "stars": 431
@@ -2238,6 +2340,10 @@
 "full_name": "ergo-services/ergo",
 "stars": 4709
 },
+"es7": {
+"full_name": "jeffijoe/koa-es7-boilerplate",
+"stars": 267
+},
 "esp32": {
 "full_name": "78/xiaozhi-esp32",
 "stars": 31875
@@ -2245,6 +2351,10 @@
 "esp32-powered": {
 "full_name": "lemio/esp32_PoweredUp",
 "stars": 38
+},
+"eternity4719": {
+"full_name": "eternity4719/HowToLiveBetter",
+"stars": 78723
 },
 "ethical": {
 "full_name": "TCM-Course-Resources/Practical-Ethical-Hacking-Resources",
@@ -2447,6 +2557,7 @@
 "full_name": "justonemorenight/Fix-Cursor-Too-many-free-trial-accounts-used-on-this-machine",
 "stars": 210
 },
+"free-tordey": null,
 "freeadobe": {
 "full_name": "Lyricrua/FreeAdobe",
 "stars": 0
@@ -2570,6 +2681,7 @@
 "stars": 0
 },
 "fridayresources": null,
+"frigadeha": null,
 "frontend": {
 "full_name": "dypsilon/frontend-dev-bookmarks",
 "stars": 47664
@@ -2665,6 +2777,10 @@
 "fypage": {
 "full_name": "SP23-BSE-106/fypagent",
 "stars": 1
+},
+"g-brain": {
+"full_name": "open-gigaai/giga-brain-0",
+"stars": 2675
 },
 "g0dm0d3": {
 "full_name": "elder-plinius/G0DM0D3",
@@ -2762,6 +2878,10 @@
 "full_name": "SauravkuSingh/GithubAi_Analyzer",
 "stars": 5
 },
+"githubapi-main": {
+"full_name": "tiscovsa/SWENG-GithubAPI-main",
+"stars": 0
+},
 "githubgems": {
 "full_name": "privacytoolsIO/GitHubGems",
 "stars": 68
@@ -2826,6 +2946,10 @@
 "full_name": "RoshaanK20/GODMODE3",
 "stars": 65
 },
+"godmodeai": {
+"full_name": "awanishchandyadav/godmodeai",
+"stars": 1
+},
 "gods-eye-view": {
 "full_name": "bilawalsidhu/gods-eye-view",
 "stars": 68168
@@ -2859,6 +2983,10 @@
 "full_name": "SATVIKA07/APB-based-GPIO",
 "stars": 1
 },
+"gpl-2": {
+"full_name": "hanwckf/wax220-gpl",
+"stars": 19
+},
 "gpt-4": {
 "full_name": "nomic-ai/gpt4all",
 "stars": 77352
@@ -2870,6 +2998,10 @@
 "gpt-6": {
 "full_name": "3641397194-wq/gpt6-Astra",
 "stars": 1434
+},
+"gpt-oss": {
+"full_name": "openai/gpt-oss",
+"stars": 20595
 },
 "gpt-oss-120b": {
 "full_name": "LivioGama/gpt-oss-120b-MAX",
@@ -2903,6 +3035,10 @@
 "grok-bot": {
 "full_name": "b-nnett/grok-bot-0.18-reconstructed",
 "stars": 3569
+},
+"grokai": {
+"full_name": "vibheksoni/GrokAiChat",
+"stars": 21
 },
 "grokbot": {
 "full_name": "unicodef1wn/grokbot-field-notes",
@@ -3034,6 +3170,7 @@
 "full_name": "higgsfield-ai/higgsfield",
 "stars": 6295
 },
+"higgsfieldcreator": null,
 "high-paying": {
 "full_name": "miketromba/highest-paying-software-companies",
 "stars": 752
@@ -3357,6 +3494,10 @@
 "full_name": "k3s-io/k3s",
 "stars": 34245
 },
+"kaoru0822-kitauji": {
+"full_name": "kaoru0822-kitauji/awesome-kyoani",
+"stars": 7
+},
 "karpathy": {
 "full_name": "multica-ai/andrej-karpathy-skills",
 "stars": 223274
@@ -3571,6 +3712,10 @@
 "full_name": "danielmiessler/LifeOS",
 "stars": 19575
 },
+"life-decision-guide": {
+"full_name": "Primezyx/life-decision-guide",
+"stars": 5
+},
 "lilygo": {
 "full_name": "Xinyuan-LilyGO/T-Display-S3",
 "stars": 1212
@@ -3718,6 +3863,7 @@
 "full_name": "Lightricks/ComfyUI-LTXVideo",
 "stars": 4268
 },
+"lukegarvai": null,
 "m1": {
 "full_name": "AsahiLinux/m1n1",
 "stars": 4330
@@ -4077,6 +4223,10 @@
 "full_name": "federicodangelo/MultiAgentSimulation",
 "stars": 14
 },
+"multiai": {
+"full_name": "Trashwbin/MultiAI-Answer-cx",
+"stars": 80
+},
 "multipath": {
 "full_name": "facebookresearch/multipathnet",
 "stars": 1331
@@ -4085,6 +4235,10 @@
 "muse": {
 "full_name": "musescore/MuseScore",
 "stars": 15320
+},
+"n7": {
+"full_name": "Dfinitski/N7DDC-ATU-100-mini-and-extended-boards",
+"stars": 413
 },
 "n8nautomation": {
 "full_name": "uzeeibekwe/n8nautomation",
@@ -4160,6 +4314,11 @@
 "full_name": "nextjs/saas-starter",
 "stars": 16224
 },
+"nextresponse": {
+"full_name": "dbk91/nextresponse-defect",
+"stars": 0
+},
+"nhenfietonp-ononfete": null,
 "ninety-seven": {
 "full_name": "sasansafari/Ninety-seven-things",
 "stars": 352
@@ -4432,6 +4591,10 @@
 "full_name": "Open-Dev-Society/OpenStock",
 "stars": 20969
 },
+"openstreetmap": {
+"full_name": "openstreetmap/iD",
+"stars": 3944
+},
 "openterminal": {
 "full_name": "ErTasselli/OpenTerminal",
 "stars": 2006
@@ -4547,6 +4710,10 @@
 "pentesting": {
 "full_name": "blaCCkHatHacEEkr/PENTESTING-BIBLE",
 "stars": 14004
+},
+"per-clip": {
+"full_name": "Linus789/wl-clip-persist",
+"stars": 278
 },
 "per-contact": {
 "full_name": "fayland/perl-www-contact",
@@ -4682,6 +4849,10 @@
 "full_name": "PostHog/posthog",
 "stars": 40409
 },
+"postiz": {
+"full_name": "gitroomhq/postiz-app",
+"stars": 43291
+},
 "powerbi": {
 "full_name": "microsoft/powerbi-desktop-samples",
 "stars": 2233
@@ -4718,6 +4889,7 @@
 "full_name": "anatoliygatt/use-prefers-reduced-motion",
 "stars": 24
 },
+"presence_penalty": null,
 "princeguptaai": null,
 "privacy": {
 "full_name": "drduh/macOS-Security-and-Privacy-Guide",
@@ -4951,6 +5123,10 @@
 "full_name": "SciPhi-AI/R2R",
 "stars": 8043
 },
+"ra3": {
+"full_name": "lanyizi/RA3Bar-RA3Launcher",
+"stars": 133
+},
 "radiology": {
 "full_name": "huang-sir1/radiology-skills",
 "stars": 1987
@@ -5014,6 +5190,18 @@
 "react": {
 "full_name": "react/react",
 "stars": 251748
+},
+"react-js": {
+"full_name": "rjsf-team/react-jsonschema-form",
+"stars": 15953
+},
+"react-nati": {
+"full_name": "react/react-native",
+"stars": 127070
+},
+"react-native": {
+"full_name": "react/react-native",
+"stars": 127070
 },
 "reactjs": {
 "full_name": "sudheerj/reactjs-interview-questions",
@@ -5173,6 +5361,10 @@
 "full_name": "albahnsen/ML_RiskManagement",
 "stars": 266
 },
+"ro2": {
+"full_name": "stm32f303ret6/livox_laser_simulation_RO2",
+"stars": 234
+},
 "roadmap": {
 "full_name": "nilbuild/developer-roadmap",
 "stars": 370306
@@ -5198,10 +5390,18 @@
 "full_name": "Sorosliu1029/Rule-based_Expert_System",
 "stars": 113
 },
+"runagen": {
+"full_name": "runagent-dev/runagent",
+"stars": 485
+},
 "runailocally": null,
 "runlocally": {
 "full_name": "thefirehacker/QWEN3-RunLocally",
 "stars": 1
+},
+"runnertests": {
+"full_name": "smolenkov/RunnerTests",
+"stars": 0
 },
 "rustdesk": {
 "full_name": "rustdesk/rustdesk",
@@ -5215,6 +5415,11 @@
 "full_name": "rajannpatel/Pi-Hole-PiVPN-on-Google-Compute-Engine-Free-Tier-with-Full-Tunnel-and-Split-Tunnel-OpenVPN-Configs",
 "stars": 1354
 },
+"s181": {
+"full_name": "isel-leic-pc/s1819i-li52d",
+"stars": 6
+},
+"s19k": null,
 "s3": {
 "full_name": "s3fs-fuse/s3fs-fuse",
 "stars": 10017
@@ -5299,9 +5504,17 @@
 "full_name": "imthenachoman/How-To-Secure-A-Linux-Server",
 "stars": 32106
 },
+"security-review": {
+"full_name": "anthropics/claude-code-security-review",
+"stars": 7297
+},
 "security-tests": {
 "full_name": "akto-api-security/30-API-security-tests",
 "stars": 224
+},
+"securityaudit": {
+"full_name": "zouvier/SecurityAuditSearch",
+"stars": 6
 },
 "self-asked": null,
 "self-correcting": {
@@ -5335,6 +5548,10 @@
 "self-improving": {
 "full_name": "pskoett/self-improving-agent",
 "stars": 786
+},
+"self-optimizing": {
+"full_name": "errajeshcs-pixel/Adaptive-and-Self-Optimizing-Liquid-Clustering-Framework-for-Multi-Cloud",
+"stars": 5
 },
 "self-promo": {
 "full_name": "AnkurTambe/SelfPromoApp",
@@ -5389,6 +5606,10 @@
 "full_name": "DrewStewart7/ShortFormGenerator",
 "stars": 63
 },
+"shortform": {
+"full_name": "ofirpress/shortformer",
+"stars": 145
+},
 "shortformvideo": {
 "full_name": "PantherValley13/shortformvideo",
 "stars": 0
@@ -5423,6 +5644,7 @@
 "full_name": "sohag-pro/SingleCommand",
 "stars": 7
 },
+"sinige_repo": null,
 "sir": {
 "full_name": "madebymany/sir-trevor-js",
 "stars": 4476
@@ -5471,6 +5693,14 @@
 "full_name": "danieleperera/SocAnalystArsenal",
 "stars": 43
 },
+"social": {
+"full_name": "qeeqbox/social-analyzer",
+"stars": 24678
+},
+"socialmediaai": {
+"full_name": "FRIEZEWANDABWA/socialmediaai",
+"stars": 1
+},
 "socialmediamarketing": {
 "full_name": "LMaicelo/SocialMediaMarketing",
 "stars": 1
@@ -5518,6 +5748,10 @@
 "source-available": {
 "full_name": "collimarco/Standard-Source-Available-License",
 "stars": 11
+},
+"source_veiwer": {
+"full_name": "Planet-Source-Code/luke-rhodes-picture-veiwer-begginer__1-32838",
+"stars": 0
 },
 "speaks": {
 "full_name": "pep8speaks-org/pep8speaks",
@@ -5612,6 +5846,10 @@
 "full_name": "roshanraundal15/StrixAI",
 "stars": 0
 },
+"student": {
+"full_name": "ivmm/Student-resources",
+"stars": 6214
+},
 "studentdeveloper": {
 "full_name": "falabs/studentdeveloper",
 "stars": 5
@@ -5635,6 +5873,14 @@
 "studio-quality": {
 "full_name": "Seeed-Studio/Grove_Air_quality_Sensor",
 "stars": 23
+},
+"style.css": {
+"full_name": "tijsverkoyen/CssToInlineStyles",
+"stars": 5815
+},
+"stylesheet": {
+"full_name": "vitalets/react-native-extended-stylesheet",
+"stars": 2917
 },
 "super-smart": {
 "full_name": "ankitshah009/Task-4-Large-scale-weakly-supervised-sound-event-detection-for-smart-cars",
@@ -5888,6 +6134,10 @@
 "full_name": "narayananpalani/testautomation",
 "stars": 114
 },
+"text": {
+"full_name": "TapXWorld/ChinaTextbook",
+"stars": 85642
+},
 "text-to-image": {
 "full_name": "Yutong-Zhou-cv/Awesome-Text-to-Image",
 "stars": 2446
@@ -5971,6 +6221,10 @@
 "full_name": "poojahira/image-captioning-bottom-up-top-down",
 "stars": 168
 },
+"top_p": {
+"full_name": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+"stars": 5841
+},
 "topresources": null,
 "trade": {
 "full_name": "nautechsystems/nautilus_trader",
@@ -5980,6 +6234,7 @@
 "full_name": "ghostscript3r/poe-trade-official-site-enhancer",
 "stars": 89
 },
+"tradingaaents": null,
 "tradingautomation": {
 "full_name": "tamingnifty-Youtube/TradingAutomation",
 "stars": 3
@@ -6133,6 +6388,10 @@
 "full_name": "CodeYourFuture/Module-User-Focused-Data",
 "stars": 1
 },
+"utf-8": {
+"full_name": "neuecc/Utf8Json",
+"stars": 2374
+},
 "utm_source": {
 "full_name": "sirbots/ActiveCampaign-UTM-Subscription-Source",
 "stars": 5
@@ -6164,6 +6423,10 @@
 "v4": {
 "full_name": "antlr/grammars-v4",
 "stars": 11057
+},
+"v5": {
+"full_name": "btholt/complete-intro-to-react-v5",
+"stars": 3569
 },
 "validate-skills": {
 "full_name": "elcodabra/validate-idea-skills",
@@ -6235,6 +6498,10 @@
 "full_name": "yarinka82/Project_Videoproduction",
 "stars": 3
 },
+"viewport": {
+"full_name": "evrone/postcss-px-to-viewport",
+"stars": 3147
+},
 "viralai": {
 "full_name": "rish9600/viralaiugc",
 "stars": 88
@@ -6286,6 +6553,10 @@
 "stars": 3
 },
 "voiceovertools": null,
+"voicestudio": {
+"full_name": "bayshier/voicestudio-zh",
+"stars": 545
+},
 "vram": {
 "full_name": "Overv/vramfs",
 "stars": 1553
@@ -6338,6 +6609,7 @@
 "full_name": "D-Ogi/WatermarkRemover-AI",
 "stars": 2088
 },
+"wcommon_entities": null,
 "web": {
 "full_name": "AUTOMATIC1111/stable-diffusion-webui",
 "stars": 165124
@@ -6522,10 +6794,19 @@
 "full_name": "abnervr/working-hours-calculator",
 "stars": 8
 },
+"workspaceset": {
+"full_name": "xni/WorkspaceSettings",
+"stars": 1
+},
+"x64": {
+"full_name": "x64dbg/x64dbg",
+"stars": 50515
+},
 "xdr": {
 "full_name": "NightscoutFoundation/xDrip",
 "stars": 1822
 },
+"xt4xdz": null,
 "ycombinator": {
 "full_name": "PolymerSearch/awesome-ycombinator",
 "stars": 61
