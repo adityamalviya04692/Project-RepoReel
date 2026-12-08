@@ -162,6 +162,10 @@
 "full_name": "tanrax/maza-ad-blocking",
 "stars": 1875
 },
+"ad-free": {
+"full_name": "coreui/coreui-free-bootstrap-admin-template",
+"stars": 12274
+},
 "adblock": {
 "full_name": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
 "stars": 31464
@@ -1726,6 +1730,7 @@
 "full_name": "HackWithSumit/WindowsPhishingPayloads-CreatorTools",
 "stars": 17
 },
+"crivlock": null,
 "crypto": {
 "full_name": "cryptomator/cryptomator",
 "stars": 16604
@@ -1881,6 +1886,10 @@
 "full_name": "Job-Pulache/DataPortfolio",
 "stars": 1
 },
+"dataprivacy": {
+"full_name": "sandberg-lab/dataprivacy",
+"stars": 16
+},
 "datascience": {
 "full_name": "academic/awesome-datascience",
 "stars": 30310
@@ -1947,6 +1956,10 @@
 "stars": 976
 },
 "deepanshu_o7": null,
+"deepender25": {
+"full_name": "Deepender25/Edge-Drop",
+"stars": 857
+},
 "deepfaketechnology": null,
 "deeplearning": {
 "full_name": "scutan90/DeepLearning-500-questions",
@@ -1977,6 +1990,10 @@
 "stars": 3638
 },
 "dehradunstudents": null,
+"delete": {
+"full_name": "0x5e/wechat-deleted-friends",
+"stars": 4772
+},
 "delhicolleges": null,
 "delve": {
 "full_name": "go-delve/delve",
@@ -2255,6 +2272,10 @@
 "ecommercesolutions": {
 "full_name": "SouzaLuis/EcommerceSolutions",
 "stars": 2
+},
+"edge-drop": {
+"full_name": "Deepender25/Edge-Drop",
+"stars": 857
 },
 "edtech": {
 "full_name": "hkalant/awesome-edtech-tools",
@@ -2726,6 +2747,7 @@
 "full_name": "sauravgupta2800/frontendtools",
 "stars": 4
 },
+"fuck_data_brokers": null,
 "full-access": {
 "full_name": "inket/FullDiskAccess",
 "stars": 82
@@ -3864,6 +3886,7 @@
 "stars": 4268
 },
 "lukegarvai": null,
+"m00900": null,
 "m1": {
 "full_name": "AsahiLinux/m1n1",
 "stars": 4330
@@ -4393,6 +4416,10 @@
 "full_name": "kinfey/Microsoft-Phi-3-NvidiaNIMWorkshop",
 "stars": 22
 },
+"o0": {
+"full_name": "o0/linear-algebra",
+"stars": 18
+},
 "octo": {
 "full_name": "ovity/octotree",
 "stars": 23331
@@ -4465,6 +4492,10 @@
 "onlinelearning": {
 "full_name": "HarrieO/OnlineLearningToRank",
 "stars": 63
+},
+"onlineprivacy": {
+"full_name": "OnlinePrivacyPilot/OnlinePrivacyPilot",
+"stars": 2
 },
 "onyx-dot-app": {
 "full_name": "onyx-dot-app/onyx",
@@ -4702,6 +4733,10 @@
 "pedagogy": {
 "full_name": "EricZhu-42/PedagogySquare_Downloader",
 "stars": 170
+},
+"pen-testing": {
+"full_name": "Mr-xn/Penetration_Testing_POC",
+"stars": 7605
 },
 "pendrive": {
 "full_name": "Bunn/macOSToPendrive",
@@ -5756,6 +5791,10 @@
 "speaks": {
 "full_name": "pep8speaks-org/pep8speaks",
 "stars": 619
+},
+"specdrivendevelopment": {
+"full_name": "sumit-neosofttech/SpecDrivenDevelopment",
+"stars": 1
 },
 "speckit": {
 "full_name": "dceoy/speckit-agent-skills",

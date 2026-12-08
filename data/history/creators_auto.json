@@ -563,6 +563,17 @@
   "seen": 15,
   "verified": true
  },
+ "bigvig_": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 3807,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "billy.coder": {
   "apify_feed": "2026-11-30",
   "business": false,
@@ -1032,6 +1043,17 @@
   "followers": null,
   "seen": 1
  },
+ "futureflow.ig": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 3284,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "fytbstreams": {
   "first_seen": "2026-10-24",
   "kept": 0,
@@ -1064,9 +1086,9 @@
   "first_seen": "2026-11-24",
   "followers": 26766,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 2,
+  "seen": 3,
   "verified": false
  },
  "github": {
@@ -1240,6 +1262,17 @@
   "first_seen": "2026-11-07",
   "followers": null,
   "seen": 1
+ },
+ "howtowebdev_": {
+  "business": true,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 7520,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
  },
  "hyugalabs": {
   "business": false,
@@ -1492,6 +1525,17 @@
   "seen": 1,
   "verified": true
  },
+ "kumud.deepali01": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 584,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "kunalthinks_ai": {
   "business": false,
   "checked": "2026-10-25",
@@ -1537,9 +1581,9 @@
   "checked": "2026-11-01",
   "followers": 2337,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 2,
   "verified": true
  },
  "leotalksgen": {
@@ -1725,6 +1769,11 @@
   "followers": null,
   "seen": 1
  },
+ "miriamlaoreels": {
+  "first_seen": "2026-12-08",
+  "followers": null,
+  "seen": 1
+ },
  "mitrajit_22": {
   "first_seen": "2026-11-10",
   "followers": null,
@@ -1865,9 +1914,9 @@
   "first_seen": "2026-10-24",
   "followers": 716610,
   "followers_source": "apify",
-  "kept": 25,
+  "kept": 26,
   "repo_reels": 7,
-  "seen": 26,
+  "seen": 27,
   "verified": true
  },
  "nicksadler.io": {
@@ -2284,6 +2333,17 @@
   "seen": 1,
   "verified": false
  },
+ "rypz.ai": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 37,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "sabrina_ramonov": {
   "business": false,
   "checked": "2026-11-25",
@@ -2322,9 +2382,9 @@
   "first_seen": "2026-11-28",
   "followers": 12418,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 2,
   "verified": true
  },
  "seb.ai": {
@@ -2499,6 +2559,11 @@
   "verified": true
  },
  "sohail_systems": {
+  "first_seen": "2026-12-08",
+  "followers": null,
+  "seen": 1
+ },
+ "soygeekguy": {
   "first_seen": "2026-12-08",
   "followers": null,
   "seen": 1
@@ -2763,6 +2828,17 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": true
+ },
+ "thedudecommits": {
+  "business": false,
+  "checked": "2026-12-08",
+  "first_seen": "2026-12-08",
+  "followers": 1586,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
  },
  "theericmichaud": {
   "business": true,
