@@ -96,9 +96,15 @@ describe('chat grounding & citation resolution', () => {
     expect(msgs[msgs.length - 1].content).toContain('AI agent for browser');
   });
 
-  it('flags degenerate ultra-short 0.5B replies so fallback triggers', () => {
+  it('flags degenerate ultra-short and looping 0.5B replies so fallback triggers', () => {
     expect(isWeakAiReply('AI Agent', retrieval)).toBe(true);
     expect(isWeakAiReply('This looks helpful for your project.', retrieval)).toBe(true);
+    expect(
+      isWeakAiReply(
+        '"AI Agents" Recommendation based on [R1] citation of CANDIATEDs in R1 section of R1 section of R1 section of R1 section',
+        retrieval,
+      ),
+    ).toBe(true);
     expect(isWeakAiReply('Check out [R1] by @techcreator covering browser-use/browser-use.', retrieval)).toBe(false);
   });
 

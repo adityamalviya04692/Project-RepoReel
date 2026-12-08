@@ -19,6 +19,7 @@ import {
   buildInstantReply,
   generateWithBrowserAI,
   getChatModelState,
+  hasRepetitionLoop,
   isChitchat,
   isWeakAiReply,
   onChatModelState,
@@ -199,9 +200,12 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
 
         const promptMessages = buildChatMessages(q, chatHistory.current, retrieval, data);
         const { text: replyText } = await generateWithBrowserAI(promptMessages, (partial) => {
-          if (!cancelled) {
-            setAiReply((prev) => (prev.q === q ? { ...prev, text: partial, streaming: true } : prev));
+          if (cancelled) return;
+          if (hasRepetitionLoop(partial)) {
+            abortChatGeneration();
+            return;
           }
+          setAiReply((prev) => (prev.q === q ? { ...prev, text: partial, streaming: true } : prev));
         });
         if (cancelled) return;
 

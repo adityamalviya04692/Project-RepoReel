@@ -286,14 +286,14 @@ export function buildChatMessages(
   }
 
   const systemPrompt = [
-    'You are RepoReel AI, a concise assistant that helps users find the exact Instagram reel and GitHub repo from the website catalog.',
+    'You are RepoReel AI, a concise assistant helping users pick the best Instagram reel and GitHub repo from the retrieved options.',
     'Rules:',
-    '1. Recommend ONLY from the CANDIDATES listed below. Never invent repo names, creators, or URLs.',
-    '2. Keep replies to 2-3 short, plain-language sentences.',
-    '3. Cite matching reels with [R1], [R2] and repos with [G1], [G2], and mention the exact GitHub repo name (owner/name) when available.',
-    '4. If no reel matches directly, say so clearly and recommend the closest GitHub repo from [G1]-[G3].',
+    '1. Recommend ONLY from the reels [R1]-[R4] and repos [G1]-[G3] listed below. Never invent names or URLs.',
+    '2. Write 2 short, clear sentences in plain English explaining why the top match fits.',
+    '3. Cite reels like [R1] and repos like [G1], including the exact owner/name.',
+    '4. If no reel matches, recommend the closest GitHub repo from [G1]-[G3].',
     '',
-    'CANDIDATES:',
+    'Options:',
     ...lines,
   ].join('\n');
 
@@ -306,16 +306,32 @@ export function buildChatMessages(
   }
   const hasCandidates = retrieval.reels.length > 0 || retrieval.repos.length > 0;
   const userPrompt = hasCandidates
-    ? `User search: "${userMessage.trim()}"\nRecommend the best matching reel(s) and GitHub repo(s) from CANDIDATES in 2 short sentences using [R1]/[G1] citations.`
+    ? `User search: "${userMessage.trim()}"\nReply in 2 concise sentences recommending the best reel(s) and repo(s) using [R1]/[G1] citations.`
     : userMessage.trim();
   messages.push({ role: 'user', content: userPrompt });
   return messages;
 }
 
-/** Rejects degenerate ultra-short 0.5B completions (e.g. "AI Agent") so the user gets a grounded answer. */
+/** Detects degenerate repetition loops common in small 0.5B quantized models. */
+export function hasRepetitionLoop(text: string): boolean {
+  if (/(\b[\w[\]]+(?:\s+[\w[\]]+){1,4})\s+(?:\1\s*){2,}/i.test(text)) return true;
+  const words = text.toLowerCase().match(/[a-z0-9[\]]+/g) ?? [];
+  if (words.length >= 18) {
+    const trigrams = new Map<string, number>();
+    for (let i = 0; i <= words.length - 3; i++) {
+      const g = `${words[i]} ${words[i + 1]} ${words[i + 2]}`;
+      const n = (trigrams.get(g) ?? 0) + 1;
+      if (n >= 3) return true;
+      trigrams.set(g, n);
+    }
+  }
+  return false;
+}
+
+/** Rejects degenerate ultra-short or looping 0.5B completions so the user gets a grounded answer. */
 export function isWeakAiReply(replyText: string, retrieval: RetrievalResult): boolean {
   const clean = replyText.replace(/\s+/g, ' ').trim();
-  if (clean.length < 28) return true;
+  if (clean.length < 28 || hasRepetitionLoop(clean)) return true;
   if (!retrieval.reels.length && !retrieval.repos.length) return false;
   const hasCitation = /\[(?:R|G)\d+\]/i.test(clean);
   const lower = clean.toLowerCase();
@@ -517,7 +533,7 @@ export function abortChatGeneration() {
 export function generateWithBrowserAI(
   messages: ChatMessageParam[],
   onToken: (fullText: string) => void,
-  maxNewTokens = 200,
+  maxNewTokens = 140,
 ): Promise<{ text: string; aborted: boolean }> {
   const w = bootWorker();
   if (activeId !== null) w.postMessage({ type: 'abort', id: activeId });

@@ -145,7 +145,8 @@ self.onmessage = async (e: MessageEvent<WorkerIn>) => {
       const result = await pipe(messages, {
         max_new_tokens: maxNewTokens,
         do_sample: false,
-        repetition_penalty: 1.12,
+        repetition_penalty: 1.25,
+        no_repeat_ngram_size: 4,
         streamer,
         stopping_criteria: [criteria],
       });
