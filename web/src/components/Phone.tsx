@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Data } from '../lib/data';
 import { ago, compact } from '../lib/format';
-import type { ReelItem } from '../lib/reels';
+import { cleanCaption, type ReelItem } from '../lib/reels';
 
 /* A phone that scrolls reels like Instagram does: vertical, one reel per screen, snapping.
    The reel in view (and the next one, preloaded) shows Instagram's official embed straight away;
@@ -131,7 +131,7 @@ export default function Phone({
                     <span className="poster-meta">
                       <b>{it.creator ? `@${it.creator}` : 'Instagram reel'}</b>
                       <small>{ago(it.posted)}{it.badge === 'top' ? ' · Top creator' : it.badge === 'verified' ? ' · Verified' : it.badge === 'local' ? ' · added by you' : it.badge === 'live' ? ' · live result' : ''}</small>
-                      {it.caption && <em>{it.caption.slice(0, 120)}</em>}
+                      {(it.summary || it.caption) && <em>{(it.summary || cleanCaption(it.caption)).slice(0, 120)}</em>}
                     </span>
                   </div>
                   {mounted && (

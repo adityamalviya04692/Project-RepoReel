@@ -18,6 +18,7 @@ import numpy as np
 
 from . import quality as qa
 from . import reels as auto
+from . import summarize
 from .classify import keep
 from .config import (BRONZE, CATEGORIES, CREATOR_MIN_FOLLOWERS, CREATOR_MIN_POSTS_60D, GITHUB_TOKEN, GOLD, HISTORY, HN_MIN_POINTS_TO_ADD,
                      MATCH_ACCEPT, MATCH_REVIEW, RANK_WEIGHTS, AI_COMPAT, REELS_PER_REPO_MAX, REELS_PER_REPO_SHARD, REELS_PUBLISH_MAX, REMATCH_DAYS, TODAY,
@@ -212,9 +213,14 @@ def main(argv=None) -> int:
             elif reel.caption or reel.url in ocr_text:
                 ms = resolver.resolve(reel.caption) if reel.caption else []
                 if not (ms and ms[0].confidence >= MATCH_ACCEPT) and reel.url in ocr_text:
-                    # Cover text is noisy: only explicit names (github.com/owner/name, owner/name) count.
-                    explicit = " ".join(f"github.com/{c.owner}/{c.text}" for c in extract(ocr_text[reel.url]) if c.kind in ("url", "owner_repo"))
-                    ms = sorted(ms + (resolver.resolve(explicit) if explicit else []), key=lambda m: -m.confidence)
+                    # Cover text: prioritize explicit owner/repo, and also allow quoted/toolish catalog names.
+                    ocr_cands = extract(ocr_text[reel.url])
+                    ocr_parts = [
+                        f"github.com/{c.owner}/{c.text}" if c.owner else f'"{c.text}"'
+                        for c in ocr_cands if c.kind in ("url", "owner_repo", "quoted", "toolish")
+                    ]
+                    ocr_query = " ".join(ocr_parts)
+                    ms = sorted(ms + (resolver.resolve(ocr_query) if ocr_query else []), key=lambda m: -m.confidence)
                 top = ms[0] if ms else None
                 if top and top.confidence >= MATCH_ACCEPT:
                     rec.update(repo=top.full_name, confidence=top.confidence, method=top.method, evidence=top.evidence)
@@ -260,6 +266,21 @@ def main(argv=None) -> int:
     if extra_vecs is not None:
         vecs = np.vstack([vecs, extra_vecs])
     run.rows(added=len(added))
+
+    # Audit new/unaudited reels: infer missing repos and generate clean 1-2 sentence summaries (cached on history).
+    audit_stats = run.stage(
+        "audit · summaries & missing repos",
+        summarize.audit_reels,
+        reels,
+        {r["url"]: r for r in disc["reels"]},
+        ocr_text,
+        repos,
+        vecs,
+        index,
+        embed,
+        allow_llm=not args.replay,
+    )
+    run.rows(**audit_stats)
 
     # Creators: curated ones plus every author of a matched repo reel; fill follower counts (free paths first).
     def _creators():
@@ -357,8 +378,8 @@ def main(argv=None) -> int:
             shown.append(r)
             if len(shown) >= REELS_PUBLISH_MAX:
                 break
-        keys = ("url", "creator", "posted", "repo", "confidence", "method", "likes", "comments", "views")
-        compact = lambda r: {k: r.get(k) for k in keys if r.get(k) is not None} | {"repo": r.get("repo"), "caption": (r.get("caption") or "")[:300]}  # noqa: E731
+        keys = ("url", "creator", "posted", "repo", "confidence", "method", "likes", "comments", "views", "summary", "inferred_repos")
+        compact = lambda r: {k: r.get(k) for k in keys if r.get(k) not in (None, "", [])} | {"repo": r.get("repo"), "caption": (r.get("caption") or "")[:300]}  # noqa: E731
         rows = [compact(r) for r in shown]
         # Every repo's reels (up to REELS_PER_REPO_SHARD, newest first) in 256 small files the browser loads on demand.
         shards: dict[str, dict[str, list]] = {}
@@ -372,7 +393,7 @@ def main(argv=None) -> int:
         for key in (f"{i:02x}" for i in range(256)):  # all buckets exist (empty = {}), so the browser never sees a 404
             (shard_dir / f"{key}.json").write_text(json.dumps(shards.get(key, {}), separators=(",", ":"), default=str))
         (GOLD / "reels.json").write_text(json.dumps({"reels": rows, "review": review}, separators=(",", ":"), default=str))
-        # One int8 row per published reel (caption + the repo it covers), in reels.json order: binary, not base64.
+        # One int8 row per published reel (summary/caption + the repo it covers), in reels.json order: binary, not base64.
         (GOLD / "reel_vecs.i8").write_bytes(quantize(embed([reel_text(r) for r in shown])).tobytes() if shown else b"")
         (GOLD / "discovery.json").write_text(json.dumps({"stats": disc["stats"], "history_reels": len(disc["reels"]), "shown_reels": len(shown),
                                                          "matched_reels": sum(1 for r in shown if r.get("repo"))}, indent=1, default=str))
@@ -383,9 +404,11 @@ def main(argv=None) -> int:
     def reel_text(r: dict) -> str:
         i = index.get((r.get("repo") or "").lower())
         repo = repos[i] if i is not None else None
-        parts = [r.get("caption") or ""]
+        parts = [r.get("summary") or r.get("caption") or ""]
         if repo:
             parts += [repo["full_name"].split("/")[1].replace("-", " "), repo["description"], " ".join(repo["topics"])]
+        elif r.get("inferred_repos"):
+            parts.append(" ".join(r["inferred_repos"]))
         return ". ".join(p for p in parts if p)
     n = run.stage("gold · publish site data", _gold)
     run.rows(files=7, repos=n)

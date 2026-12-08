@@ -8,7 +8,7 @@ import { reelsForRepo, type Data, type Repo } from './data';
 import { embedQuery } from './embedder';
 import { compact } from './format';
 import { aiLabel, BM25, rank, tokens, type Facets } from './rank';
-import { itemsFromShard, rankReels, type ReelHit, type ReelItem } from './reels';
+import { cleanCaption, itemsFromShard, rankReels, type ReelHit, type ReelItem } from './reels';
 import type { ChatMessageParam } from './chat.worker';
 
 export type ChatModelState =
@@ -265,8 +265,11 @@ export function buildChatMessages(
         ? `repo=${repo.n} (${compact(repo.s)} stars${repo.l ? `, ${repo.l}` : ''}) - ${cleanSnippet(repo.d, 90)}`
         : hit.item.repo
           ? `repo=${hit.item.repo}`
-          : 'repo=not named in caption';
-      const cap = hit.item.caption ? ` | caption="${cleanSnippet(hit.item.caption, 110)}"` : '';
+          : hit.item.inferredRepos?.length
+            ? `likely_repos=${hit.item.inferredRepos.join(', ')}`
+            : 'repo=not named in caption';
+      const rawText = hit.item.summary || cleanCaption(hit.item.caption);
+      const cap = rawText ? ` | summary="${cleanSnippet(rawText, 120)}"` : '';
       lines.push(`[R${idx + 1}] @${hit.item.creator} | ${repoPart}${cap}`);
     });
   } else {

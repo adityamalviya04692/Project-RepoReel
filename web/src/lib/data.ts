@@ -30,6 +30,8 @@ export interface Creator {
 export interface Reel {
   url: string; creator: string; posted: string; repo: string | null; confidence: number; method: string | null;
   likes?: number | null; comments?: number | null; views?: number | null; caption?: string;
+  summary?: string; // clean 1-2 sentence pipeline-audited description (with repo name & keywords)
+  inferred_repos?: string[]; // closest catalog repos when creator omitted owner/repo
   vec?: string; // base64 int8 384-d (caption + repo text), from the pipeline
 }
 

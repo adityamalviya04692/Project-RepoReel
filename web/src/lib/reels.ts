@@ -13,6 +13,8 @@ export interface ReelItem {
   creator: string;
   posted: string;
   caption: string;
+  summary?: string;
+  inferredRepos?: string[];
   repo: string | null;
   repoRow: number | undefined;
   source: 'curated' | 'local';
@@ -87,8 +89,21 @@ export async function resolveRepo(data: Data, repo: string, caption: string): Pr
   return m[0] && m[0].confidence >= 0.55 ? m[0].full : null;
 }
 
+/** Strips engagement-bait CTAs ('Comment TOP for all 10 repo links...') so raw captions stay readable. */
+export function cleanCaption(caption: string): string {
+  let t = (caption || '').replace(/https?:\/\/\S+|#[A-Za-z0-9_]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const lead = /^(?:comment|drop|type|reply|write|dm|send|text)\s+["'“”'`*]?[A-Za-z0-9_+]{1,20}["'“”'`*]?(?:\s+(?:below|down\s+below|here|now|and|to|for)\b[^.!?\n]{0,60}?\b(?:repo\s+links|links|link|repos|repo|list|dm|bio)\b[.!?]?)?\s*/i;
+  for (let i = 0; i < 3; i++) {
+    const next = t.replace(lead, '').replace(/^[:\-–—|•·\s]+/, '').trim();
+    if (next === t) break;
+    t = next;
+  }
+  const parts = t.split(/(?<=[.!?])\s+|\n+/).filter((s) => s.trim().length >= 8 && !/\b(comment\s+["'“”']?\w+|dm\s+(me|you)|send\s+you\s+(?:the\s+|all\s+)?\d*\s*(?:link|links|repo|repos)|link\s+in\s+(?:my\s+)?bio|follow\s+(?:me|for\s+more))\b/i.test(s));
+  return (parts.join(' ') || t).replace(/\s+/g, ' ').trim();
+}
+
 export function reelText(item: ReelItem, repo?: Repo): string {
-  return [item.caption, item.creator, repo ? `${repo.n.split('/')[1].replace(/[-_]/g, ' ')} ${repo.d} ${repo.t.join(' ')}` : ''].join(' ');
+  return [item.summary || cleanCaption(item.caption), item.inferredRepos?.join(' ') ?? '', item.creator, repo ? `${repo.n.split('/')[1].replace(/[-_]/g, ' ')} ${repo.d} ${repo.t.join(' ')}` : ''].join(' ');
 }
 
 export async function buildItems(data: Data, local: LocalReel[]): Promise<ReelItem[]> {
@@ -100,6 +115,7 @@ export async function buildItems(data: Data, local: LocalReel[]): Promise<ReelIt
     const repoRow = r.repo ? data.byName.get(r.repo.toLowerCase()) : undefined;
     items.push({
       key: `c:${r.url}`, url: r.url, shortcode: shortcodeOf(r.url), creator: r.creator, posted: r.posted, caption: r.caption ?? '',
+      summary: r.summary, inferredRepos: r.inferred_repos,
       repo: r.repo, repoRow, source: 'curated',
       verified: !!c?.eligible, badge: c?.badge ?? 'pending', trust: c?.trust ?? 0.3,
       vec: ownVecs ? rowVector(data.reelVecs, data.dims, i) : decode(r.vec) ?? (repoRow !== undefined ? rowVector(data.vecs, data.dims, repoRow) : null),
@@ -167,6 +183,7 @@ export function itemsFromShard(list: Reel[], data: Data): ReelItem[] {
     const repoRow = r.repo ? data.byName.get(r.repo.toLowerCase()) : undefined;
     return {
       key: `c:${r.url}`, url: r.url, shortcode: shortcodeOf(r.url), creator: r.creator, posted: r.posted, caption: r.caption ?? '',
+      summary: r.summary, inferredRepos: r.inferred_repos,
       repo: r.repo, repoRow, source: 'curated' as const, verified: !!c?.eligible, badge: c?.badge ?? 'pending', trust: c?.trust ?? 0.3,
       vec: repoRow !== undefined ? rowVector(data.vecs, data.dims, repoRow) : null, likes: r.likes, comments: r.comments,
     };

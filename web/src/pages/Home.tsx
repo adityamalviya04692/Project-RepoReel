@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import type { Data } from '../lib/data';
+import type { Data, Repo } from '../lib/data';
 import { embedQuery, isReady, onLoad, warm } from '../lib/embedder';
 import { compact } from '../lib/format';
 import { BM25, aiLabel, rank, searchText, tokens, type Facets, type Ranked } from '../lib/rank';
@@ -10,8 +10,23 @@ import Phone from '../components/Phone';
 import ReelResult from '../components/ReelResult';
 import RepoCard from '../components/RepoCard';
 import AddReel from '../components/AddReel';
-import ChatPanel from '../components/ChatPanel';
+import AiAnswer from '../components/AiAnswer';
 import { LIVE_URL, liveSearch } from '../lib/live';
+import {
+  abortChatGeneration,
+  buildChatMessages,
+  buildGreetingReply,
+  buildInstantReply,
+  generateWithBrowserAI,
+  getChatModelState,
+  isChitchat,
+  onChatModelState,
+  resolveReplyAttachments,
+  retrieveForChat,
+  warmChatModel,
+  type ChatModelState,
+  type ChatTurn,
+} from '../lib/chat';
 
 const EXAMPLES = [
   'Apply to LinkedIn jobs automatically with AI',
@@ -55,14 +70,30 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
   const [qvec, setQvec] = useState<Float32Array | null>(null);
   const [active, setActive] = useState<string | null>(null);
   const [adding, setAdding] = useState(false);
-  const [chatOpen, setChatOpen] = useState(false);
   const [pinned, setPinned] = useState<ReelItem | null>(null);
   const [live, setLive] = useState<{ q: string; items: ReelItem[]; state: 'idle' | 'searching' | 'done'; note?: string }>({ q: '', items: [], state: 'idle' });
   const [modelP, setModelP] = useState(isReady() ? 1 : 0);
+  const [aiModel, setAiModel] = useState<ChatModelState>(getChatModelState);
+  const [aiReply, setAiReply] = useState<{
+    q: string;
+    text: string;
+    streaming: boolean;
+    reels: ReelItem[];
+    repos: Array<{ row: number; repo: Repo; why: string[] }>;
+  }>({ q: '', text: '', streaming: false, reels: [], repos: [] });
+  const chatHistory = useRef<ChatTurn[]>([]);
+  const seenReels = useRef<Set<string>>(new Set());
+  const seenRepos = useRef<Set<string>>(new Set());
   const box = useRef<HTMLTextAreaElement>(null);
   const [focused, setFocused] = useState(false);
 
+  // Auto-load both MiniLM embeddings and the browser AI model as soon as the page loads.
+  useEffect(() => {
+    warm();
+    warmChatModel();
+  }, []);
   useEffect(() => onLoad(setModelP), []);
+  useEffect(() => onChatModelState(setAiModel), []);
   useEffect(() => setDraft(query), [query]);
   useEffect(() => {
     let live = true;
@@ -122,6 +153,76 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
   const reelRepos = new Set(shownReels.map((h) => h.item.repo?.toLowerCase()));
   const repoOnly = repos ? repos.results.filter((x) => !reelRepos.has(data.repos[x.i].n.toLowerCase())).slice(0, strong.length ? 3 : 5) : [];
 
+  // Inline browser AI answer: runs automatically when the user searches (and upgrades once the model finishes loading).
+  useEffect(() => {
+    const q = query.trim();
+    if (!q) {
+      abortChatGeneration();
+      setAiReply({ q: '', text: '', streaming: false, reels: [], repos: [] });
+      return;
+    }
+
+    if (isChitchat(q)) {
+      setAiReply({ q, text: buildGreetingReply(data, pool.length), streaming: false, reels: [], repos: [] });
+      return;
+    }
+
+    // While the browser LLM is still downloading, AiAnswer displays the loading progress banner.
+    if (aiModel.status !== 'ready') {
+      setAiReply({ q, text: '', streaming: false, reels: [], repos: [] });
+      return;
+    }
+
+    let cancelled = false;
+    setAiReply({ q, text: '', streaming: true, reels: [], repos: [] });
+
+    void (async () => {
+      try {
+        const retrieval = await retrieveForChat(
+          q,
+          chatHistory.current,
+          pool,
+          data,
+          bm25,
+          seenReels.current,
+          seenRepos.current,
+        );
+        if (cancelled) return;
+
+        const promptMessages = buildChatMessages(q, chatHistory.current, retrieval, data);
+        const { text: replyText } = await generateWithBrowserAI(promptMessages, (partial) => {
+          if (!cancelled) {
+            setAiReply((prev) => (prev.q === q ? { ...prev, text: partial, streaming: true } : prev));
+          }
+        });
+        if (cancelled) return;
+
+        const finalReply = replyText.trim() || buildInstantReply(retrieval, data).text;
+        const attached = resolveReplyAttachments(finalReply, retrieval);
+        attached.reels.forEach((r) => seenReels.current.add(r.key));
+        attached.repos.forEach((r) => seenRepos.current.add(r.repo.n.toLowerCase()));
+        chatHistory.current = [
+          ...chatHistory.current.slice(-4),
+          { id: `u-${Date.now()}`, role: 'user', text: q, searchQuery: retrieval.effectiveQuery },
+          { id: `a-${Date.now() + 1}`, role: 'assistant', text: finalReply },
+        ];
+
+        setAiReply({ q, text: finalReply, streaming: false, reels: attached.reels, repos: attached.repos });
+      } catch {
+        if (!cancelled) {
+          setAiReply({ q, text: '', streaming: false, reels: [], repos: [] });
+        }
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+      abortChatGeneration();
+    };
+    // Trigger on new query or when the browser AI finishes loading.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [query, aiModel.status]);
+
   // Nothing in the index for this need → search Instagram live (free worker, cached and capped).
   const indexStrong = query.trim() && qvec ? rankReels(query, qvec, items, data).some((h) => h.relevance >= MATCH_MIN) : true;
   useEffect(() => {
@@ -149,7 +250,7 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
     setActive(k);
     if (innerWidth < 834) document.querySelector('.phone-col')?.scrollIntoView({ behavior: 'smooth' });
   };
-  // From the AI chatbot: ensure shard reels are present in the phone feed, then play immediately.
+  // From the inline AI card: ensure shard reels are present in the phone feed, then play immediately.
   const watchReelItem = useCallback((item: ReelItem) => {
     setPinned(item);
     setActive(item.key);
@@ -160,9 +261,30 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
     setQuery(q.trim());
     box.current?.blur();
   };
+  const clearAll = () => {
+    abortChatGeneration();
+    chatHistory.current = [];
+    seenReels.current.clear();
+    seenRepos.current.clear();
+    setPinned(null);
+    setDraft('');
+    setQuery('');
+  };
+
   const searching = !!query.trim();
   const typedHint = useTypedHint(EXAMPLES, !searching && !draft && !focused);
   const discoveryConnected = !!data.discovery && [data.discovery.stats.apify, data.discovery.stats.graph].some((s) => s === 'ok' || s.startsWith('ok ·') || s.startsWith('partial:'));
+
+  const aiStatusText =
+    aiModel.status === 'ready'
+      ? `● AI ready (${aiModel.device === 'webgpu' ? 'WebGPU' : 'CPU'})`
+      : aiModel.status === 'loading'
+        ? `loading browser AI ${aiModel.progress}%`
+        : modelP >= 1
+          ? '● understands meaning'
+          : modelP > 0
+            ? `loading language model ${Math.round(modelP * 100)}%`
+            : '';
 
   const rising = useMemo(
     () => data.repos.map((r, i) => ({ r, i })).filter(({ r }) => (r.mo.d7 ?? 0) > 0 && !r.a).sort((a, b) => (b.r.mo.d7 ?? 0) - (a.r.mo.d7 ?? 0)).slice(0, 12),
@@ -182,7 +304,7 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
                 value={draft}
                 rows={searching ? 1 : 3}
                 onChange={(e) => setDraft(e.target.value)}
-                onFocus={() => (warm(), setFocused(true))}
+                onFocus={() => setFocused(true)}
                 onBlur={() => setFocused(false)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' && !e.shiftKey) {
@@ -193,10 +315,14 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
                 placeholder={typedHint ? `${typedHint}▍` : HINT}
                 aria-label="Describe your problem"
               />
+              {aiModel.status === 'loading' && (
+                <div className="ask-progress" aria-label="Browser AI loading progress">
+                  <div className="chat-progress-bar" style={{ width: `${aiModel.progress}%` }} />
+                </div>
+              )}
               <div className="ask-bar">
-                {searching && <button type="button" className="link" onClick={() => (setDraft(''), setQuery(''))}>Clear</button>}
-                <span className={`mode${modelP >= 1 ? ' on' : ''}`}>{modelP >= 1 ? '● understands meaning' : modelP > 0 ? `loading language model ${Math.round(modelP * 100)}%` : ''}</span>
-                <button type="button" className="btn small ghost" onClick={() => setChatOpen(true)}>Ask AI</button>
+                {searching && <button type="button" className="link" onClick={clearAll}>Clear</button>}
+                <span className={`mode${aiModel.status === 'ready' || modelP >= 1 ? ' on' : ''}`}>{aiStatusText}</span>
                 <button className="btn primary" disabled={!draft.trim()}>Find the reel</button>
               </div>
             </form>
@@ -214,6 +340,18 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
             <AnimatePresence mode="wait">
               {searching ? (
                 <motion.div key={`r-${query}`} className="answers" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.18 }}>
+                  <AiAnswer
+                    modelState={aiModel}
+                    text={aiReply.q === query.trim() ? aiReply.text : ''}
+                    streaming={aiReply.q === query.trim() && aiReply.streaming}
+                    reels={aiReply.q === query.trim() ? aiReply.reels : []}
+                    repos={aiReply.q === query.trim() ? aiReply.repos : []}
+                    data={data}
+                    activeReelKey={active}
+                    onStop={abortChatGeneration}
+                    onWatchReel={watchReelItem}
+                    onOpenRepo={onOpen}
+                  />
                   {repos && <Understood facets={repos.facets} labels={data.ranking.labels} />}
                   {live.q === query && live.state === 'searching' && <div className="live-status"><i className="spin" aria-hidden="true" /> Searching Instagram for fresh reels on this…</div>}
                   {live.q === query && live.state === 'done' && live.note && <p className="fine">Live search: {live.note}</p>}
@@ -307,16 +445,6 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
         </>
       )}
       <AddReel data={data} open={adding} onClose={() => setAdding(false)} onChange={() => setVersion((v) => v + 1)} />
-      <ChatPanel
-        data={data}
-        pool={pool}
-        bm25={bm25}
-        open={chatOpen}
-        onOpenChange={setChatOpen}
-        activeReelKey={active}
-        onWatchReel={watchReelItem}
-        onOpenRepo={onOpen}
-      />
     </>
   );
 }
