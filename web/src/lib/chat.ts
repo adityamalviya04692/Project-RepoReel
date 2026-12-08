@@ -304,8 +304,25 @@ export function buildChatMessages(
   for (const turn of recent) {
     messages.push({ role: turn.role, content: cleanSnippet(turn.text, 220) });
   }
-  messages.push({ role: 'user', content: userMessage.trim() });
+  const hasCandidates = retrieval.reels.length > 0 || retrieval.repos.length > 0;
+  const userPrompt = hasCandidates
+    ? `User search: "${userMessage.trim()}"\nRecommend the best matching reel(s) and GitHub repo(s) from CANDIDATES in 2 short sentences using [R1]/[G1] citations.`
+    : userMessage.trim();
+  messages.push({ role: 'user', content: userPrompt });
   return messages;
+}
+
+/** Rejects degenerate ultra-short 0.5B completions (e.g. "AI Agent") so the user gets a grounded answer. */
+export function isWeakAiReply(replyText: string, retrieval: RetrievalResult): boolean {
+  const clean = replyText.replace(/\s+/g, ' ').trim();
+  if (clean.length < 28) return true;
+  if (!retrieval.reels.length && !retrieval.repos.length) return false;
+  const hasCitation = /\[(?:R|G)\d+\]/i.test(clean);
+  const lower = clean.toLowerCase();
+  const mentionsCandidate =
+    retrieval.reels.some((h) => (h.item.repo && lower.includes(h.item.repo.toLowerCase())) || (h.item.creator && lower.includes(h.item.creator.toLowerCase()))) ||
+    retrieval.repos.some((r) => lower.includes(r.repo.n.toLowerCase()) || lower.includes(r.repo.n.split('/')[1].toLowerCase()));
+  return !hasCitation && !mentionsCandidate;
 }
 
 /** Extracts verified ReelItems and Repos cited by the LLM, with a safety net if tags were omitted. */
@@ -395,7 +412,7 @@ export function buildInstantReply(
         ? ` covering **${top.repo}**`
         : '';
     const extra = reels.length > 1 ? ` I also pulled ${reels.length - 1} more close match${reels.length > 2 ? 'es' : ''} below.` : '';
-    const text = `Closest reel${contextNote} is from @${top.creator}${repoMention}.${extra} Tap **Watch in phone** to play it or **Open repo** to jump straight to GitHub.`;
+    const text = `Closest reel${contextNote} is from @${top.creator}${repoMention}.${extra} Tap **▶ Watch** to play it or **Repo ↗** to jump straight to GitHub.`;
 
     const shownReels = reels.slice(0, 3).map((h) => h.item);
     const reelRepoNames = new Set(shownReels.map((r) => r.repo?.toLowerCase()).filter(Boolean));

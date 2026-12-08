@@ -62,6 +62,7 @@ jobs:
         env:
           # A fine-grained PAT (public repo read) raises GraphQL limits; GITHUB_TOKEN works for this catalog size.
           GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FASTEMBED_CACHE_PATH: ${{ runner.temp }}/fastembed
           PYTHONUNBUFFERED: "1"
           RESUME_RUN: ${{ inputs.resume_from_run }}
@@ -79,7 +80,7 @@ jobs:
           fi
       - name: Keep raw bronze files for 7 days
         if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540499e92b66f43607fa02 # v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: bronze-${{ github.run_id }}
           path: data/bronze

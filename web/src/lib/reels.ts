@@ -91,15 +91,25 @@ export async function resolveRepo(data: Data, repo: string, caption: string): Pr
 
 /** Strips engagement-bait CTAs ('Comment TOP for all 10 repo links...') so raw captions stay readable. */
 export function cleanCaption(caption: string): string {
-  let t = (caption || '').replace(/https?:\/\/\S+|#[A-Za-z0-9_]+/g, ' ').replace(/\s+/g, ' ').trim();
-  const lead = /^(?:comment|drop|type|reply|write|dm|send|text)\s+["'“”'`*]?[A-Za-z0-9_+]{1,20}["'“”'`*]?(?:\s+(?:below|down\s+below|here|now|and|to|for)\b[^.!?\n]{0,60}?\b(?:repo\s+links|links|link|repos|repo|list|dm|bio)\b[.!?]?)?\s*/i;
-  for (let i = 0; i < 3; i++) {
-    const next = t.replace(lead, '').replace(/^[:\-–—|•·\s]+/, '').trim();
-    if (next === t) break;
-    t = next;
+  const lead = /^(?:comment|drop|type|reply|write|dm|send|text)\s+["'“”'`*]?[A-Za-z0-9_+]{1,20}["'“”'`*]?(?:\s+(?:below|down\s+below|here|now|and|to|for)\b[^.!?\n]{0,60}?\b(?:repo\s+links|repo\s+link|links|link|repos|repo|list|dm|bio|playbook|tools|tool|guide|code|access|prompts|prompt)(?:\s*[+&]\s*[^.!?\n]{0,60}?\b(?:playbook|guide|list|links|repos)\b)?[.!?]?)?\s*/i;
+  const ctaSentence = /\b(comment\s+["'“”']?\w+|dm\s+(me|you)|send\s+you\s+(?:the\s+|all\s+)?\d*\s*(?:link|links|repo|repos)|link\s+in\s+(?:my\s+)?bio|follow\s+(?:me|for\s+more)|save\s+this\s+(?:reel|post)|share\s+this\s+with|share\s+and\s+save|save\s*(?:&|and)\s*send|before\s+this\s+(?:is\s+deleted|gets\s+deleted))\b/i;
+
+  const kept: string[] = [];
+  for (const rawLine of (caption || '').split(/\r?\n/)) {
+    let line = rawLine.replace(/https?:\/\/\S+|#[A-Za-z0-9_]+/g, ' ').replace(/^[:\-–—|•·\s]+/, '').trim();
+    if (!line) continue;
+    for (let i = 0; i < 3; i++) {
+      const next = line.replace(lead, '').replace(/^[:\-–—|•·\s]+/, '').trim();
+      if (next === line) break;
+      line = next;
+    }
+    if (!line) continue;
+    for (const part of line.split(/(?<=[.!?])\s+/)) {
+      const p = part.replace(/^[:\-–—|•·\s]+/, '').trim();
+      if (p.length >= 8 && !ctaSentence.test(p)) kept.push(p);
+    }
   }
-  const parts = t.split(/(?<=[.!?])\s+|\n+/).filter((s) => s.trim().length >= 8 && !/\b(comment\s+["'“”']?\w+|dm\s+(me|you)|send\s+you\s+(?:the\s+|all\s+)?\d*\s*(?:link|links|repo|repos)|link\s+in\s+(?:my\s+)?bio|follow\s+(?:me|for\s+more))\b/i.test(s));
-  return (parts.join(' ') || t).replace(/\s+/g, ' ').trim();
+  return kept.join(' ').replace(/\s+/g, ' ').trim();
 }
 
 export function reelText(item: ReelItem, repo?: Repo): string {
@@ -192,11 +202,8 @@ export function itemsFromShard(list: Reel[], data: Data): ReelItem[] {
 
 /** A search query from a caption whose repo isn't named: drop CTAs ("comment X"), tags, mentions and links. */
 export function captionQuery(caption: string): string {
-  const t = caption
-    .replace(/https?:\/\/\S+|[#@][\w.]+/g, ' ')
-    .split(/(?<=[.!?\n])\s+/)
-    .filter((s) => !/\b(comment|dm|link in bio|follow me|send you)\b/i.test(s))
-    .join(' ')
+  const t = cleanCaption(caption)
+    .replace(/@[\w.]+/g, ' ')
     .replace(/[^\p{L}\p{N}\s'’-]/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim();

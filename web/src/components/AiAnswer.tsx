@@ -52,7 +52,7 @@ export default function AiAnswer({
         <div className="ai-card-head">
           <span className="chat-avatar" aria-hidden="true">AI</span>
           <div className="ai-card-meta">
-            <b>Browser AI is loading ({modelState.progress}%)</b>
+            <b>{modelState.progress > 0 ? `Browser AI is loading (${modelState.progress}%)` : 'Browser AI is loading…'}</b>
             <small>Downloading Qwen2.5-0.5B once to your browser cache — instant matches are shown below and the AI answer will appear automatically when ready.</small>
           </div>
         </div>

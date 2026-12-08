@@ -79,7 +79,7 @@ export default function ReelResult({ it, data, n, active, onWatch, onDetails, on
               <b>Repo not named in the caption</b>
               <small>The creator shows it in the video. Watch the reel, or look for repos that match what it describes.</small>
             </span>
-            {onSearch && captionQuery(it.caption) && <button className="btn small ghost" onClick={() => onSearch(captionQuery(it.caption))}>Find matching repos</button>}
+            {onSearch && captionQuery(it.summary || it.caption) && <button className="btn small ghost" onClick={() => onSearch(captionQuery(it.summary || it.caption))}>Find matching repos</button>}
           </div>
         )}
         <div className="rr-actions" onClick={(e) => e.stopPropagation()}>

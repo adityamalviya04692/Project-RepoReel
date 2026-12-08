@@ -23,20 +23,21 @@ import numpy as np
 from .config import GITHUB_TOKEN
 from .rank import BM25, search_text, tokens
 
-SUMMARY_VERSION = 1
-GITHUB_MODELS_URL = "https://models.inference.ai.azure.com/chat/completions"
-GITHUB_MODELS_MODEL = os.environ.get("REPOREEL_SUMMARY_MODEL", "gpt-4o-mini")
+SUMMARY_VERSION = 2
+GITHUB_MODELS_URL = "https://models.github.ai/inference/chat/completions"
+GITHUB_MODELS_MODEL = os.environ.get("REPOREEL_SUMMARY_MODEL", "openai/gpt-4o-mini")
 LLM_BUDGET_PER_RUN = int(os.environ.get("REPOREEL_SUMMARY_LLM_MAX", "60"))
 
 # Engagement-bait / CTA patterns common on Instagram repo reels.
 _CTA_LEAD = re.compile(
     r"^(?:comment|drop|type|reply|write|dm|send|text)\s+[\"“”'`*]?[A-Za-z0-9_+]{1,20}[\"“”'`*]?"
-    r"(?:\s+(?:below|down\s+below|here|now|and|to|for)\b[^.!?\n]{0,60}?\b(?:repo\s+links|links|link|repos|repo|list|dm|bio)\b[.!?]?)?\s*",
+    r"(?:\s+(?:below|down\s+below|here|now|and|to|for)\b[^.!?\n]{0,60}?\b(?:repo\s+links|repo\s+link|links|link|repos|repo|list|dm|bio|playbook|tools|tool|guide|code|access|prompts|prompt)(?:\s*[+&]\s*[^.!?\n]{0,60}?\b(?:playbook|guide|list|links|repos)\b)?[.!?]?)?\s*",
     re.I,
 )
 _CTA_SENTENCE = re.compile(
     r"\b(comment\s+[\"“”']?\w+|dm\s+(me|you)|send\s+you\s+(the\s+|all\s+)?\d*\s*(link|links|repo|repos)|"
-    r"link\s+in\s+(my\s+)?bio|follow\s+(me|for\s+more)|save\s+this\s+(reel|post)|share\s+this\s+with)\b",
+    r"link\s+in\s+(my\s+)?bio|follow\s+(me|for\s+more)|save\s+this\s+(reel|post)|share\s+this\s+with|"
+    r"share\s+and\s+save|save\s*(&|and)\s*send|before\s+this\s+(?:is\s+deleted|gets\s+deleted))\b",
     re.I,
 )
 _URLS_TAGS = re.compile(r"https?://\S+|#[A-Za-z0-9_]+|@[A-Za-z0-9._]+")
@@ -50,17 +51,24 @@ def strip_cta(caption: str) -> str:
         return ""
     text = _EMOJI_NOISE.sub(" ", caption)
     text = _URLS_TAGS.sub(" ", text)
-    # Remove leading CTA phrases even when not separated by punctuation (common in IG captions).
-    for _ in range(3):
-        cleaned = _CTA_LEAD.sub("", text.strip()).strip(" :-–—|•·\n")
-        if cleaned == text.strip():
-            break
-        text = cleaned
-    # Split into sentences/lines and drop pure CTA sentences.
-    parts = [p.strip(" :-–—|•·") for p in re.split(r"(?<=[.!?])\s+|\n+", text) if p.strip()]
-    kept = [p for p in parts if not _CTA_SENTENCE.search(p) and len(p) >= 8]
-    out = _WS.sub(" ", " ".join(kept)).strip()
-    return out
+    # Process line-by-line first so unpunctuated leading/trailing CTA lines ('Comment "RUST" ... + playbook\n\n...') drop cleanly.
+    kept: list[str] = []
+    for raw_line in text.splitlines():
+        line = raw_line.strip(" :-–—|•·\t")
+        if not line:
+            continue
+        for _ in range(3):
+            cleaned = _CTA_LEAD.sub("", line).strip(" :-–—|•·\t")
+            if cleaned == line:
+                break
+            line = cleaned
+        if not line:
+            continue
+        for part in re.split(r"(?<=[.!?])\s+", line):
+            p = part.strip(" :-–—|•·")
+            if len(p) >= 8 and not _CTA_SENTENCE.search(p):
+                kept.append(p)
+    return _WS.sub(" ", " ".join(kept)).strip()
 
 
 def _trim_sentence(text: str, max_len: int = 240) -> str:
@@ -170,10 +178,13 @@ def _llm_summary(
     repo: Optional[dict],
     inferred: list[dict],
     token: str,
-) -> Optional[str]:
-    """Calls GitHub Models (free with GITHUB_TOKEN) for a crisp 1-2 sentence summary; returns None on failure."""
+) -> tuple[Optional[str], bool]:
+    """Calls GitHub Models (free with GITHUB_TOKEN) for a crisp 1-2 sentence summary.
+
+    Returns `(summary, auth_fatal)` where `auth_fatal` is True only on 401/403.
+    """
     if not token:
-        return None
+        return None, True
     context_parts = []
     if repo:
         context_parts.append(
@@ -190,14 +201,14 @@ def _llm_summary(
     payload = {
         "model": GITHUB_MODELS_MODEL,
         "temperature": 0.2,
-        "max_tokens": 110,
+        "max_tokens": 120,
         "response_format": {"type": "json_object"},
         "messages": [
             {
                 "role": "system",
                 "content": (
                     "You write concise 1-2 sentence descriptions for developer Instagram reels about GitHub repositories. "
-                    "Rules: (1) Remove all engagement bait like 'Comment X for link' or 'DM me'. "
+                    "Rules: (1) Remove all engagement bait like 'Comment X for link', 'Share and save', or 'DM me'. "
                     "(2) Clearly state what the tool/repo does with key technical keywords so developers understand it immediately. "
                     "(3) Always include the exact owner/repo name if provided in Matched repo or Likely catalog repos. "
                     "(4) Return strict JSON: {\"summary\": \"...\"} under 220 characters."
@@ -209,19 +220,32 @@ def _llm_summary(
     try:
         r = httpx.post(
             GITHUB_MODELS_URL,
-            headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Accept": "application/vnd.github+json",
+                "X-GitHub-Api-Version": "2022-11-28",
+                "Content-Type": "application/json",
+            },
             json=payload,
             timeout=15,
         )
+        if r.status_code in (401, 403):
+            return None, True
         if r.status_code != 200:
-            return None
+            return None, False
         content = r.json()["choices"][0]["message"]["content"]
         summary = _WS.sub(" ", str(json.loads(content).get("summary") or "")).strip()
         if not summary or len(summary) < 15 or _CTA_SENTENCE.search(summary):
-            return None
-        return _trim_sentence(summary, 240)
+            return None, False
+        # Guarantee the exact owner/repo name appears when known/inferred.
+        required_name = repo["full_name"] if repo else (inferred[0]["full_name"] if inferred else None)
+        if required_name and required_name.lower() not in summary.lower():
+            short = required_name.split("/")[1].lower()
+            if short not in summary.lower():
+                summary = f"{required_name}: {summary}"
+        return _trim_sentence(summary, 240), False
     except Exception:
-        return None
+        return None, False
 
 
 def audit_reels(
@@ -239,9 +263,10 @@ def audit_reels(
 ) -> dict[str, int]:
     """Audits new/unaudited reels: infers missing repos, writes 1-2 sentence summaries, caches on history."""
     bm25 = BM25([tokens(search_text(r)) for r in repos]) if repos else None
-    api_token = token or GITHUB_TOKEN
+    api_token = token or os.environ.get("GITHUB_MODELS_TOKEN") or GITHUB_TOKEN
     llm_left = llm_budget if (allow_llm and api_token) else 0
     llm_disabled = False
+    transient_failures = 0
 
     stats = {"audited": 0, "cached": 0, "llm": 0, "fallback": 0, "inferred_repos": 0}
 
@@ -272,13 +297,17 @@ def audit_reels(
         # Step 2: Generate concise 1-2 sentence summary (GitHub Models free tier → deterministic fallback).
         summary: Optional[str] = None
         if llm_left > 0 and not llm_disabled:
-            summary = _llm_summary(r.get("caption") or "", ocr_str, repo, inferred, api_token)
+            summary, auth_fatal = _llm_summary(r.get("caption") or "", ocr_str, repo, inferred, api_token)
             if summary:
                 llm_left -= 1
+                transient_failures = 0
                 stats["llm"] += 1
-            else:
-                # Stop hammering the endpoint if token lacks models:read permission or rate-limited.
+            elif auth_fatal:
                 llm_disabled = True
+            else:
+                transient_failures += 1
+                if transient_failures >= 3:
+                    llm_disabled = True
 
         if not summary:
             summary = deterministic_summary(r.get("caption") or "", repo, inferred)

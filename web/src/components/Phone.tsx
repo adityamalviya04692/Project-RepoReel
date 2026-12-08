@@ -166,6 +166,15 @@ export default function Phone({
                       <span className="sr-text"><b>{it.repo.split('/')[1]}</b><small>{it.repo.split('/')[0]}</small></span>
                       <a className="btn primary small" href={`https://github.com/${it.repo}`} target="_blank" rel="noreferrer">Open repo</a>
                     </>
+                  ) : it.inferredRepos?.length ? (
+                    <>
+                      <img className="avatar" src={`https://github.com/${it.inferredRepos[0].split('/')[0]}.png?size=64`} alt="" width="32" height="32" loading="lazy" />
+                      <span className="sr-text">
+                        <b>{it.inferredRepos[0].split('/')[1]}</b>
+                        <small>{it.inferredRepos[0].split('/')[0]} · matched from reel</small>
+                      </span>
+                      <a className="btn primary small" href={`https://github.com/${it.inferredRepos[0]}`} target="_blank" rel="noreferrer">Open repo</a>
+                    </>
                   ) : (
                     <span className="sr-text"><small>Repo not identified yet</small></span>
                   )}

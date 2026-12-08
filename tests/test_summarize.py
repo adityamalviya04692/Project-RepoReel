@@ -22,6 +22,18 @@ def test_strip_cta_removes_comment_spam():
     assert "#github" not in cleaned2
     assert "Cloudflare's security skill" in cleaned2
 
+    cap3 = 'Share and save before this is deleted. 👀\n\nA free tool on GitHub that cuts the “no” out of an AI.'
+    cleaned3 = strip_cta(cap3)
+    assert "share and save" not in cleaned3.lower()
+    assert "before this is deleted" not in cleaned3.lower()
+    assert "A free tool on GitHub" in cleaned3
+
+    cap4 = 'Comment “RUST” for the repo link + my free Rust playbook\n\nScared to rewrite your app? Rust Anything verifies your agent.'
+    cleaned4 = strip_cta(cap4)
+    assert "playbook" not in cleaned4.lower()
+    assert "comment" not in cleaned4.lower()
+    assert "Scared to rewrite your app?" in cleaned4
+
 
 def test_deterministic_summary_with_matched_repo():
     repo = {

@@ -20,6 +20,7 @@ import {
   generateWithBrowserAI,
   getChatModelState,
   isChitchat,
+  isWeakAiReply,
   onChatModelState,
   resolveReplyAttachments,
   retrieveForChat,
@@ -168,7 +169,7 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
     }
 
     // While the browser LLM is still downloading, AiAnswer displays the loading progress banner.
-    if (aiModel.status !== 'ready') {
+    if (aiModel.status === 'loading' || aiModel.status === 'idle') {
       setAiReply({ q, text: '', streaming: false, reels: [], repos: [] });
       return;
     }
@@ -189,6 +190,13 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
         );
         if (cancelled) return;
 
+        // If the browser LLM failed to initialize (e.g. low RAM / blocked hub), show the instant semantic answer.
+        if (aiModel.status === 'error') {
+          const instant = buildInstantReply(retrieval, data);
+          setAiReply({ q, text: instant.text, streaming: false, reels: instant.reels, repos: instant.repos });
+          return;
+        }
+
         const promptMessages = buildChatMessages(q, chatHistory.current, retrieval, data);
         const { text: replyText } = await generateWithBrowserAI(promptMessages, (partial) => {
           if (!cancelled) {
@@ -197,7 +205,8 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
         });
         if (cancelled) return;
 
-        const finalReply = replyText.trim() || buildInstantReply(retrieval, data).text;
+        const trimmed = replyText.trim();
+        const finalReply = trimmed && !isWeakAiReply(trimmed, retrieval) ? trimmed : buildInstantReply(retrieval, data).text;
         const attached = resolveReplyAttachments(finalReply, retrieval);
         attached.reels.forEach((r) => seenReels.current.add(r.key));
         attached.repos.forEach((r) => seenRepos.current.add(r.repo.n.toLowerCase()));
@@ -210,7 +219,15 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
         setAiReply({ q, text: finalReply, streaming: false, reels: attached.reels, repos: attached.repos });
       } catch {
         if (!cancelled) {
-          setAiReply({ q, text: '', streaming: false, reels: [], repos: [] });
+          try {
+            const retrieval = await retrieveForChat(q, chatHistory.current, pool, data, bm25, seenReels.current, seenRepos.current);
+            if (!cancelled) {
+              const instant = buildInstantReply(retrieval, data);
+              setAiReply({ q, text: instant.text, streaming: false, reels: instant.reels, repos: instant.repos });
+            }
+          } catch {
+            if (!cancelled) setAiReply({ q, text: '', streaming: false, reels: [], repos: [] });
+          }
         }
       }
     })();
@@ -219,9 +236,9 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
       cancelled = true;
       abortChatGeneration();
     };
-    // Trigger on new query or when the browser AI finishes loading.
+    // Trigger on new query, when the browser AI status settles, or when initial curated items finish loading.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [query, aiModel.status]);
+  }, [query, aiModel.status, items.length > 0]);
 
   // Nothing in the index for this need → search Instagram live (free worker, cached and capped).
   const indexStrong = query.trim() && qvec ? rankReels(query, qvec, items, data).some((h) => h.relevance >= MATCH_MIN) : true;

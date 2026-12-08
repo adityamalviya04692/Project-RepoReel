@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Data, Repo } from './data';
-import type { ReelItem } from './reels';
+import { cleanCaption, type ReelItem } from './reels';
 import {
   buildChatMessages,
   buildInstantReply,
@@ -8,6 +8,7 @@ import {
   findDirectRepoMatch,
   isChitchat,
   isFollowUp,
+  isWeakAiReply,
   resolveReplyAttachments,
   wantsDifferent,
   type ChatTurn,
@@ -91,7 +92,21 @@ describe('chat grounding & citation resolution', () => {
     expect(msgs[0].content).toContain('[R1] @techcreator');
     expect(msgs[0].content).toContain('browser-use/browser-use');
     expect(msgs[0].content).toContain('[G1] browser-use/browser-use');
-    expect(msgs[msgs.length - 1]).toEqual({ role: 'user', content: 'AI agent for browser' });
+    expect(msgs[msgs.length - 1].role).toBe('user');
+    expect(msgs[msgs.length - 1].content).toContain('AI agent for browser');
+  });
+
+  it('flags degenerate ultra-short 0.5B replies so fallback triggers', () => {
+    expect(isWeakAiReply('AI Agent', retrieval)).toBe(true);
+    expect(isWeakAiReply('This looks helpful for your project.', retrieval)).toBe(true);
+    expect(isWeakAiReply('Check out [R1] by @techcreator covering browser-use/browser-use.', retrieval)).toBe(false);
+  });
+
+  it('strips multi-line engagement-bait CTAs in cleanCaption', () => {
+    const raw1 = 'Share and save before this is deleted. 👀\n\nA free tool on GitHub that cuts the “no” out of an AI.';
+    expect(cleanCaption(raw1)).toBe('A free tool on GitHub that cuts the “no” out of an AI.');
+    const raw2 = 'Comment “RUST” for the repo link + my free Rust playbook\n\nScared to rewrite your app?';
+    expect(cleanCaption(raw2)).toBe('Scared to rewrite your app?');
   });
 
   it('resolves explicit [R1] tags to verified reel items', () => {
