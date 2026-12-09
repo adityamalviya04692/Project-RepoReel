@@ -42,6 +42,17 @@
   "seen": 4,
   "verified": false
  },
+ "aadit.yaai": {
+  "business": true,
+  "checked": "2026-12-09",
+  "first_seen": "2026-12-09",
+  "followers": 5177,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
+ },
  "aarohi.inframe": {
   "apify_feed": "2026-10-28",
   "business": false,
@@ -564,6 +575,7 @@
   "verified": true
  },
  "bigvig_": {
+  "apify_feed": "2026-12-09",
   "business": false,
   "checked": "2026-12-08",
   "first_seen": "2026-12-08",
@@ -571,7 +583,7 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 8,
   "verified": false
  },
  "billy.coder": {
@@ -776,9 +788,9 @@
   "checked": "2026-11-01",
   "followers": 87191,
   "followers_source": "apify",
-  "kept": 5,
+  "kept": 6,
   "repo_reels": 1,
-  "seen": 9,
+  "seen": 10,
   "verified": false
  },
  "codexx.02": {
@@ -875,23 +887,25 @@
   "verified": true
  },
  "decodingai.vs": {
+  "apify_feed": "2026-12-09",
   "business": false,
   "checked": "2026-11-01",
   "followers": 122605,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 5,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "deepanshu_o7": {
+  "apify_feed": "2026-12-09",
   "business": false,
   "checked": "2026-11-15",
   "followers": 138933,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "deepseek": {
@@ -901,14 +915,15 @@
   "via": "princegupta.ai"
  },
  "deployskool": {
+  "apify_feed": "2026-12-09",
   "business": false,
   "checked": "2026-11-24",
   "first_seen": "2026-11-24",
   "followers": 21308,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 4,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 8,
   "verified": false
  },
  "desimadhurivibes": {
@@ -1812,6 +1827,11 @@
   "seen": 1,
   "verified": false
  },
+ "mouredev": {
+  "first_seen": "2026-12-09",
+  "followers": null,
+  "seen": 1
+ },
  "mqkhilji": {
   "business": false,
   "checked": "2026-11-11",
@@ -2489,6 +2509,11 @@
   "seen": 2,
   "verified": true
  },
+ "siddking2_yt": {
+  "first_seen": "2026-12-09",
+  "followers": null,
+  "seen": 1
+ },
  "simplydigital.gr": {
   "business": false,
   "checked": "2026-11-25",
@@ -2900,7 +2925,7 @@
   "followers": 1287557,
   "followers_source": "apify",
   "kept": 1,
-  "repo_reels": 0,
+  "repo_reels": 1,
   "seen": 1,
   "verified": true
  },

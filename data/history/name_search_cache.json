@@ -137,6 +137,10 @@
 "full_name": "a11yproject/a11yproject.com",
 "stars": 3913
 },
+"a17": {
+"full_name": "milesmcc/a17t",
+"stars": 506
+},
 "aarohiinframe": null,
 "abacusai": {
 "full_name": "abacusai/Long-Context",
@@ -832,6 +836,7 @@
 "full_name": "GmAbhishek/AppDevelopment",
 "stars": 16
 },
+"appflowie": null,
 "appflowy": {
 "full_name": "AppFlowy-IO/AppFlowy",
 "stars": 77977
@@ -927,6 +932,10 @@
 "auto-detects": {
 "full_name": "gurpreet319/Automatic-Lights-Fans-detects-human-being-and-can-be-turn-ON-OFF-using-claps.",
 "stars": 1
+},
+"auto-replies": {
+"full_name": "joshuaquek/auto-expand-collapsed-replies-msteamsweb",
+"stars": 3
 },
 "auto-routes": {
 "full_name": "lmc999/auto-add-routes",
@@ -1144,6 +1153,10 @@
 "c99": {
 "full_name": "libav/c99-to-c89",
 "stars": 275
+},
+"cache-aside": {
+"full_name": "BooksCup/cache-aside-pattern",
+"stars": 5
 },
 "calculator": {
 "full_name": "microsoft/calculator",
@@ -1409,6 +1422,14 @@
 "full_name": "urfetdemirtas/CloudflareR2Uploader",
 "stars": 6
 },
+"cloudfront": {
+"full_name": "aws-solutions/dynamic-image-transformation-for-amazon-cloudfront",
+"stars": 1473
+},
+"cloudwatch": {
+"full_name": "monitoringartist/grafana-aws-cloudwatch-dashboards",
+"stars": 2271
+},
 "club": {
 "full_name": "kodecocodes/swift-algorithm-club",
 "stars": 29059
@@ -1476,6 +1497,10 @@
 "codewithme": {
 "full_name": "codewithme/main-curriculum",
 "stars": 24
+},
+"coding-agent": {
+"full_name": "sanbuphy/learn-coding-agent",
+"stars": 12325
 },
 "coding-focused": {
 "full_name": "fastlion5857-1k7ob/deliverable-focused-coding-practice",
@@ -1731,6 +1756,10 @@
 "stars": 17
 },
 "crivlock": null,
+"crowdstrike": {
+"full_name": "CrowdStrike/CRT",
+"stars": 765
+},
 "crypto": {
 "full_name": "cryptomator/cryptomator",
 "stars": 16604
@@ -1828,6 +1857,10 @@
 "d-tier": {
 "full_name": "microsoft/ActiveDirectoryTierModel",
 "stars": 416
+},
+"d1": {
+"full_name": "JacobLinCool/d1-manager",
+"stars": 654
 },
 "d4vinci": {
 "full_name": "D4Vinci/Scrapling",
@@ -2216,6 +2249,10 @@
 "full_name": "daxv18iiph/double-checks",
 "stars": 0
 },
+"double-click": {
+"full_name": "nenning/DoubleClickFix",
+"stars": 281
+},
 "double-take": {
 "full_name": "jakowenko/double-take",
 "stars": 1446
@@ -2273,9 +2310,17 @@
 "full_name": "SouzaLuis/EcommerceSolutions",
 "stars": 2
 },
+"ed25519": {
+"full_name": "dalek-cryptography/ed25519-dalek",
+"stars": 701
+},
 "edge-drop": {
 "full_name": "Deepender25/Edge-Drop",
 "stars": 857
+},
+"edit": {
+"full_name": "microsoft/monaco-editor",
+"stars": 47052
 },
 "edtech": {
 "full_name": "hkalant/awesome-edtech-tools",
@@ -2292,6 +2337,10 @@
 "eighty-four": {
 "full_name": "swzzl-com/nineteen-eighty-four",
 "stars": 7
+},
+"elasticache": {
+"full_name": "aws-samples/elasticache-refarch-chatapp",
+"stars": 149
 },
 "elder-plinius": {
 "full_name": "elder-plinius/CL4R1T4S",
@@ -3009,6 +3058,10 @@
 "full_name": "hanwckf/wax220-gpl",
 "stars": 19
 },
+"gpl-3": {
+"full_name": "TTimo/doom3.gpl",
+"stars": 4649
+},
 "gpt-4": {
 "full_name": "nomic-ai/gpt4all",
 "stars": 77352
@@ -3353,6 +3406,14 @@
 "full_name": "rmusser01/Infosec_Reference",
 "stars": 6008
 },
+"ingest": {
+"full_name": "bruin-data/ingestr",
+"stars": 4062
+},
+"insert-technology": {
+"full_name": "golapkamal/Build-your-own-insert-technology",
+"stars": 0
+},
 "insta": {
 "full_name": "Nyr/openvpn-install",
 "stars": 20680
@@ -3515,6 +3576,10 @@
 "k3": {
 "full_name": "k3s-io/k3s",
 "stars": 34245
+},
+"k6": {
+"full_name": "grafana/k6",
+"stars": 32508
 },
 "kaoru0822-kitauji": {
 "full_name": "kaoru0822-kitauji/awesome-kyoani",
@@ -3899,9 +3964,17 @@
 "full_name": "SouthsideProgramer/M5stick2",
 "stars": 0
 },
+"m7": {
+"full_name": "fin-ger/logitech-m720-config",
+"stars": 101
+},
 "macbook": {
 "full_name": "davidjo/snd_hda_macbookpro",
 "stars": 504
+},
+"machine-readable": {
+"full_name": "lpmi-13/machine_readable_wordlists",
+"stars": 36
 },
 "machinelearningdev": {
 "full_name": "sulhanfuadi/machineLearningDevelopment-dicodingCourse",
@@ -4226,6 +4299,10 @@
 "full_name": "opencomputeproject/OCP-Multipath-Reliable-Connection",
 "stars": 34
 },
+"multi-phase": {
+"full_name": "fbaiodias/phaser-multiplayer-game",
+"stars": 307
+},
 "multi-step": {
 "full_name": "Marcosfitzsimons/multi-step-form",
 "stars": 333
@@ -4303,6 +4380,7 @@
 "full_name": "santosh-d3vpl3x/neondb-self-hosted",
 "stars": 7
 },
+"netflix-clene": null,
 "netflix-style": {
 "full_name": "Nikhil22/netflix-style-recommender",
 "stars": 76
@@ -4320,6 +4398,10 @@
 "stars": 1827
 },
 "neuralninjaaa": null,
+"newpipe": {
+"full_name": "TeamNewPipe/NewPipe",
+"stars": 41298
+},
 "news": {
 "full_name": "newsnext/newsnow",
 "stars": 22152
@@ -4441,9 +4523,17 @@
 "full_name": "Wakoma/OfflineAI",
 "stars": 70
 },
+"ofl-1": {
+"full_name": "CPqD/nox13oflib",
+"stars": 12
+},
 "omni": {
 "full_name": "cheaper-inference/OmniRoute",
 "stars": 91656
+},
+"on-call": {
+"full_name": "WisteFinch/Helldivers2CallForStratagemsOnPhone",
+"stars": 156
 },
 "on-device": {
 "full_name": "jomjol/AI-on-the-edge-device",
@@ -4859,6 +4949,10 @@
 "plutostack": {
 "full_name": "plutostack/varify",
 "stars": 0
+},
+"point-in-time": {
+"full_name": "abinav2307/azure-cosmosdb-custom-pointInTimeRestore",
+"stars": 12
 },
 "ponytailai": {
 "full_name": "47thtechcorner/RayCodes_PonytailAI",
@@ -5374,6 +5468,10 @@
 "full_name": "zhaoxuya520/reverse-skill",
 "stars": 43206
 },
+"reverse-engineered": {
+"full_name": "alexgaoth/awesome-reverse-engineered",
+"stars": 1815
+},
 "reverseapiengineer": null,
 "reverseengineer": {
 "full_name": "0xZ0F/Z0FCourse_ReverseEngineering",
@@ -5412,6 +5510,10 @@
 "roopapp": {
 "full_name": "roopappricott/roopappricott",
 "stars": 0
+},
+"routinemiku": {
+"full_name": "RoutineMiku/apkstart",
+"stars": 11833
 },
 "rtldesign": {
 "full_name": "sean-galloway/RTLDesignSherpa",
@@ -5462,6 +5564,10 @@
 "s3-compatible": {
 "full_name": "PhantomPhoton/S3-Compatible",
 "stars": 74
+},
+"saa08": {
+"full_name": "SAA0817/SAA0817",
+"stars": 2
 },
 "saas": {
 "full_name": "nextjs/saas-starter",
@@ -5768,6 +5874,10 @@
 "full_name": "Solomon-Raja-3006/SoloBuilder",
 "stars": 0
 },
+"sonarqube": {
+"full_name": "SonarSource/sonarqube",
+"stars": 11247
+},
 "sora": {
 "full_name": "hiroi-sora/Umi-OCR",
 "stars": 48329
@@ -5829,6 +5939,14 @@
 "stars": 23
 },
 "srilankatech": null,
+"ssh-copy-id": {
+"full_name": "beautifulcode/ssh-copy-id-for-OSX",
+"stars": 884
+},
+"ssh-keygen": {
+"full_name": "ericvicenti/ssh-keygen",
+"stars": 65
+},
 "stack": {
 "full_name": "fastapi/full-stack-fastapi-template",
 "stars": 46134
@@ -5856,6 +5974,14 @@
 "stay": {
 "full_name": "adamcooke/staytus",
 "stars": 2175
+},
+"step-b": {
+"full_name": "dvgodoy/PyTorchStepByStep",
+"stars": 1506
+},
+"step-by-st": {
+"full_name": "dvgodoy/PyTorchStepByStep",
+"stars": 1506
 },
 "step-by-step": {
 "full_name": "dvgodoy/PyTorchStepByStep",
@@ -6318,9 +6444,17 @@
 "full_name": "SolyOcio/https-github.com-trendingtechbiz-CalQRs",
 "stars": 2
 },
+"tricks": {
+"full_name": "microsoft/vscode-tips-and-tricks",
+"stars": 9016
+},
 "truenas": {
 "full_name": "truenas/middleware",
 "stars": 2617
+},
+"trunk-based": {
+"full_name": "cgbystrom/awesome-trunk-based-dev",
+"stars": 78
 },
 "tubeguruji": {
 "full_name": "mdshorif-islam/TubeGuruji",
@@ -6454,6 +6588,14 @@
 "v2": {
 "full_name": "2dust/v2rayN",
 "stars": 119685
+},
+"v2rayne": {
+"full_name": "mashtykhafan/V2raynew",
+"stars": 0
+},
+"v2rayng": {
+"full_name": "2dust/v2rayNG",
+"stars": 67432
 },
 "v3": {
 "full_name": "deepseek-ai/DeepSeek-V3",
@@ -6765,6 +6907,10 @@
 "full_name": "lucasmartinsribeiro/WellOrganized",
 "stars": 3
 },
+"well-written": {
+"full_name": "dhamaniasad/well-written-docs",
+"stars": 6
+},
 "whatsapp": {
 "full_name": "wwebjs/whatsapp-web.js",
 "stars": 22836
@@ -6797,6 +6943,7 @@
 "full_name": "antatura/WindowsTools",
 "stars": 54
 },
+"wio8e": null,
 "wisperflow": {
 "full_name": "ydvSajal/Not_Wisperflow",
 "stars": 3
@@ -6837,6 +6984,10 @@
 "full_name": "xni/WorkspaceSettings",
 "stars": 1
 },
+"x3": {
+"full_name": "vert-x3/vertx-examples",
+"stars": 3573
+},
 "x64": {
 "full_name": "x64dbg/x64dbg",
 "stars": 50515
@@ -6857,6 +7008,10 @@
 "yoinks": {
 "full_name": "pablostanley/yoinks",
 "stars": 7156
+},
+"your-server": {
+"full_name": "ArteffCods/How-to-completely-hide-your-Minecraft-server-plugins",
+"stars": 215
 },
 "youtube": {
 "full_name": "ytdl-org/youtube-dl",
