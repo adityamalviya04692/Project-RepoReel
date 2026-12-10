@@ -43,14 +43,15 @@
   "verified": false
  },
  "aadit.yaai": {
+  "apify_feed": "2026-12-10",
   "business": true,
   "checked": "2026-12-09",
   "first_seen": "2026-12-09",
   "followers": 5177,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 8,
+  "repo_reels": 3,
+  "seen": 8,
   "verified": false
  },
  "aarohi.inframe": {
@@ -102,6 +103,11 @@
   "repo_reels": 0,
   "seen": 3,
   "verified": false
+ },
+ "adriana.saty": {
+  "first_seen": "2026-12-10",
+  "followers": null,
+  "seen": 1
  },
  "adrienbeyk": {
   "apify_feed": "2026-12-03",
@@ -354,6 +360,17 @@
   "first_seen": "2026-11-29",
   "followers": null,
   "seen": 1
+ },
+ "andrew.vnce": {
+  "business": false,
+  "checked": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "followers": 4810,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
  },
  "andycufari": {
   "business": false,
@@ -693,9 +710,9 @@
   "checked": "2026-11-11",
   "followers": 9286,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 9,
+  "seen": 10,
   "verified": false
  },
  "carterperez.dev": {
@@ -927,23 +944,25 @@
   "verified": false
  },
  "desimadhurivibes": {
+  "apify_feed": "2026-12-10",
   "business": true,
   "checked": "2026-11-05",
   "followers": 21844,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "devwithsmile": {
+  "apify_feed": "2026-12-10",
   "business": false,
   "checked": "2026-11-10",
   "followers": 789,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "difathenextlevel": {
@@ -972,14 +991,15 @@
   "seen": 1
  },
  "drcintas": {
+  "apify_feed": "2026-12-10",
   "business": false,
   "checked": "2026-10-27",
   "first_seen": "2026-10-24",
   "followers": 164042,
   "followers_source": "apify",
-  "kept": 16,
+  "kept": 21,
   "repo_reels": 0,
-  "seen": 16,
+  "seen": 24,
   "verified": true
  },
  "drk_talks": {
@@ -1288,6 +1308,11 @@
   "repo_reels": 1,
   "seen": 1,
   "verified": false
+ },
+ "hyperprostranstvo": {
+  "first_seen": "2026-12-10",
+  "followers": null,
+  "seen": 1
  },
  "hyugalabs": {
   "business": false,
@@ -1794,6 +1819,17 @@
   "followers": null,
   "seen": 1
  },
+ "mobileappdaily_": {
+  "business": false,
+  "checked": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "followers": 312175,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "moeeztech_ai": {
   "business": false,
   "checked": "2026-11-10",
@@ -2046,6 +2082,11 @@
   "followers": null,
   "seen": 1
  },
+ "patrickblumenscheinai": {
+  "first_seen": "2026-12-10",
+  "followers": null,
+  "seen": 1
+ },
  "patrickwoo76": {
   "business": false,
   "checked": "2026-11-12",
@@ -2092,6 +2133,12 @@
   "first_seen": "2026-11-24",
   "followers": null,
   "seen": 1
+ },
+ "playwright": {
+  "first_seen": "2026-12-10",
+  "followers": null,
+  "probe": "pending",
+  "via": "aadit.yaai"
  },
  "pluto.careers": {
   "business": false,
@@ -2326,9 +2373,9 @@
   "checked": "2026-11-05",
   "followers": 4527,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 2,
   "verified": false
  },
  "rollins.io": {
@@ -3007,6 +3054,17 @@
   "followers": null,
   "probe": "pending",
   "via": "yournishaant"
+ },
+ "tusharvakt": {
+  "business": false,
+  "checked": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "followers": 13937,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
  },
  "umertells": {
   "business": false,

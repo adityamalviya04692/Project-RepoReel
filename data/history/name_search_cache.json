@@ -20,6 +20,10 @@
 "full_name": "MiSTer-devel/TurboGrafx16_MiSTer",
 "stars": 108
 },
+"10-months": {
+"full_name": "Drimdave/100-Days-of-DS---Going-Pro-In-3-Months",
+"stars": 4
+},
 "10-question": {
 "full_name": "Saran-pariyar/100_Days_Of_Frontend_Interview_Questions",
 "stars": 592
@@ -83,6 +87,10 @@
 "45-second": {
 "full_name": "Rafael-Aldana/second-day102d45",
 "stars": 1
+},
+"49-3": {
+"full_name": "SchmockLord/Hackintosh-Intel-i9-10900k-AsRock-Z490-Phantom-ITX-TB3",
+"stars": 158
 },
 "5-9b": {
 "full_name": "Taichu-AI/ZDTaichu5.0-9B",
@@ -264,6 +272,10 @@
 "full_name": "treygrainger/ai-powered-search",
 "stars": 417
 },
+"ai2": {
+"full_name": "allenai/ai2thor",
+"stars": 1841
+},
 "aiagency": {
 "full_name": "RiteshGenAI/AIAgencyOS",
 "stars": 7
@@ -417,6 +429,10 @@
 "stars": 2
 },
 "aiforanalytics": null,
+"aiforbusiness": {
+"full_name": "sreejoniroy23-commits/AIforBusiness",
+"stars": 2
+},
 "aiforcreators": {
 "full_name": "patrickloderai/aiforcreators",
 "stars": 0
@@ -783,6 +799,10 @@
 "anthropic": {
 "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
 "stars": 34939
+},
+"anti-bot": {
+"full_name": "Turing-Project/AntiFraudChatBot",
+"stars": 2210
 },
 "anti-detect": {
 "full_name": "zhaodice/qemu-anti-detection",
@@ -1270,6 +1290,10 @@
 "full_name": "wie-chandigarhuniversity/HacktoberFest-2022",
 "stars": 8
 },
+"chat": {
+"full_name": "f/prompts.chat",
+"stars": 179780
+},
 "chatbotdevelopment": {
 "full_name": "ArthurPimentell/chatBotDevelopment",
 "stars": 2
@@ -1382,6 +1406,14 @@
 "full_name": "Mintplex-Labs/anythingllm-hub-cli",
 "stars": 6
 },
+"clip": {
+"full_name": "router-for-me/CLIProxyAPI",
+"stars": 60426
+},
+"clippers": {
+"full_name": "lohanidamodar/flutter_custom_clippers",
+"stars": 327
+},
 "clone": {
 "full_name": "JCodesMore/ai-website-cloner-template",
 "stars": 37281
@@ -1413,6 +1445,10 @@
 "cloudflare": {
 "full_name": "cloudflare/security-audit-skill",
 "stars": 55782
+},
+"cloudflarebypass": {
+"full_name": "sarperavci/CloudflareBypassForScraping",
+"stars": 2672
 },
 "cloudflarepages": {
 "full_name": "Wudarensheng/CloudflarePages-ShortLink-Quicklink",
@@ -1756,6 +1792,10 @@
 "stars": 17
 },
 "crivlock": null,
+"crm": {
+"full_name": "krayin/laravel-crm",
+"stars": 24322
+},
 "crowdstrike": {
 "full_name": "CrowdStrike/CRT",
 "stars": 765
@@ -1915,6 +1955,7 @@
 "full_name": "datacareer-guide/datacareer-guide.github.io",
 "stars": 7
 },
+"datacenterathome": null,
 "dataportfolio": {
 "full_name": "Job-Pulache/DataPortfolio",
 "stars": 1
@@ -2322,6 +2363,7 @@
 "full_name": "microsoft/monaco-editor",
 "stars": 47052
 },
+"editingtips": null,
 "edtech": {
 "full_name": "hkalant/awesome-edtech-tools",
 "stars": 219
@@ -2337,6 +2379,10 @@
 "eighty-four": {
 "full_name": "swzzl-com/nineteen-eighty-four",
 "stars": 7
+},
+"eighty-six": {
+"full_name": "japaric-archived/eighty-six",
+"stars": 28
 },
 "elasticache": {
 "full_name": "aws-samples/elasticache-refarch-chatapp",
@@ -2512,6 +2558,10 @@
 "stars": 15808
 },
 "filmindustryai": null,
+"filmmaking": {
+"full_name": "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+"stars": 479
+},
 "fine-tune": {
 "full_name": "ronitsingh10/FineTune",
 "stars": 9967
@@ -2619,6 +2669,10 @@
 "full_name": "aosp-mirror/platform_frameworks_base",
 "stars": 10817
 },
+"free-for-creators": {
+"full_name": "skyzhao1223/free-for-creators",
+"stars": 134
+},
 "free-llm-api-resources": {
 "full_name": "jtig37/free-llm-api-resources",
 "stars": 146
@@ -2655,6 +2709,10 @@
 "freeapps": {
 "full_name": "PMZeroSkyline/FreeApps",
 "stars": 6
+},
+"freeassets": {
+"full_name": "sedds89/freeassets",
+"stars": 4
 },
 "freebies": {
 "full_name": "Revadike/epicgames-freebies-claimer",
@@ -3488,9 +3546,17 @@
 "full_name": "doma-itachi/Youtube-shorts-block",
 "stars": 306
 },
+"itlab": {
+"full_name": "itlab-vision/dl-benchmark",
+"stars": 37
+},
 "itprojects": {
 "full_name": "itprojects/InboxPager",
 "stars": 74
+},
+"ittips": {
+"full_name": "athos54/ittips",
+"stars": 0
 },
 "jaihanuman": {
 "full_name": "kailzxh/JaiHanumanFurniture",
@@ -3584,6 +3650,10 @@
 "kaoru0822-kitauji": {
 "full_name": "kaoru0822-kitauji/awesome-kyoani",
 "stars": 7
+},
+"kareemshoaib": {
+"full_name": "KareemShoaib/HediateyApp",
+"stars": 0
 },
 "karpathy": {
 "full_name": "multica-ai/andrej-karpathy-skills",
@@ -4012,6 +4082,10 @@
 "magentoopensource": {
 "full_name": "magentoopensource/docs",
 "stars": 4
+},
+"mai-transcribe": {
+"full_name": "Piyushjain1857/Youtube-Video-Transcribe-Summarizer_main",
+"stars": 3
 },
 "mail": {
 "full_name": "nylas/nylas-mail",
@@ -4444,6 +4518,10 @@
 "full_name": "nomadbsd/NomadBSD",
 "stars": 423
 },
+"no-code": {
+"full_name": "JuanCrg90/Clean-Code-Notes",
+"stars": 6134
+},
 "nocloud": {
 "full_name": "jalseth/nocloud-metadata-server",
 "stars": 44
@@ -4485,6 +4563,10 @@
 "notion": {
 "full_name": "notionnext-org/NotionNext",
 "stars": 11903
+},
+"nst_note": {
+"full_name": "saranchockan/NSTextView-Notepad",
+"stars": 2
 },
 "numpy": {
 "full_name": "numpy/numpy",
@@ -4646,6 +4728,10 @@
 "openclaw": {
 "full_name": "openclaw/openclaw",
 "stars": 392941
+},
+"opencut": {
+"full_name": "OpenCut-app/OpenCut",
+"stars": 100243
 },
 "opencv_contrib": {
 "full_name": "opencv/opencv_contrib",
@@ -4836,6 +4922,7 @@
 "full_name": "blaCCkHatHacEEkr/PENTESTING-BIBLE",
 "stars": 14004
 },
+"pequireuser": null,
 "per-clip": {
 "full_name": "Linus789/wl-clip-persist",
 "stars": 278
@@ -5163,6 +5250,10 @@
 "full_name": "yildiz442351/prowebsiteee",
 "stars": 2
 },
+"proxmox": {
+"full_name": "community-scripts/ProxmoxVE",
+"stars": 30290
+},
 "ps2": {
 "full_name": "xlenore/ps2-covers",
 "stars": 4803
@@ -5235,6 +5326,10 @@
 "qwen3": {
 "full_name": "QwenLM/Qwen3",
 "stars": 27698
+},
+"qwen4-35b-a3b": {
+"full_name": "tonyd2wild/Qwen4-35B-A3B-DGX-Spark",
+"stars": 47
 },
 "qwencoder": {
 "full_name": "XGenerationLab/XiYanSQL-QwenCoder",
@@ -5515,6 +5610,10 @@
 "full_name": "RoutineMiku/apkstart",
 "stars": 11833
 },
+"royalty-free": {
+"full_name": "Kazuhito00/royalty-free-360-degree-images",
+"stars": 7
+},
 "rtldesign": {
 "full_name": "sean-galloway/RTLDesignSherpa",
 "stars": 26
@@ -5611,6 +5710,10 @@
 "scheduling-app": {
 "full_name": "sebastianhaas/medical-appointment-scheduling",
 "stars": 152
+},
+"scrape": {
+"full_name": "ScrapeGraphAI/Scrapegraph-ai",
+"stars": 33117
 },
 "scrapegraph": {
 "full_name": "ScrapeGraphAI/Scrapegraph-ai",
@@ -5719,9 +5822,17 @@
 "full_name": "645187919/Stock-ServerBuilding",
 "stars": 9
 },
+"servermanagement": {
+"full_name": "cksgf/ServerManagement",
+"stars": 615
+},
 "serversetup": {
 "full_name": "noahpowers/ServerSetup",
 "stars": 20
+},
+"setup": {
+"full_name": "hwdsl2/setup-ipsec-vpn",
+"stars": 29239
 },
 "seven-agent": {
 "full_name": "sanyexieai/seven_chat_agent",
@@ -5793,6 +5904,10 @@
 "sivaji": {
 "full_name": "sivaji/Drupal-Media-Recorder",
 "stars": 2
+},
+"sixty-eight": {
+"full_name": "cmdl77/rane-sixty-eight-driver",
+"stars": 5
 },
 "sketch-to-3d": {
 "full_name": "dannystuart/sketch-to-3d",
@@ -6047,6 +6162,10 @@
 "full_name": "vitalets/react-native-extended-stylesheet",
 "stars": 2917
 },
+"sub-agents": {
+"full_name": "lst97/claude-code-sub-agents",
+"stars": 1718
+},
 "super-smart": {
 "full_name": "ankitshah009/Task-4-Large-scale-weakly-supervised-sound-event-detection-for-smart-cars",
 "stars": 67
@@ -6211,6 +6330,10 @@
 "technology": {
 "full_name": "aalansehaiyang/technology-talk",
 "stars": 14742
+},
+"techprojects": {
+"full_name": "JFI12/techprojects.se",
+"stars": 2
 },
 "techreels": {
 "full_name": "karelysdisla2-cmd/techreels",
@@ -6468,6 +6591,10 @@
 "full_name": "eTakazawa/stylegan-wasm-with-tvm",
 "stars": 4
 },
+"twenty-seven": {
+"full_name": "jpen365/five-hacks-for-twenty-seventeen",
+"stars": 25
+},
 "twitter": {
 "full_name": "twitter/the-algorithm",
 "stars": 73989
@@ -6698,6 +6825,10 @@
 "viralvideos": {
 "full_name": "FriesFlorian/viralvideos",
 "stars": 65
+},
+"virtualization": {
+"full_name": "Wenzel/awesome-virtualization",
+"stars": 1989
 },
 "virtualsky007": null,
 "vision": {
