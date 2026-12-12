@@ -1,20 +1,20 @@
 {
  "last": {
-  "finished": "2026-12-11T20:01:24+00:00",
-  "seconds": 1729.2,
+  "finished": "2026-12-12T18:34:56+00:00",
+  "seconds": 1398.0,
   "stages": [
    {
     "name": "discover \u00b7 GitHub search",
-    "seconds": 325.68,
+    "seconds": 330.4,
     "rows": {
-     "repos": 4289
+     "repos": 4287
     }
    },
    {
     "name": "hn \u00b7 Algolia mentions",
-    "seconds": 19.12,
+    "seconds": 22.52,
     "rows": {
-     "repos_mentioned": 3094
+     "repos_mentioned": 3056
     }
    },
    {
@@ -28,85 +28,85 @@
    },
    {
     "name": "reels \u00b7 discover on Instagram",
-    "seconds": 70.38,
+    "seconds": 83.9,
     "rows": {
-     "fetched": 52,
-     "history": 702,
-     "creators_seen": 386
+     "fetched": 54,
+     "history": 727,
+     "creators_seen": 388
     }
    },
    {
     "name": "enrich \u00b7 GitHub GraphQL",
-    "seconds": 730.05,
+    "seconds": 657.73,
     "rows": {
-     "repos": 4415,
-     "from_hn_or_reels": 133
+     "repos": 4412,
+     "from_hn_or_reels": 132
     }
    },
    {
     "name": "silver \u00b7 DuckDB transforms",
-    "seconds": 0.48,
+    "seconds": 0.39,
     "rows": {
-     "repos": 4412,
-     "snapshots": 199926,
-     "snapshot_days": 46
+     "repos": 4409,
+     "snapshots": 204335,
+     "snapshot_days": 47
     }
    },
    {
     "name": "embed \u00b7 all-MiniLM-L6-v2",
-    "seconds": 184.94,
+    "seconds": 111.81,
     "rows": {
-     "vectors": 4412,
+     "vectors": 4409,
      "dims": 384
     }
    },
    {
     "name": "match \u00b7 reels \u2192 repos",
-    "seconds": 296.8,
+    "seconds": 140.6,
     "rows": {
-     "reels": 702,
-     "matched": 158,
+     "reels": 727,
+     "matched": 172,
      "review_queue": 0
     }
    },
    {
     "name": "extend \u00b7 repos found in reels",
-    "seconds": 5.93,
+    "seconds": 5.98,
     "rows": {
-     "added": 24
+     "added": 27
     }
    },
    {
     "name": "audit \u00b7 summaries & missing repos",
-    "seconds": 2.0,
+    "seconds": 1.97,
     "rows": {
-     "audited": 32,
-     "cached": 670,
+     "audited": 47,
+     "cached": 680,
      "llm": 0,
-     "fallback": 32,
-     "inferred_repos": 9
+     "fallback": 47,
+     "inferred_repos": 11
     }
    },
    {
     "name": "creators \u00b7 discover & vet",
-    "seconds": 45.16,
+    "seconds": 7.04,
     "rows": {
-     "creators": 239,
-     "followers_filled": 3
+     "creators": 240,
+     "followers_filled": 1
     }
    },
    {
     "name": "score \u00b7 health, momentum, trust",
-    "seconds": 1.24,
+    "seconds": 0.98,
     "rows": {
      "repos": 4436,
-     "creators": 239,
-     "eligible_creators": 10
+     "creators": 240,
+     "eligible_creators": 11
     }
    },
    {
     "name": "quality \u00b7 checks",
-    "seconds": 0.02,
+    "seconds": 0.01,
     "rows": {
      "passed": 9,
      "warnings": 1,
@@ -115,7 +115,7 @@
    },
    {
     "name": "eval \u00b7 golden queries",
-    "seconds": 1.12,
+    "seconds": 0.82,
     "rows": {
      "queries": 12,
      "hit1": 0.25,
@@ -125,7 +125,7 @@
    },
    {
     "name": "gold \u00b7 publish site data",
-    "seconds": 22.56,
+    "seconds": 13.39,
     "rows": {
      "files": 7,
      "repos": 4436
@@ -161,12 +161,12 @@
    {
     "name": "catalog size stable",
     "status": "pass",
-    "detail": "4434 \u2192 4436 (+0%)"
+    "detail": "4436 \u2192 4436 (-0%)"
    },
    {
     "name": "reels reference known creators",
     "status": "pass",
-    "detail": "702 reels, 239 creators"
+    "detail": "727 reels, 240 creators"
    },
    {
     "name": "reels reference known repositories",
@@ -176,7 +176,7 @@
    {
     "name": "every reel matched to a repo",
     "status": "warn",
-    "detail": "571 unmatched (see review queue)"
+    "detail": "585 unmatched (see review queue)"
    },
    {
     "name": "plausible star velocity",
@@ -362,15 +362,9 @@
    ]
   },
   "catalog": 4436,
-  "snapshot_days": 46
+  "snapshot_days": 47
  },
  "history": [
-  {
-   "finished": "2026-11-10T11:38:19+00:00",
-   "seconds": 1559.7,
-   "catalog": 4352,
-   "failed": 0
-  },
   {
    "finished": "2026-11-11T11:19:12+00:00",
    "seconds": 1358.9,
@@ -542,6 +536,12 @@
   {
    "finished": "2026-12-11T20:01:24+00:00",
    "seconds": 1729.2,
+   "catalog": 4436,
+   "failed": 0
+  },
+  {
+   "finished": "2026-12-12T18:34:56+00:00",
+   "seconds": 1398.0,
    "catalog": 4436,
    "failed": 0
   }

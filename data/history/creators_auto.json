@@ -1063,13 +1063,14 @@
   "seen": 1
  },
  "emmanuelsamms": {
+  "apify_feed": "2026-12-12",
   "business": false,
   "checked": "2026-11-02",
   "followers": 5446,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 4,
   "verified": false
  },
  "entreprefy": {
@@ -1107,16 +1108,33 @@
   "followers": null,
   "seen": 1
  },
+ "flowverse.x": {
+  "first_seen": "2026-12-12",
+  "followers": null,
+  "seen": 1
+ },
  "frontback_ia": {
   "first_seen": "2026-11-07",
   "followers": null,
   "seen": 1
  },
  "futureflow.ig": {
+  "apify_feed": "2026-12-12",
   "business": false,
   "checked": "2026-12-08",
   "first_seen": "2026-12-08",
   "followers": 3284,
+  "followers_source": "apify",
+  "kept": 4,
+  "repo_reels": 0,
+  "seen": 8,
+  "verified": false
+ },
+ "futureshifts": {
+  "business": false,
+  "checked": "2026-12-12",
+  "first_seen": "2026-12-12",
+  "followers": 35738,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
@@ -1134,14 +1152,15 @@
   "seen": 5
  },
  "gagantalksbiz": {
+  "apify_feed": "2026-12-12",
   "business": false,
   "checked": "2026-11-08",
   "first_seen": "2026-11-08",
   "followers": 11256,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 3,
+  "repo_reels": 1,
+  "seen": 9,
   "verified": true
  },
  "galihry.id": {
@@ -1150,14 +1169,15 @@
   "seen": 1
  },
  "git.radar": {
+  "apify_feed": "2026-12-12",
   "business": false,
   "checked": "2026-11-24",
   "first_seen": "2026-11-24",
   "followers": 26766,
   "followers_source": "apify",
-  "kept": 2,
-  "repo_reels": 0,
-  "seen": 3,
+  "kept": 9,
+  "repo_reels": 6,
+  "seen": 11,
   "verified": false
  },
  "github": {
@@ -1167,14 +1187,15 @@
   "via": "qendresahhoti"
  },
  "gittrend.io": {
+  "apify_feed": "2026-12-12",
   "business": false,
   "checked": "2026-10-30",
   "first_seen": "2026-10-30",
   "followers": 181660,
   "followers_source": "apify",
-  "kept": 3,
-  "repo_reels": 1,
-  "seen": 3,
+  "kept": 10,
+  "repo_reels": 4,
+  "seen": 10,
   "verified": false
  },
  "graphixguruz": {
@@ -1267,9 +1288,9 @@
   "first_seen": "2026-12-01",
   "followers": 6462,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 2,
   "verified": false
  },
  "heysansser": {
@@ -2009,9 +2030,9 @@
   "first_seen": "2026-10-24",
   "followers": 716610,
   "followers_source": "apify",
-  "kept": 26,
+  "kept": 28,
   "repo_reels": 7,
-  "seen": 27,
+  "seen": 29,
   "verified": true
  },
  "nicksadler.io": {
@@ -2227,9 +2248,9 @@
   "checked": "2026-10-24",
   "followers": 6835,
   "followers_source": "apify",
-  "kept": 21,
-  "repo_reels": 5,
-  "seen": 21,
+  "kept": 22,
+  "repo_reels": 6,
+  "seen": 22,
   "verified": true
  },
  "privatekey_ai": {
@@ -3234,9 +3255,9 @@
   "first_seen": "2026-10-24",
   "followers": 72829,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 2,
-  "seen": 2,
+  "seen": 3,
   "verified": true
  },
  "wellnestdigest": {

@@ -80,6 +80,10 @@
 "full_name": "Asabeneh/30-Days-Of-Python",
 "stars": 77029
 },
+"31-language": {
+"full_name": "newOnahtaN/CS312-PrinciplesOfProgrammingLanguages",
+"stars": 72
+},
 "32-bit": {
 "full_name": "geo-tp/ESP32-Bit-Pirate",
 "stars": 6503
@@ -185,6 +189,10 @@
 "full_name": "corestaq/A95X-Linux-BuildEnv",
 "stars": 35
 },
+"aaa-style": {
+"full_name": "AAA-ALR/ImGui-Tool-Style_Gui",
+"stars": 95
+},
 "aarohiinframe": null,
 "abacusai": {
 "full_name": "abacusai/Long-Context",
@@ -243,6 +251,7 @@
 "stars": 10638
 },
 "adsupportedai": null,
+"aen-ean": null,
 "aftereffects": {
 "full_name": "kumoproductions/mcp-aftereffects",
 "stars": 150
@@ -781,6 +790,8 @@
 "full_name": "nextcloud/all-in-one",
 "stars": 10801
 },
+"all-uncensored-aitreadme": null,
+"alt-uncen": null,
 "alternatives": {
 "full_name": "RunaCapital/awesome-oss-alternatives",
 "stars": 19949
@@ -995,6 +1006,10 @@
 "atsresume": {
 "full_name": "sauravhathi/atsresume",
 "stars": 606
+},
+"audio": {
+"full_name": "facebookresearch/audiocraft",
+"stars": 24027
 },
 "audiobook": {
 "full_name": "DrewThomasson/ebook2audiobook",
@@ -1218,6 +1233,10 @@
 "burn-rate": {
 "full_name": "ronitgupta138/BurnRate",
 "stars": 32
+},
+"burned-in": {
+"full_name": "burned-in/react-native-micro-frontend",
+"stars": 9
 },
 "burnstubbornfat": null,
 "business": {
@@ -1501,6 +1520,10 @@
 "full_name": "m1heng/clawdbot-feishu",
 "stars": 4216
 },
+"cleanframe": {
+"full_name": "nthnclrk/CleanFrame",
+"stars": 1253
+},
 "clerkauth": {
 "full_name": "umairjameel321/clerkauthv5nextjs",
 "stars": 27
@@ -1568,6 +1591,10 @@
 "cloudfront": {
 "full_name": "aws-solutions/dynamic-image-transformation-for-amazon-cloudfront",
 "stars": 1473
+},
+"cloudstorage": {
+"full_name": "nonstrict-hq/CloudStorage",
+"stars": 301
 },
 "cloudwatch": {
 "full_name": "monitoringartist/grafana-aws-cloudwatch-dashboards",
@@ -2470,6 +2497,10 @@
 "full_name": "DuarteSantos8/openGym",
 "stars": 15462
 },
+"dubbing": {
+"full_name": "Kedreamix/Linly-Dubbing",
+"stars": 3394
+},
 "dx-ball": {
 "full_name": "N0zoM1z0/dx-ball",
 "stars": 76
@@ -2482,6 +2513,14 @@
 "e-commerce": {
 "full_name": "abuanwar072/E-commerce-Complete-Flutter-UI",
 "stars": 4852
+},
+"e2o": {
+"full_name": "E2OpenPlugins/e2openplugin-OpenWebif",
+"stars": 217
+},
+"e8": {
+"full_name": "ebastler/E80-1800",
+"stars": 86
 },
 "early-stage": {
 "full_name": "Bala-0630/Early-Stage-Behavioral-Detection-Prevention-Of-Ransomware-Attacks-On-Devices-",
@@ -2601,6 +2640,7 @@
 "full_name": "Fangzsx/EngineeringStudents",
 "stars": 0
 },
+"ensored-al": null,
 "entrepreneur": {
 "full_name": "charlax/entrepreneurship-resources",
 "stars": 615
@@ -2624,6 +2664,10 @@
 "esp32-powered": {
 "full_name": "lemio/esp32_PoweredUp",
 "stars": 38
+},
+"et-merge": {
+"full_name": "kurtosis-tech/zzz-deprecated-eth2-merge-kurtosis-module",
+"stars": 27
 },
 "eternity4719": {
 "full_name": "eternity4719/HowToLiveBetter",
@@ -2747,6 +2791,10 @@
 "firegeo": {
 "full_name": "firecrawl/firegeo",
 "stars": 666
+},
+"fishaudio": {
+"full_name": "fishaudio/fish-speech",
+"stars": 34125
 },
 "fitdadlife": null,
 "fitness": {
@@ -3032,6 +3080,10 @@
 "full_name": "sauravgupta2800/frontendtools",
 "stars": 4
 },
+"fs3": {
+"full_name": "CVMI-Lab/FS3D",
+"stars": 60
+},
 "fuck_data_brokers": null,
 "full-access": {
 "full_name": "inket/FullDiskAccess",
@@ -3186,6 +3238,10 @@
 "full_name": "avasquez-ve/gitCommands",
 "stars": 57
 },
+"github-com": {
+"full_name": "resume/resume.github.com",
+"stars": 62908
+},
 "github1s": {
 "full_name": "conwnet/github1s",
 "stars": 23311
@@ -3266,6 +3322,10 @@
 "full_name": "awanishchandyadav/godmodeai",
 "stars": 1
 },
+"godotengine": {
+"full_name": "godotengine/godot",
+"stars": 122005
+},
 "gods-eye-view": {
 "full_name": "bilawalsidhu/gods-eye-view",
 "stars": 68168
@@ -3287,6 +3347,10 @@
 "stars": 4
 },
 "googleartemis": null,
+"googledrive": {
+"full_name": "saihgupr/GoogleDriveSync",
+"stars": 441
+},
 "googlemapscraper": {
 "full_name": "SoCloseSociety/GoogleMapScraper",
 "stars": 10
@@ -3491,6 +3555,7 @@
 "full_name": "Hedgehog-Computing/hedgehog-lab",
 "stars": 2388
 },
+"hereticai": null,
 "hermesai": {
 "full_name": "ozgurdogan646/Acikhack2023_HermesAI_Teknofest",
 "stars": 5
@@ -3607,6 +3672,10 @@
 "full_name": "i3/i3",
 "stars": 10646
 },
+"icm-architect": {
+"full_name": "RinDig/icm-architect",
+"stars": 11574
+},
 "id-like": {
 "full_name": "clemera/helm-ido-like-guide",
 "stars": 95
@@ -3718,6 +3787,10 @@
 "full_name": "Dammyjay93/interface-design",
 "stars": 5848
 },
+"internet": {
+"full_name": "davideuler/architecture.of.internet-product",
+"stars": 20780
+},
 "internetspeed": {
 "full_name": "balena-io-examples/internetspeedtest",
 "stars": 57
@@ -3751,6 +3824,8 @@
 "full_name": "InterviewTips/Java",
 "stars": 16
 },
+"inukaastvwindestel": null,
+"inukasittytwindeske": null,
 "island-style": {
 "full_name": "guokaigdg/animal-island-ui-style",
 "stars": 2
@@ -3848,6 +3923,10 @@
 "jobs_applier_ai_agent_aihawk": {
 "full_name": "ElephantPrinceDev/Jobs_Applier_AI_Agent_AIHawk",
 "stars": 6
+},
+"joltphysics": {
+"full_name": "jrouwe/JoltPhysics",
+"stars": 13077
 },
 "js-heavy": {
 "full_name": "gargakshit/heavy.js",
@@ -4111,6 +4190,11 @@
 "full_name": "Xinyuan-LilyGO/T-Display-S3",
 "stars": 1212
 },
+"line-art": {
+"full_name": "jlevy/the-art-of-command-line",
+"stars": 162955
+},
+"line-art-aniaation": null,
 "link": {
 "full_name": "Ebazhanov/linkedin-skill-assessments-quizzes",
 "stars": 28869
@@ -4482,6 +4566,10 @@
 "full_name": "MiniMax-AI/skills",
 "stars": 13744
 },
+"minimax-code": {
+"full_name": "MiniMax-AI/minimax-code",
+"stars": 3466
+},
 "minimind": {
 "full_name": "jingyaogong/minimind",
 "stars": 65050
@@ -4705,6 +4793,14 @@
 "full_name": "santosh-d3vpl3x/neondb-self-hosted",
 "stars": 7
 },
+"net-merge": {
+"full_name": "net-merge/net-merge",
+"stars": 4852
+},
+"net-mers": {
+"full_name": "rarestoma/MersTrenuri-NetCore-API",
+"stars": 0
+},
 "netflix-clene": null,
 "netflix-style": {
 "full_name": "Nikhil22/netflix-style-recommender",
@@ -4840,6 +4936,10 @@
 "full_name": "o0/linear-algebra",
 "stars": 18
 },
+"o38": {
+"full_name": "medicalprostuti/o38",
+"stars": 0
+},
 "o8": {
 "full_name": "o8-run/o8",
 "stars": 66
@@ -4881,6 +4981,10 @@
 "omni": {
 "full_name": "cheaper-inference/OmniRoute",
 "stars": 91656
+},
+"omnivoice": {
+"full_name": "k2-fsa/OmniVoice",
+"stars": 18062
 },
 "on-call": {
 "full_name": "WisteFinch/Helldivers2CallForStratagemsOnPhone",
@@ -5198,6 +5302,10 @@
 "pcgaming": {
 "full_name": "sharkusmanch/playnite-pcgamingwiki-metadata-provider",
 "stars": 10
+},
+"pctips": {
+"full_name": "mr0developer/PCTipsandInfo",
+"stars": 2
 },
 "pdf": {
 "full_name": "Stirling-Tools/Stirling-PDF",
@@ -5572,6 +5680,10 @@
 "stars": 1755
 },
 "punjabuniversities": null,
+"pure-rust": {
+"full_name": "x37v/puredata-rust",
+"stars": 55
+},
 "pymobiledevice3": {
 "full_name": "doronz88/pymobiledevice3",
 "stars": 3113
@@ -5744,6 +5856,10 @@
 "full_name": "shakurocom/Ready-Made-Swift-UI-Animation-Components",
 "stars": 65
 },
+"ready-to-run": {
+"full_name": "OpenXiangShan/ready-to-run",
+"stars": 11
+},
 "ready-to-use": {
 "full_name": "VB10/flutter-ready-to-use-widgets",
 "stars": 183
@@ -5877,6 +5993,10 @@
 "full_name": "alexgaoth/awesome-reverse-engineered",
 "stars": 1815
 },
+"reverse-engineers": {
+"full_name": "LaurieWired/android_emulators_for_reverse_engineers",
+"stars": 138
+},
 "reverseapiengineer": null,
 "reverseengineer": {
 "full_name": "0xZ0F/Z0FCourse_ReverseEngineering",
@@ -5894,6 +6014,10 @@
 "full_name": "xtianocampoabad/reviewmaster",
 "stars": 0
 },
+"rindig": {
+"full_name": "RinDig/icm-architect",
+"stars": 11574
+},
 "risewithrathi": null,
 "riskmanagement": {
 "full_name": "albahnsen/ML_RiskManagement",
@@ -5908,6 +6032,10 @@
 "stars": 370306
 },
 "roadmapseries": null,
+"rohit267": {
+"full_name": "rohit267/cloudflare-ddns-updater",
+"stars": 33
+},
 "roles": {
 "full_name": "tilfinltd/aws-extend-switch-roles",
 "stars": 1429
@@ -5964,6 +6092,10 @@
 "s-tier": {
 "full_name": "rajannpatel/Pi-Hole-PiVPN-on-Google-Compute-Engine-Free-Tier-with-Full-Tunnel-and-Split-Tunnel-OpenVPN-Configs",
 "stars": 1354
+},
+"s004": {
+"full_name": "yyzwz/s004",
+"stars": 6
 },
 "s10": {
 "full_name": "galaxy-s10/billd-desk",
@@ -6062,6 +6194,7 @@
 "full_name": "BTheofil/StoppingScroll",
 "stars": 0
 },
+"scutta-pipe": null,
 "secret": {
 "full_name": "trimstray/the-book-of-secret-knowledge",
 "stars": 252873
@@ -6134,6 +6267,10 @@
 "selfhosting": {
 "full_name": "jackyzy823/fxa-selfhosting",
 "stars": 201
+},
+"sell": {
+"full_name": "ethanplusai/sellbird",
+"stars": 10779
 },
 "semrush": {
 "full_name": "springvoiceswell/semrush-ai-tool",
@@ -6400,6 +6537,10 @@
 "full_name": "browserbase/stagehand",
 "stars": 26179
 },
+"staging": {
+"full_name": "dosbox-staging/dosbox-staging",
+"stars": 1853
+},
 "startup": {
 "full_name": "ZachGoldberg/Startup-CTO-Handbook",
 "stars": 14218
@@ -6452,6 +6593,10 @@
 "full_name": "FarhoudFlair/StockScanner",
 "stars": 8
 },
+"storage": {
+"full_name": "react-native-async-storage/async-storage",
+"stars": 5071
+},
 "strixai": {
 "full_name": "roshanraundal15/StrixAI",
 "stars": 0
@@ -6495,6 +6640,10 @@
 "sub-agents": {
 "full_name": "lst97/claude-code-sub-agents",
 "stars": 1718
+},
+"subtitles": {
+"full_name": "91270/MeiamSubtitles",
+"stars": 2579
 },
 "super-smart": {
 "full_name": "ankitshah009/Task-4-Large-scale-weakly-supervised-sound-event-detection-for-smart-cars",
@@ -6748,6 +6897,10 @@
 "full_name": "iam-prowiser/TerminalCodingAgent",
 "stars": 0
 },
+"terrain3d": {
+"full_name": "TokisanGames/Terrain3D",
+"stars": 5237
+},
 "tesla": {
 "full_name": "teslamate-org/teslamate",
 "stars": 9350
@@ -6767,6 +6920,10 @@
 "text-to-speech": {
 "full_name": "buriburisuri/speech-to-text-wavenet",
 "stars": 4006
+},
+"texttospeech": {
+"full_name": "googleapis/python-texttospeech",
+"stars": 126
 },
 "texttovideo": {
 "full_name": "TextToVideoAI/TextToVideoAI",
@@ -6912,6 +7069,10 @@
 "trunk-based": {
 "full_name": "cgbystrom/awesome-trunk-based-dev",
 "stars": 78
+},
+"tt-a1i": {
+"full_name": "tt-a1i/archify",
+"stars": 108659
 },
 "tubeguruji": {
 "full_name": "mdshorif-islam/TubeGuruji",
@@ -7075,6 +7236,10 @@
 "full_name": "btholt/complete-intro-to-react-v5",
 "stars": 3569
 },
+"v6": {
+"full_name": "vuejs/devtools-v6",
+"stars": 24640
+},
 "validate-skills": {
 "full_name": "elcodabra/validate-idea-skills",
 "stars": 2
@@ -7116,6 +7281,10 @@
 "video": {
 "full_name": "Developer-Y/cs-video-courses",
 "stars": 83758
+},
+"video-watermark-rem": {
+"full_name": "xuliang2024/video-watermark-remover",
+"stars": 1088
 },
 "videoai": {
 "full_name": "ryatkins/videoAirPi",
@@ -7177,6 +7346,10 @@
 "virtualization": {
 "full_name": "Wenzel/awesome-virtualization",
 "stars": 1989
+},
+"virtualmachine": {
+"full_name": "Azure/terraform-azurerm-avm-res-compute-virtualmachine",
+"stars": 42
 },
 "virtualsky007": null,
 "vision": {
@@ -7244,6 +7417,10 @@
 "w16": {
 "full_name": "segin/w16",
 "stars": 18
+},
+"w6": {
+"full_name": "skeeto/w64devkit",
+"stars": 5070
 },
 "waiting": {
 "full_name": "waiting-for-dev/devise-jwt",
@@ -7472,6 +7649,11 @@
 "full_name": "xni/WorkspaceSettings",
 "stars": 1
 },
+"wrong-nebula": {
+"full_name": "wrong-nebula/sculta",
+"stars": 19159
+},
+"wrong-nebulayscu": null,
 "x3": {
 "full_name": "vert-x3/vertx-examples",
 "stars": 3573
@@ -7485,6 +7667,11 @@
 "stars": 1822
 },
 "xt4xdz": null,
+"xuliang2024": {
+"full_name": "xuliang2024/minitv",
+"stars": 1548
+},
+"xuliangzo24vides": null,
 "ycombinator": {
 "full_name": "PolymerSearch/awesome-ycombinator",
 "stars": 61
