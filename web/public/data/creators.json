@@ -10,8 +10,8 @@
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.574,
-   "recency": 0.936,
-   "trust": 0.902,
+   "recency": 0.905,
+   "trust": 0.896,
    "eligible": true,
    "badge": "top",
    "reasons": []
@@ -22,12 +22,12 @@
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 28,
-   "posts_60d": 11,
+   "posts_60d": 10,
    "accuracy": 1.0,
    "consistency": 1.0,
-   "engagement": 0.616,
-   "recency": 0.875,
-   "trust": 0.898,
+   "engagement": 0.614,
+   "recency": 0.846,
+   "trust": 0.892,
    "eligible": true,
    "badge": "top",
    "reasons": []
@@ -42,8 +42,8 @@
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.302,
-   "recency": 0.967,
-   "trust": 0.854,
+   "recency": 0.936,
+   "trust": 0.848,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -56,12 +56,12 @@
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 15,
-   "posts_60d": 11,
+   "posts_60d": 10,
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.265,
-   "recency": 0.967,
-   "trust": 0.847,
+   "recency": 0.936,
+   "trust": 0.84,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -74,12 +74,12 @@
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 24,
-   "posts_60d": 16,
+   "posts_60d": 15,
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.483,
-   "recency": 0.693,
-   "trust": 0.835,
+   "recency": 0.67,
+   "trust": 0.831,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -96,8 +96,8 @@
    "accuracy": 1.0,
    "consistency": 0.875,
    "engagement": 0.286,
-   "recency": 1.0,
-   "trust": 0.826,
+   "recency": 0.967,
+   "trust": 0.819,
    "eligible": true,
    "badge": "top",
    "reasons": []
@@ -112,8 +112,8 @@
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.34,
-   "recency": 0.766,
-   "trust": 0.821,
+   "recency": 0.741,
+   "trust": 0.816,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -126,12 +126,12 @@
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 20,
-   "posts_60d": 14,
+   "posts_60d": 13,
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.37,
-   "recency": 0.717,
-   "trust": 0.817,
+   "recency": 0.693,
+   "trust": 0.813,
    "eligible": true,
    "badge": "verified",
    "reasons": []
@@ -146,8 +146,8 @@
    "accuracy": 1.0,
    "consistency": 0.875,
    "engagement": 0.335,
-   "recency": 0.875,
-   "trust": 0.811,
+   "recency": 0.846,
+   "trust": 0.805,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -164,8 +164,8 @@
    "accuracy": 1.0,
    "consistency": 0.875,
    "engagement": 0.146,
-   "recency": 0.967,
-   "trust": 0.791,
+   "recency": 0.936,
+   "trust": 0.785,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -182,8 +182,8 @@
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.318,
-   "recency": 0.627,
-   "trust": 0.789,
+   "recency": 0.607,
+   "trust": 0.785,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -196,12 +196,12 @@
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 22,
-   "posts_60d": 18,
+   "posts_60d": 17,
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.39,
-   "recency": 0.513,
-   "trust": 0.781,
+   "recency": 0.497,
+   "trust": 0.777,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -214,12 +214,12 @@
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 16,
-   "posts_60d": 9,
+   "posts_60d": 8,
    "accuracy": 1.0,
    "consistency": 1.0,
    "engagement": 0.285,
-   "recency": 0.497,
-   "trust": 0.756,
+   "recency": 0.48,
+   "trust": 0.753,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -236,8 +236,26 @@
    "accuracy": 0.667,
    "consistency": 1.0,
    "engagement": 0.412,
-   "recency": 0.936,
-   "trust": 0.753,
+   "recency": 0.905,
+   "trust": 0.747,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers"
+   ]
+  },
+  {
+   "handle": "futureshifts",
+   "followers": 35738,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 4,
+   "posts_60d": 4,
+   "accuracy": 1.0,
+   "consistency": 0.5,
+   "engagement": 0.26,
+   "recency": 1.0,
+   "trust": 0.727,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -254,8 +272,8 @@
    "accuracy": 1.0,
    "consistency": 0.375,
    "engagement": 0.473,
-   "recency": 0.967,
-   "trust": 0.732,
+   "recency": 0.936,
+   "trust": 0.725,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -273,8 +291,8 @@
    "accuracy": 1.0,
    "consistency": 0.5,
    "engagement": 0.578,
-   "recency": 0.531,
-   "trust": 0.697,
+   "recency": 0.513,
+   "trust": 0.693,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -291,26 +309,8 @@
    "accuracy": 1.0,
    "consistency": 0.625,
    "engagement": 0.211,
-   "recency": 0.693,
-   "trust": 0.687,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers"
-   ]
-  },
-  {
-   "handle": "nostackdeveloper",
-   "followers": 778,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 12,
-   "posts_60d": 9,
-   "accuracy": 1.0,
-   "consistency": 1.0,
-   "engagement": 0.243,
-   "recency": 0.189,
-   "trust": 0.686,
+   "recency": 0.67,
+   "trust": 0.683,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -327,8 +327,8 @@
    "accuracy": 1.0,
    "consistency": 0.625,
    "engagement": 0.279,
-   "recency": 0.587,
-   "trust": 0.679,
+   "recency": 0.567,
+   "trust": 0.676,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -345,29 +345,11 @@
    "accuracy": 1.0,
    "consistency": 0.75,
    "engagement": 0.382,
-   "recency": 0.282,
-   "trust": 0.67,
+   "recency": 0.273,
+   "trust": 0.668,
    "eligible": true,
    "badge": "verified",
    "reasons": []
-  },
-  {
-   "handle": "wassimyounes_",
-   "followers": 72829,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 3,
-   "posts_60d": 1,
-   "accuracy": 1.0,
-   "consistency": 0.125,
-   "engagement": 0.491,
-   "recency": 0.936,
-   "trust": 0.667,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
   },
   {
    "handle": "baqar.dev",
@@ -379,13 +361,49 @@
    "accuracy": 1.0,
    "consistency": 0.375,
    "engagement": 0.482,
-   "recency": 0.627,
-   "trust": 0.666,
+   "recency": 0.607,
+   "trust": 0.661,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 3)"
+   ]
+  },
+  {
+   "handle": "wassimyounes_",
+   "followers": 72829,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 3,
+   "posts_60d": 1,
+   "accuracy": 1.0,
+   "consistency": 0.125,
+   "engagement": 0.491,
+   "recency": 0.905,
+   "trust": 0.66,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "nostackdeveloper",
+   "followers": 778,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 12,
+   "posts_60d": 7,
+   "accuracy": 1.0,
+   "consistency": 0.875,
+   "engagement": 0.243,
+   "recency": 0.183,
+   "trust": 0.654,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers"
    ]
   },
   {
@@ -398,8 +416,8 @@
    "accuracy": 1.0,
    "consistency": 0.375,
    "engagement": 0.46,
-   "recency": 0.607,
-   "trust": 0.657,
+   "recency": 0.587,
+   "trust": 0.653,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -417,8 +435,8 @@
    "accuracy": 1.0,
    "consistency": 0.625,
    "engagement": 0.216,
-   "recency": 0.531,
-   "trust": 0.656,
+   "recency": 0.513,
+   "trust": 0.652,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -435,8 +453,8 @@
    "accuracy": 1.0,
    "consistency": 0.375,
    "engagement": 0.372,
-   "recency": 0.67,
-   "trust": 0.652,
+   "recency": 0.648,
+   "trust": 0.648,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -453,27 +471,8 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.637,
-   "recency": 0.648,
-   "trust": 0.638,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "krishna.ai_9",
-   "followers": 5888,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 1.0,
-   "consistency": 0.125,
-   "engagement": 0.988,
-   "recency": 0.209,
-   "trust": 0.621,
+   "recency": 0.627,
+   "trust": 0.634,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -491,60 +490,24 @@
    "accuracy": 0.5,
    "consistency": 0.75,
    "engagement": 0.518,
-   "recency": 0.766,
-   "trust": 0.619,
+   "recency": 0.741,
+   "trust": 0.614,
    "eligible": true,
    "badge": "verified",
    "reasons": []
   },
   {
-   "handle": "kevbuildsapps",
-   "followers": 8522,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 10,
-   "posts_60d": 5,
-   "accuracy": 1.0,
-   "consistency": 0.625,
-   "engagement": 0.367,
-   "recency": 0.15,
-   "trust": 0.61,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers"
-   ]
-  },
-  {
-   "handle": "theaiscaler",
-   "followers": 19585,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 13,
-   "posts_60d": 4,
-   "accuracy": 1.0,
-   "consistency": 0.5,
-   "engagement": 0.466,
-   "recency": 0.189,
-   "trust": 0.606,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers"
-   ]
-  },
-  {
-   "handle": "pragmaticcoder.ai",
-   "followers": 23161,
+   "handle": "krishna.ai_9",
+   "followers": 5888,
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 1,
    "posts_60d": 1,
    "accuracy": 1.0,
    "consistency": 0.125,
-   "engagement": 0.5,
-   "recency": 0.531,
-   "trust": 0.587,
+   "engagement": 0.954,
+   "recency": 0.202,
+   "trust": 0.612,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -562,13 +525,32 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.055,
-   "recency": 0.967,
-   "trust": 0.586,
+   "recency": 0.936,
+   "trust": 0.579,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "theaiscaler",
+   "followers": 19585,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 13,
+   "posts_60d": 3,
+   "accuracy": 1.0,
+   "consistency": 0.375,
+   "engagement": 0.466,
+   "recency": 0.183,
+   "trust": 0.574,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 3)"
    ]
   },
   {
@@ -581,8 +563,8 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.353,
-   "recency": 0.627,
-   "trust": 0.577,
+   "recency": 0.607,
+   "trust": 0.573,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -600,8 +582,27 @@
    "accuracy": 1.0,
    "consistency": 0.25,
    "engagement": 0.406,
-   "recency": 0.393,
-   "trust": 0.572,
+   "recency": 0.38,
+   "trust": 0.57,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 2)"
+   ]
+  },
+  {
+   "handle": "pragmaticcoder.ai",
+   "followers": 23161,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 2,
+   "posts_60d": 2,
+   "accuracy": 1.0,
+   "consistency": 0.25,
+   "engagement": 0.267,
+   "recency": 0.513,
+   "trust": 0.569,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -619,8 +620,65 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.574,
+   "recency": 0.322,
+   "trust": 0.561,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "thecodedonkey",
+   "followers": 30670,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 1.0,
+   "consistency": 0.125,
+   "engagement": 0.391,
+   "recency": 0.48,
+   "trust": 0.555,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "kevbuildsapps",
+   "followers": 8522,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 10,
+   "posts_60d": 3,
+   "accuracy": 1.0,
+   "consistency": 0.375,
+   "engagement": 0.367,
+   "recency": 0.145,
+   "trust": 0.546,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 3)"
+   ]
+  },
+  {
+   "handle": "lore.of.ai",
+   "followers": 1338,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 1.0,
+   "consistency": 0.125,
+   "engagement": 0.488,
    "recency": 0.333,
-   "trust": 0.563,
+   "trust": 0.545,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -638,31 +696,12 @@
    "accuracy": 0.5,
    "consistency": 0.875,
    "engagement": 0.058,
-   "recency": 0.717,
-   "trust": 0.549,
+   "recency": 0.693,
+   "trust": 0.544,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers"
-   ]
-  },
-  {
-   "handle": "lore.of.ai",
-   "followers": 1338,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 1.0,
-   "consistency": 0.125,
-   "engagement": 0.488,
-   "recency": 0.344,
-   "trust": 0.548,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -675,8 +714,8 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.498,
-   "recency": 0.311,
-   "trust": 0.543,
+   "recency": 0.301,
+   "trust": 0.541,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -694,8 +733,8 @@
    "accuracy": 1.0,
    "consistency": 0.5,
    "engagement": 0.166,
-   "recency": 0.165,
-   "trust": 0.541,
+   "recency": 0.16,
+   "trust": 0.54,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -712,8 +751,8 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.572,
-   "recency": 0.216,
-   "trust": 0.539,
+   "recency": 0.209,
+   "trust": 0.537,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -731,8 +770,26 @@
    "accuracy": 0.5,
    "consistency": 0.75,
    "engagement": 0.277,
-   "recency": 0.587,
-   "trust": 0.535,
+   "recency": 0.567,
+   "trust": 0.531,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers"
+   ]
+  },
+  {
+   "handle": "harry_ranveer_the_videopreneur",
+   "followers": 27122,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 4,
+   "posts_60d": 4,
+   "accuracy": 0.5,
+   "consistency": 0.5,
+   "engagement": 0.2,
+   "recency": 0.936,
+   "trust": 0.527,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -749,8 +806,8 @@
    "accuracy": 0.5,
    "consistency": 0.5,
    "engagement": 0.299,
-   "recency": 0.846,
-   "trust": 0.529,
+   "recency": 0.819,
+   "trust": 0.524,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -758,22 +815,22 @@
    ]
   },
   {
-   "handle": "rk.codex",
-   "followers": 3983,
+   "handle": "risewithrathi.ai",
+   "followers": 248,
    "niche": "auto-discovered",
    "source": "auto",
-   "reels": 13,
-   "posts_60d": 3,
+   "reels": 1,
+   "posts_60d": 1,
    "accuracy": 1.0,
-   "consistency": 0.375,
-   "engagement": 0.261,
-   "recency": 0.155,
-   "trust": 0.527,
+   "consistency": 0.125,
+   "engagement": 0.507,
+   "recency": 0.189,
+   "trust": 0.52,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 3)"
+    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -786,8 +843,8 @@
    "accuracy": 0.5,
    "consistency": 0.25,
    "engagement": 0.5,
-   "recency": 0.936,
-   "trust": 0.525,
+   "recency": 0.905,
+   "trust": 0.518,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -805,30 +862,11 @@
    "accuracy": 0.5,
    "consistency": 0.5,
    "engagement": 0.213,
-   "recency": 0.905,
-   "trust": 0.523,
+   "recency": 0.875,
+   "trust": 0.518,
    "eligible": true,
    "badge": "verified",
    "reasons": []
-  },
-  {
-   "handle": "risewithrathi.ai",
-   "followers": 248,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 1.0,
-   "consistency": 0.125,
-   "engagement": 0.507,
-   "recency": 0.195,
-   "trust": 0.522,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
   },
   {
    "handle": "_stack_byte_",
@@ -840,8 +878,8 @@
    "accuracy": 1.0,
    "consistency": 0.375,
    "engagement": 0.189,
-   "recency": 0.189,
-   "trust": 0.519,
+   "recency": 0.183,
+   "trust": 0.518,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -859,32 +897,13 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.276,
-   "recency": 0.407,
-   "trust": 0.518,
+   "recency": 0.393,
+   "trust": 0.515,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "sansser.ai",
-   "followers": 12418,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 2,
-   "posts_60d": 2,
-   "accuracy": 0.5,
-   "consistency": 0.25,
-   "engagement": 0.503,
-   "recency": 0.846,
-   "trust": 0.507,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 2)"
    ]
   },
   {
@@ -897,12 +916,31 @@
    "accuracy": 0.5,
    "consistency": 0.75,
    "engagement": 0.527,
-   "recency": 0.195,
-   "trust": 0.507,
+   "recency": 0.189,
+   "trust": 0.506,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers"
+   ]
+  },
+  {
+   "handle": "sansser.ai",
+   "followers": 12418,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 2,
+   "posts_60d": 2,
+   "accuracy": 0.5,
+   "consistency": 0.25,
+   "engagement": 0.503,
+   "recency": 0.819,
+   "trust": 0.502,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 2)"
    ]
   },
   {
@@ -915,31 +953,13 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 1.0,
-   "recency": 0.497,
-   "trust": 0.506,
+   "recency": 0.48,
+   "trust": 0.502,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "codersoni",
-   "followers": 221126,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 4,
-   "posts_60d": 2,
-   "accuracy": 0.5,
-   "consistency": 0.25,
-   "engagement": 0.55,
-   "recency": 0.766,
-   "trust": 0.501,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 2)"
    ]
   },
   {
@@ -952,7 +972,7 @@
    "accuracy": 1.0,
    "consistency": 0.0,
    "engagement": 0.703,
-   "recency": 0.05,
+   "recency": 0.048,
    "trust": 0.5,
    "eligible": false,
    "badge": "pending",
@@ -980,59 +1000,40 @@
    ]
   },
   {
-   "handle": "tusharvakt",
-   "followers": 13937,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.5,
-   "recency": 0.936,
-   "trust": 0.493,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "mobileappdaily_",
-   "followers": 312175,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.5,
-   "recency": 0.936,
-   "trust": 0.493,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "billy.coder",
-   "followers": 8016,
+   "handle": "codersoni",
+   "followers": 221126,
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 4,
-   "posts_60d": 3,
+   "posts_60d": 2,
    "accuracy": 0.5,
-   "consistency": 0.375,
-   "engagement": 0.452,
-   "recency": 0.67,
-   "trust": 0.493,
+   "consistency": 0.25,
+   "engagement": 0.55,
+   "recency": 0.741,
+   "trust": 0.496,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 4+ repo posts in 60 days (has 2)"
+   ]
+  },
+  {
+   "handle": "rk.codex",
+   "followers": 3983,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 13,
+   "posts_60d": 2,
+   "accuracy": 1.0,
+   "consistency": 0.25,
+   "engagement": 0.261,
+   "recency": 0.15,
+   "trust": 0.495,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 3)"
+    "needs 4+ repo posts in 60 days (has 2)"
    ]
   },
   {
@@ -1045,8 +1046,8 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.361,
-   "recency": 0.195,
-   "trust": 0.493,
+   "recency": 0.189,
+   "trust": 0.491,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1064,12 +1065,68 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.415,
-   "recency": 0.14,
-   "trust": 0.492,
+   "recency": 0.135,
+   "trust": 0.491,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "billy.coder",
+   "followers": 8016,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 4,
+   "posts_60d": 3,
+   "accuracy": 0.5,
+   "consistency": 0.375,
+   "engagement": 0.452,
+   "recency": 0.648,
+   "trust": 0.489,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 3)"
+   ]
+  },
+  {
+   "handle": "tusharvakt",
+   "followers": 13937,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.5,
+   "recency": 0.905,
+   "trust": 0.487,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "mobileappdaily_",
+   "followers": 312175,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.5,
+   "recency": 0.905,
+   "trust": 0.487,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
     "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
@@ -1083,51 +1140,13 @@
    "accuracy": 0.5,
    "consistency": 0.375,
    "engagement": 0.484,
-   "recency": 0.627,
-   "trust": 0.491,
+   "recency": 0.607,
+   "trust": 0.487,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 3)"
-   ]
-  },
-  {
-   "handle": "daniel.cross.ai",
-   "followers": 7541,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 3,
-   "posts_60d": 3,
-   "accuracy": 0.5,
-   "consistency": 0.375,
-   "engagement": 0.206,
-   "recency": 0.875,
-   "trust": 0.485,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 3)"
-   ]
-  },
-  {
-   "handle": "howtowebdev_",
-   "followers": 7520,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 1.0,
-   "consistency": 0.125,
-   "engagement": 0.272,
-   "recency": 0.247,
-   "trust": 0.485,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -1140,8 +1159,27 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.357,
-   "recency": 0.16,
-   "trust": 0.485,
+   "recency": 0.155,
+   "trust": 0.484,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "howtowebdev_",
+   "followers": 7520,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 2,
+   "posts_60d": 1,
+   "accuracy": 1.0,
+   "consistency": 0.125,
+   "engagement": 0.271,
+   "recency": 0.239,
+   "trust": 0.483,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1159,8 +1197,8 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.258,
-   "recency": 0.239,
-   "trust": 0.48,
+   "recency": 0.231,
+   "trust": 0.479,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1177,8 +1215,8 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.339,
-   "recency": 0.155,
-   "trust": 0.48,
+   "recency": 0.15,
+   "trust": 0.479,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1196,8 +1234,8 @@
    "accuracy": 0.923,
    "consistency": 0.25,
    "engagement": 0.258,
-   "recency": 0.189,
-   "trust": 0.475,
+   "recency": 0.183,
+   "trust": 0.474,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1214,7 +1252,7 @@
    "accuracy": 1.0,
    "consistency": 0.0,
    "engagement": 0.539,
-   "recency": 0.077,
+   "recency": 0.074,
    "trust": 0.473,
    "eligible": false,
    "badge": "pending",
@@ -1233,8 +1271,8 @@
    "accuracy": 0.5,
    "consistency": 0.375,
    "engagement": 0.463,
-   "recency": 0.531,
-   "trust": 0.468,
+   "recency": 0.513,
+   "trust": 0.464,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1243,22 +1281,22 @@
    ]
   },
   {
-   "handle": "tism.maxxing",
-   "followers": 4823,
+   "handle": "shiruwithutsav",
+   "followers": 2853,
    "niche": "auto-discovered",
    "source": "auto",
-   "reels": 2,
-   "posts_60d": 2,
+   "reels": 1,
+   "posts_60d": 1,
    "accuracy": 0.5,
-   "consistency": 0.25,
-   "engagement": 1.0,
-   "recency": 0.14,
-   "trust": 0.465,
+   "consistency": 0.125,
+   "engagement": 0.319,
+   "recency": 0.967,
+   "trust": 0.463,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 2)"
+    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -1271,8 +1309,8 @@
    "accuracy": 1.0,
    "consistency": 0.125,
    "engagement": 0.243,
-   "recency": 0.165,
-   "trust": 0.463,
+   "recency": 0.16,
+   "trust": 0.462,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1299,43 +1337,6 @@
    ]
   },
   {
-   "handle": "ariacodez",
-   "followers": 689012,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 4,
-   "posts_60d": 3,
-   "accuracy": 0.5,
-   "consistency": 0.375,
-   "engagement": 0.4,
-   "recency": 0.531,
-   "trust": 0.455,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 3)"
-   ]
-  },
-  {
-   "handle": "kumud.deepali01",
-   "followers": 584,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.421,
-   "recency": 0.819,
-   "trust": 0.454,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
    "handle": "codecraftman_",
    "followers": 8711,
    "niche": "auto-discovered",
@@ -1345,13 +1346,31 @@
    "accuracy": 1.0,
    "consistency": 0.0,
    "engagement": 0.5,
-   "recency": 0.019,
+   "recency": 0.018,
    "trust": 0.454,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "ariacodez",
+   "followers": 689012,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 4,
+   "posts_60d": 3,
+   "accuracy": 0.5,
+   "consistency": 0.375,
+   "engagement": 0.4,
+   "recency": 0.513,
+   "trust": 0.451,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 4+ repo posts in 60 days (has 3)"
    ]
   },
   {
@@ -1373,6 +1392,44 @@
    ]
   },
   {
+   "handle": "kumud.deepali01",
+   "followers": 584,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.421,
+   "recency": 0.792,
+   "trust": 0.449,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "daniel.cross.ai",
+   "followers": 7541,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 3,
+   "posts_60d": 2,
+   "accuracy": 0.5,
+   "consistency": 0.25,
+   "engagement": 0.206,
+   "recency": 0.846,
+   "trust": 0.448,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 2)"
+   ]
+  },
+  {
    "handle": "ai.with.etqad",
    "followers": 78178,
    "niche": "auto-discovered",
@@ -1382,8 +1439,24 @@
    "accuracy": 0.5,
    "consistency": 0.5,
    "engagement": 0.515,
-   "recency": 0.231,
-   "trust": 0.449,
+   "recency": 0.223,
+   "trust": 0.448,
+   "eligible": true,
+   "badge": "verified",
+   "reasons": []
+  },
+  {
+   "handle": "kayvon.ai",
+   "followers": 495011,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 6,
+   "posts_60d": 5,
+   "accuracy": 0.5,
+   "consistency": 0.625,
+   "engagement": 0.372,
+   "recency": 0.189,
+   "trust": 0.443,
    "eligible": true,
    "badge": "verified",
    "reasons": []
@@ -1398,80 +1471,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.458,
-   "recency": 0.741,
-   "trust": 0.446,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "kayvon.ai",
-   "followers": 495011,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 6,
-   "posts_60d": 5,
-   "accuracy": 0.5,
-   "consistency": 0.625,
-   "engagement": 0.372,
-   "recency": 0.195,
-   "trust": 0.445,
-   "eligible": true,
-   "badge": "verified",
-   "reasons": []
-  },
-  {
-   "handle": "theharshchouksey",
-   "followers": 22839,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.513,
-   "recency": 0.67,
-   "trust": 0.443,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "cindiezhu",
-   "followers": 344847,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.507,
-   "recency": 0.67,
-   "trust": 0.442,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "it_munch",
-   "followers": 6958,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.5,
-   "recency": 0.67,
-   "trust": 0.44,
+   "recency": 0.717,
+   "trust": 0.441,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1499,6 +1500,62 @@
    ]
   },
   {
+   "handle": "theharshchouksey",
+   "followers": 22839,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.512,
+   "recency": 0.648,
+   "trust": 0.438,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "cindiezhu",
+   "followers": 344847,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.507,
+   "recency": 0.648,
+   "trust": 0.437,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "it_munch",
+   "followers": 6958,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.5,
+   "recency": 0.648,
+   "trust": 0.436,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
    "handle": "akash94.ai",
    "followers": 10401,
    "niche": "auto-discovered",
@@ -1508,12 +1565,31 @@
    "accuracy": 0.5,
    "consistency": 0.5,
    "engagement": 0.417,
-   "recency": 0.255,
-   "trust": 0.434,
+   "recency": 0.247,
+   "trust": 0.433,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers"
+   ]
+  },
+  {
+   "handle": "tism.maxxing",
+   "followers": 4823,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 2,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 1.0,
+   "recency": 0.135,
+   "trust": 0.433,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -1526,7 +1602,7 @@
    "accuracy": 1.0,
    "consistency": 0.0,
    "engagement": 0.343,
-   "recency": 0.059,
+   "recency": 0.057,
    "trust": 0.43,
    "eligible": false,
    "badge": "pending",
@@ -1545,31 +1621,12 @@
    "accuracy": 0.5,
    "consistency": 0.5,
    "engagement": 0.372,
-   "recency": 0.223,
-   "trust": 0.419,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers"
-   ]
-  },
-  {
-   "handle": "almu_yousef",
-   "followers": 27631,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 9,
-   "posts_60d": 0,
-   "accuracy": 1.0,
-   "consistency": 0.0,
-   "engagement": 0.261,
-   "recency": 0.077,
+   "recency": 0.216,
    "trust": 0.418,
    "eligible": false,
    "badge": "pending",
    "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 0)"
+    "needs 50,000+ followers"
    ]
   },
   {
@@ -1591,6 +1648,25 @@
    ]
   },
   {
+   "handle": "almu_yousef",
+   "followers": 27631,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 9,
+   "posts_60d": 0,
+   "accuracy": 1.0,
+   "consistency": 0.0,
+   "engagement": 0.261,
+   "recency": 0.074,
+   "trust": 0.417,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
    "handle": "trakin.ai",
    "followers": 1004995,
    "niche": "auto-discovered",
@@ -1600,8 +1676,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.485,
-   "recency": 0.567,
-   "trust": 0.417,
+   "recency": 0.549,
+   "trust": 0.413,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1611,25 +1687,6 @@
   {
    "handle": "hyugalabs",
    "followers": 1161,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.5,
-   "recency": 0.549,
-   "trust": 0.416,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "kshitiz.kamal",
-   "followers": 10684,
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 1,
@@ -1647,25 +1704,6 @@
    ]
   },
   {
-   "handle": "ai_afterhoursss",
-   "followers": 4075,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 2,
-   "posts_60d": 2,
-   "accuracy": 0.5,
-   "consistency": 0.25,
-   "engagement": 0.359,
-   "recency": 0.513,
-   "trust": 0.412,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 2)"
-   ]
-  },
-  {
    "handle": "readecoded",
    "followers": 2616,
    "niche": "auto-discovered",
@@ -1675,13 +1713,51 @@
    "accuracy": 1.0,
    "consistency": 0.0,
    "engagement": 0.233,
-   "recency": 0.077,
-   "trust": 0.412,
+   "recency": 0.074,
+   "trust": 0.411,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "kshitiz.kamal",
+   "followers": 10684,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.5,
+   "recency": 0.513,
+   "trust": 0.409,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "ai_afterhoursss",
+   "followers": 4075,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 2,
+   "posts_60d": 2,
+   "accuracy": 0.5,
+   "consistency": 0.25,
+   "engagement": 0.359,
+   "recency": 0.497,
+   "trust": 0.409,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 2)"
    ]
   },
   {
@@ -1694,8 +1770,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.27,
-   "recency": 0.741,
-   "trust": 0.408,
+   "recency": 0.717,
+   "trust": 0.404,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1712,8 +1788,8 @@
    "accuracy": 1.0,
    "consistency": 0.0,
    "engagement": 0.179,
-   "recency": 0.094,
-   "trust": 0.405,
+   "recency": 0.091,
+   "trust": 0.404,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1750,8 +1826,8 @@
    "accuracy": 0.5,
    "consistency": 0.625,
    "engagement": 0.165,
-   "recency": 0.183,
-   "trust": 0.401,
+   "recency": 0.177,
+   "trust": 0.4,
    "eligible": true,
    "badge": "verified",
    "reasons": []
@@ -1766,30 +1842,12 @@
    "accuracy": 0.5,
    "consistency": 0.5,
    "engagement": 0.313,
-   "recency": 0.183,
-   "trust": 0.399,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers"
-   ]
-  },
-  {
-   "handle": "avani.codes",
-   "followers": 129870,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 3,
-   "posts_60d": 2,
-   "accuracy": 0.5,
-   "consistency": 0.25,
-   "engagement": 0.236,
-   "recency": 0.567,
+   "recency": 0.177,
    "trust": 0.398,
    "eligible": false,
    "badge": "pending",
    "reasons": [
-    "needs 4+ repo posts in 60 days (has 2)"
+    "needs 50,000+ followers"
    ]
   },
   {
@@ -1802,12 +1860,30 @@
    "accuracy": 1.0,
    "consistency": 0.0,
    "engagement": 0.105,
-   "recency": 0.131,
-   "trust": 0.397,
+   "recency": 0.127,
+   "trust": 0.396,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "avani.codes",
+   "followers": 129870,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 3,
+   "posts_60d": 2,
+   "accuracy": 0.5,
+   "consistency": 0.25,
+   "engagement": 0.236,
+   "recency": 0.549,
+   "trust": 0.394,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 4+ repo posts in 60 days (has 2)"
    ]
   },
   {
@@ -1820,27 +1896,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.523,
-   "recency": 0.407,
-   "trust": 0.392,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "rypz.ai",
-   "followers": 37,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.105,
-   "recency": 0.819,
-   "trust": 0.391,
+   "recency": 0.393,
+   "trust": 0.389,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1858,8 +1915,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.714,
-   "recency": 0.202,
-   "trust": 0.389,
+   "recency": 0.195,
+   "trust": 0.388,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1877,8 +1934,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 1.0,
-   "recency": 0.069,
-   "trust": 0.389,
+   "recency": 0.067,
+   "trust": 0.388,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1887,22 +1944,22 @@
    ]
   },
   {
-   "handle": "aitechdaily.hub",
-   "followers": 5705,
+   "handle": "rypz.ai",
+   "followers": 37,
    "niche": "auto-discovered",
    "source": "auto",
-   "reels": 2,
-   "posts_60d": 2,
+   "reels": 1,
+   "posts_60d": 1,
    "accuracy": 0.5,
-   "consistency": 0.25,
-   "engagement": 0.345,
-   "recency": 0.407,
-   "trust": 0.388,
+   "consistency": 0.125,
+   "engagement": 0.105,
+   "recency": 0.792,
+   "trust": 0.386,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 2)"
+    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -1915,8 +1972,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.728,
-   "recency": 0.177,
-   "trust": 0.387,
+   "recency": 0.171,
+   "trust": 0.386,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1934,7 +1991,7 @@
    "accuracy": 1.0,
    "consistency": 0.0,
    "engagement": 0.141,
-   "recency": 0.038,
+   "recency": 0.037,
    "trust": 0.386,
    "eligible": false,
    "badge": "pending",
@@ -1943,17 +2000,17 @@
    ]
   },
   {
-   "handle": "ai.nxtlvl",
-   "followers": 11142,
+   "handle": "aitechdaily.hub",
+   "followers": 5705,
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 2,
    "posts_60d": 2,
    "accuracy": 0.5,
    "consistency": 0.25,
-   "engagement": 0.251,
-   "recency": 0.48,
-   "trust": 0.384,
+   "engagement": 0.345,
+   "recency": 0.393,
+   "trust": 0.385,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -1971,12 +2028,31 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.599,
-   "recency": 0.291,
-   "trust": 0.384,
+   "recency": 0.282,
+   "trust": 0.382,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
+   "handle": "ai.nxtlvl",
+   "followers": 11142,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 2,
+   "posts_60d": 2,
+   "accuracy": 0.5,
+   "consistency": 0.25,
+   "engagement": 0.251,
+   "recency": 0.465,
+   "trust": 0.381,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 2)"
    ]
   },
   {
@@ -1989,8 +2065,8 @@
    "accuracy": 0.5,
    "consistency": 0.25,
    "engagement": 0.184,
-   "recency": 0.531,
-   "trust": 0.38,
+   "recency": 0.513,
+   "trust": 0.377,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2007,31 +2083,12 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 1.0,
-   "recency": 0.013,
-   "trust": 0.378,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
-   "handle": "zubair_trabzada",
-   "followers": 17775,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.643,
-   "recency": 0.209,
+   "recency": 0.012,
    "trust": 0.377,
    "eligible": false,
    "badge": "pending",
    "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
+    "needs 4+ repo posts in 60 days (has 0)"
    ]
   },
   {
@@ -2051,6 +2108,25 @@
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "zubair_trabzada",
+   "followers": 17775,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.643,
+   "recency": 0.202,
+   "trust": 0.375,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -2155,8 +2231,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.56,
-   "recency": 0.255,
-   "trust": 0.369,
+   "recency": 0.247,
+   "trust": 0.368,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2173,8 +2249,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.656,
-   "recency": 0.15,
-   "trust": 0.367,
+   "recency": 0.145,
+   "trust": 0.366,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2210,8 +2286,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.845,
-   "recency": 0.1,
-   "trust": 0.364,
+   "recency": 0.097,
+   "trust": 0.363,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2228,8 +2304,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.289,
-   "recency": 0.497,
-   "trust": 0.363,
+   "recency": 0.48,
+   "trust": 0.36,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2247,8 +2323,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.608,
-   "recency": 0.165,
-   "trust": 0.361,
+   "recency": 0.16,
+   "trust": 0.36,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2265,8 +2341,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.466,
-   "recency": 0.301,
-   "trust": 0.36,
+   "recency": 0.291,
+   "trust": 0.358,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2290,25 +2366,6 @@
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
-   "handle": "futureshifts",
-   "followers": 35738,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.138,
-   "recency": 0.607,
-   "trust": 0.355,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -2368,25 +2425,6 @@
    ]
   },
   {
-   "handle": "harry_ranveer_the_videopreneur",
-   "followers": 27122,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.559,
-   "recency": 0.14,
-   "trust": 0.346,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
    "handle": "louis_rlee",
    "followers": 18206,
    "niche": "auto-discovered",
@@ -2396,8 +2434,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.74,
-   "recency": 0.115,
-   "trust": 0.346,
+   "recency": 0.111,
+   "trust": 0.345,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2415,8 +2453,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.374,
-   "recency": 0.311,
-   "trust": 0.343,
+   "recency": 0.301,
+   "trust": 0.341,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2434,8 +2472,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.49,
-   "recency": 0.183,
-   "trust": 0.341,
+   "recency": 0.177,
+   "trust": 0.34,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2453,8 +2491,8 @@
    "accuracy": 0.5,
    "consistency": 0.25,
    "engagement": 0.354,
-   "recency": 0.165,
-   "trust": 0.341,
+   "recency": 0.16,
+   "trust": 0.34,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2471,7 +2509,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.796,
-   "recency": 0.025,
+   "recency": 0.024,
    "trust": 0.339,
    "eligible": false,
    "badge": "pending",
@@ -2490,8 +2528,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.405,
-   "recency": 0.255,
-   "trust": 0.338,
+   "recency": 0.247,
+   "trust": 0.337,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2509,12 +2547,31 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.741,
-   "recency": 0.065,
+   "recency": 0.063,
    "trust": 0.336,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "jordanroberts.ai",
+   "followers": 1164,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.216,
+   "recency": 0.42,
+   "trust": 0.334,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -2527,27 +2584,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.449,
-   "recency": 0.195,
-   "trust": 0.335,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "haydenschmitty",
-   "followers": 24105,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.395,
-   "recency": 0.223,
-   "trust": 0.33,
+   "recency": 0.189,
+   "trust": 0.334,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2574,6 +2612,25 @@
    ]
   },
   {
+   "handle": "haydenschmitty",
+   "followers": 24105,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.395,
+   "recency": 0.216,
+   "trust": 0.328,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
    "handle": "liamporterai",
    "followers": 77531,
    "niche": "auto-discovered",
@@ -2583,7 +2640,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.753,
-   "recency": 0.01,
+   "recency": 0.009,
    "trust": 0.328,
    "eligible": false,
    "badge": "pending",
@@ -2601,7 +2658,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.722,
-   "recency": 0.032,
+   "recency": 0.031,
    "trust": 0.326,
    "eligible": false,
    "badge": "pending",
@@ -2620,7 +2677,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.739,
-   "recency": 0.016,
+   "recency": 0.015,
    "trust": 0.326,
    "eligible": false,
    "badge": "pending",
@@ -2638,31 +2695,13 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.281,
-   "recency": 0.311,
-   "trust": 0.325,
+   "recency": 0.301,
+   "trust": 0.323,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "techtalkswithayush",
-   "followers": 180363,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 0,
-   "accuracy": 0.5,
-   "consistency": 0.0,
-   "engagement": 0.745,
-   "recency": 0.0,
-   "trust": 0.324,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 0)"
    ]
   },
   {
@@ -2749,12 +2788,30 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.595,
-   "recency": 0.127,
+   "recency": 0.122,
    "trust": 0.319,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "remy.engineering",
+   "followers": 1274141,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 2,
+   "posts_60d": 0,
+   "accuracy": 0.5,
+   "consistency": 0.0,
+   "engagement": 0.607,
+   "recency": 0.097,
+   "trust": 0.316,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
     "needs 4+ repo posts in 60 days (has 0)"
    ]
   },
@@ -2768,31 +2825,13 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.286,
-   "recency": 0.264,
-   "trust": 0.316,
+   "recency": 0.255,
+   "trust": 0.314,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
-   "handle": "remy.engineering",
-   "followers": 1274141,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 2,
-   "posts_60d": 0,
-   "accuracy": 0.5,
-   "consistency": 0.0,
-   "engagement": 0.607,
-   "recency": 0.1,
-   "trust": 0.316,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 0)"
    ]
   },
   {
@@ -2825,29 +2864,10 @@
    "consistency": 0.0,
    "engagement": 0.663,
    "recency": 0.02,
-   "trust": 0.312,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
-   "handle": "roshan_labs",
-   "followers": 403,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 0,
-   "accuracy": 0.5,
-   "consistency": 0.0,
-   "engagement": 0.671,
-   "recency": 0.01,
    "trust": 0.311,
    "eligible": false,
    "badge": "pending",
    "reasons": [
-    "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 0)"
    ]
   },
@@ -2879,7 +2899,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.631,
-   "recency": 0.035,
+   "recency": 0.033,
    "trust": 0.308,
    "eligible": false,
    "badge": "pending",
@@ -2916,30 +2936,12 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.592,
-   "recency": 0.063,
+   "recency": 0.061,
    "trust": 0.306,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
-   "handle": "rajenlabs",
-   "followers": 273965,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.21,
-   "recency": 0.282,
-   "trust": 0.305,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -2952,8 +2954,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.343,
-   "recency": 0.15,
-   "trust": 0.305,
+   "recency": 0.145,
+   "trust": 0.304,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -2981,6 +2983,24 @@
    ]
   },
   {
+   "handle": "rajenlabs",
+   "followers": 273965,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.21,
+   "recency": 0.273,
+   "trust": 0.303,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
    "handle": "roddylawson.ai",
    "followers": 4527,
    "niche": "auto-discovered",
@@ -2990,12 +3010,49 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.59,
-   "recency": 0.048,
-   "trust": 0.303,
+   "recency": 0.047,
+   "trust": 0.302,
    "eligible": false,
    "badge": "pending",
    "reasons": [
     "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "roshan_labs",
+   "followers": 403,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 0,
+   "accuracy": 0.5,
+   "consistency": 0.0,
+   "engagement": 0.62,
+   "recency": 0.01,
+   "trust": 0.301,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "techtalkswithayush",
+   "followers": 180363,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 0,
+   "accuracy": 0.5,
+   "consistency": 0.0,
+   "engagement": 0.63,
+   "recency": 0.0,
+   "trust": 0.301,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
     "needs 4+ repo posts in 60 days (has 0)"
    ]
   },
@@ -3009,8 +3066,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.32,
-   "recency": 0.155,
-   "trust": 0.301,
+   "recency": 0.15,
+   "trust": 0.3,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3027,8 +3084,8 @@
    "accuracy": 0.0,
    "consistency": 0.5,
    "engagement": 0.246,
-   "recency": 0.627,
-   "trust": 0.3,
+   "recency": 0.607,
+   "trust": 0.296,
    "eligible": true,
    "badge": "verified",
    "reasons": []
@@ -3043,8 +3100,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.3,
-   "recency": 0.155,
-   "trust": 0.297,
+   "recency": 0.15,
+   "trust": 0.296,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3089,25 +3146,6 @@
    ]
   },
   {
-   "handle": "nomadev.ai",
-   "followers": 1312,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.084,
-   "recency": 0.344,
-   "trust": 0.292,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
    "handle": "maxjohnscn",
    "followers": 53080,
    "niche": "auto-discovered",
@@ -3117,8 +3155,8 @@
    "accuracy": 0.5,
    "consistency": 0.125,
    "engagement": 0.26,
-   "recency": 0.171,
-   "trust": 0.292,
+   "recency": 0.165,
+   "trust": 0.291,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3145,16 +3183,16 @@
    ]
   },
   {
-   "handle": "vikasbuildsapp",
-   "followers": 20897,
+   "handle": "nomadev.ai",
+   "followers": 1312,
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 1,
    "posts_60d": 1,
    "accuracy": 0.5,
    "consistency": 0.125,
-   "engagement": 0.243,
-   "recency": 0.177,
+   "engagement": 0.084,
+   "recency": 0.333,
    "trust": 0.29,
    "eligible": false,
    "badge": "pending",
@@ -3164,17 +3202,17 @@
    ]
   },
   {
-   "handle": "aiwithsameer",
-   "followers": 17422,
+   "handle": "vikasbuildsapp",
+   "followers": 20897,
    "niche": "auto-discovered",
    "source": "auto",
-   "reels": 2,
+   "reels": 1,
    "posts_60d": 1,
    "accuracy": 0.5,
    "consistency": 0.125,
-   "engagement": 0.189,
-   "recency": 0.216,
-   "trust": 0.287,
+   "engagement": 0.243,
+   "recency": 0.171,
+   "trust": 0.289,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3192,7 +3230,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.458,
-   "recency": 0.104,
+   "recency": 0.1,
    "trust": 0.287,
    "eligible": false,
    "badge": "pending",
@@ -3220,16 +3258,16 @@
    ]
   },
   {
-   "handle": "rapidlygrow.ai",
-   "followers": 18705,
+   "handle": "aiwithsameer",
+   "followers": 17422,
    "niche": "auto-discovered",
    "source": "auto",
-   "reels": 1,
+   "reels": 2,
    "posts_60d": 1,
    "accuracy": 0.5,
    "consistency": 0.125,
-   "engagement": 0.246,
-   "recency": 0.155,
+   "engagement": 0.189,
+   "recency": 0.209,
    "trust": 0.286,
    "eligible": false,
    "badge": "pending",
@@ -3239,16 +3277,16 @@
    ]
   },
   {
-   "handle": "skyeluai",
-   "followers": 558,
+   "handle": "rapidlygrow.ai",
+   "followers": 18705,
    "niche": "auto-discovered",
    "source": "auto",
    "reels": 1,
    "posts_60d": 1,
    "accuracy": 0.5,
    "consistency": 0.125,
-   "engagement": 0.212,
-   "recency": 0.183,
+   "engagement": 0.246,
+   "recency": 0.15,
    "trust": 0.285,
    "eligible": false,
    "badge": "pending",
@@ -3277,6 +3315,25 @@
    ]
   },
   {
+   "handle": "skyeluai",
+   "followers": 558,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.212,
+   "recency": 0.177,
+   "trust": 0.284,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
    "handle": "simplydigital.gr",
    "followers": 1022613,
    "niche": "auto-discovered",
@@ -3286,8 +3343,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.5,
-   "recency": 0.028,
-   "trust": 0.281,
+   "recency": 0.027,
+   "trust": 0.28,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3306,6 +3363,25 @@
    "engagement": 0.5,
    "recency": 0.022,
    "trust": 0.279,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "jonathan.ai.innovate",
+   "followers": 105,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 0,
+   "accuracy": 0.5,
+   "consistency": 0.0,
+   "engagement": 0.405,
+   "recency": 0.111,
+   "trust": 0.278,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3361,31 +3437,12 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.42,
-   "recency": 0.063,
-   "trust": 0.272,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
-   "handle": "ismailx_5",
-   "followers": 33540,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.121,
-   "recency": 0.202,
+   "recency": 0.061,
    "trust": 0.271,
    "eligible": false,
    "badge": "pending",
    "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
+    "needs 4+ repo posts in 60 days (has 0)"
    ]
   },
   {
@@ -3408,6 +3465,25 @@
    ]
   },
   {
+   "handle": "ismailx_5",
+   "followers": 33540,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.121,
+   "recency": 0.195,
+   "trust": 0.27,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
+   ]
+  },
+  {
    "handle": "rick.theengineer",
    "followers": 550799,
    "niche": "auto-discovered",
@@ -3417,8 +3493,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.431,
-   "recency": 0.042,
-   "trust": 0.27,
+   "recency": 0.041,
+   "trust": 0.269,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3435,8 +3511,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.333,
-   "recency": 0.131,
-   "trust": 0.268,
+   "recency": 0.127,
+   "trust": 0.267,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3511,7 +3587,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.4,
-   "recency": 0.051,
+   "recency": 0.05,
    "trust": 0.265,
    "eligible": false,
    "badge": "pending",
@@ -3556,24 +3632,6 @@
    ]
   },
   {
-   "handle": "petergriffin.ai",
-   "followers": 178582,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 0,
-   "accuracy": 0.5,
-   "consistency": 0.0,
-   "engagement": 0.407,
-   "recency": 0.032,
-   "trust": 0.263,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
    "handle": "theaisurfer",
    "followers": 606166,
    "niche": "auto-discovered",
@@ -3610,6 +3668,24 @@
    ]
   },
   {
+   "handle": "petergriffin.ai",
+   "followers": 178582,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 0,
+   "accuracy": 0.5,
+   "consistency": 0.0,
+   "engagement": 0.405,
+   "recency": 0.031,
+   "trust": 0.262,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
    "handle": "heyypriyank",
    "followers": 16966,
    "niche": "auto-discovered",
@@ -3619,8 +3695,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.346,
-   "recency": 0.088,
-   "trust": 0.262,
+   "recency": 0.085,
+   "trust": 0.261,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3749,7 +3825,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.355,
-   "recency": 0.028,
+   "recency": 0.027,
    "trust": 0.252,
    "eligible": false,
    "badge": "pending",
@@ -3777,25 +3853,6 @@
    ]
   },
   {
-   "handle": "valeridoesai",
-   "followers": 29906,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 0,
-   "accuracy": 0.5,
-   "consistency": 0.0,
-   "engagement": 0.315,
-   "recency": 0.059,
-   "trust": 0.25,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
    "handle": "sebastien",
    "followers": 777337,
    "niche": "auto-discovered",
@@ -3814,6 +3871,25 @@
    ]
   },
   {
+   "handle": "valeridoesai",
+   "followers": 29906,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 1,
+   "posts_60d": 0,
+   "accuracy": 0.5,
+   "consistency": 0.0,
+   "engagement": 0.315,
+   "recency": 0.057,
+   "trust": 0.249,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
    "handle": "kategari_chinmai",
    "followers": 40603,
    "niche": "auto-discovered",
@@ -3823,7 +3899,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.342,
-   "recency": 0.027,
+   "recency": 0.026,
    "trust": 0.249,
    "eligible": false,
    "badge": "pending",
@@ -3878,7 +3954,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.343,
-   "recency": 0.013,
+   "recency": 0.012,
    "trust": 0.246,
    "eligible": false,
    "badge": "pending",
@@ -3896,8 +3972,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.224,
-   "recency": 0.127,
-   "trust": 0.245,
+   "recency": 0.122,
+   "trust": 0.244,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3915,8 +3991,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.235,
-   "recency": 0.115,
-   "trust": 0.245,
+   "recency": 0.111,
+   "trust": 0.244,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -3963,25 +4039,6 @@
    ]
   },
   {
-   "handle": "futureflow.ig",
-   "followers": 3284,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 4,
-   "posts_60d": 1,
-   "accuracy": 0.5,
-   "consistency": 0.125,
-   "engagement": 0.019,
-   "recency": 0.15,
-   "trust": 0.24,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
-    "needs 4+ repo posts in 60 days (has 1)"
-   ]
-  },
-  {
    "handle": "drk_talks",
    "followers": 359165,
    "niche": "auto-discovered",
@@ -3997,6 +4054,25 @@
    "badge": "pending",
    "reasons": [
     "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "futureflow.ig",
+   "followers": 3284,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 4,
+   "posts_60d": 1,
+   "accuracy": 0.5,
+   "consistency": 0.125,
+   "engagement": 0.019,
+   "recency": 0.145,
+   "trust": 0.239,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 1)"
    ]
   },
   {
@@ -4065,8 +4141,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.177,
-   "recency": 0.104,
-   "trust": 0.231,
+   "recency": 0.1,
+   "trust": 0.23,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -4093,24 +4169,6 @@
    ]
   },
   {
-   "handle": "theromanknox",
-   "followers": 306439,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 3,
-   "posts_60d": 0,
-   "accuracy": 0.5,
-   "consistency": 0.0,
-   "engagement": 0.118,
-   "recency": 0.131,
-   "trust": 0.225,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
    "handle": "levelupwithpavan_",
    "followers": 91435,
    "niche": "auto-discovered",
@@ -4129,6 +4187,43 @@
    ]
   },
   {
+   "handle": "graphixguruz",
+   "followers": 11535,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 4,
+   "posts_60d": 0,
+   "accuracy": 0.5,
+   "consistency": 0.0,
+   "engagement": 0.251,
+   "recency": 0.0,
+   "trust": 0.225,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 50,000+ followers",
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
+   "handle": "theromanknox",
+   "followers": 306439,
+   "niche": "auto-discovered",
+   "source": "auto",
+   "reels": 3,
+   "posts_60d": 0,
+   "accuracy": 0.5,
+   "consistency": 0.0,
+   "engagement": 0.118,
+   "recency": 0.127,
+   "trust": 0.224,
+   "eligible": false,
+   "badge": "pending",
+   "reasons": [
+    "needs 4+ repo posts in 60 days (has 0)"
+   ]
+  },
+  {
    "handle": "vee_daily19",
    "followers": 1600826,
    "niche": "auto-discovered",
@@ -4138,8 +4233,8 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.123,
-   "recency": 0.122,
-   "trust": 0.224,
+   "recency": 0.118,
+   "trust": 0.223,
    "eligible": false,
    "badge": "pending",
    "reasons": [
@@ -4180,25 +4275,6 @@
    "eligible": false,
    "badge": "pending",
    "reasons": [
-    "needs 4+ repo posts in 60 days (has 0)"
-   ]
-  },
-  {
-   "handle": "graphixguruz",
-   "followers": 11535,
-   "niche": "auto-discovered",
-   "source": "auto",
-   "reels": 1,
-   "posts_60d": 0,
-   "accuracy": 0.5,
-   "consistency": 0.0,
-   "engagement": 0.213,
-   "recency": 0.0,
-   "trust": 0.218,
-   "eligible": false,
-   "badge": "pending",
-   "reasons": [
-    "needs 50,000+ followers",
     "needs 4+ repo posts in 60 days (has 0)"
    ]
   },
@@ -4342,7 +4418,7 @@
    "accuracy": 0.5,
    "consistency": 0.0,
    "engagement": 0.005,
-   "recency": 0.042,
+   "recency": 0.041,
    "trust": 0.184,
    "eligible": false,
    "badge": "pending",
