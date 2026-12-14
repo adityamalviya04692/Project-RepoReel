@@ -625,6 +625,17 @@
   "seen": 9,
   "verified": false
  },
+ "biswash.ai": {
+  "business": false,
+  "checked": "2026-12-14",
+  "first_seen": "2026-12-14",
+  "followers": 9313,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "botsgone.wild": {
   "apify_feed": "2026-11-30",
   "business": false,
@@ -1093,6 +1104,11 @@
   "followers": null,
   "seen": 1
  },
+ "ezsnippet": {
+  "first_seen": "2026-12-14",
+  "followers": null,
+  "seen": 1
+ },
  "fabiojaniolima": {
   "first_seen": "2026-12-11",
   "followers": null,
@@ -1122,6 +1138,17 @@
   "first_seen": "2026-12-12",
   "followers": null,
   "seen": 1
+ },
+ "frames.explains": {
+  "business": false,
+  "checked": "2026-12-14",
+  "first_seen": "2026-12-14",
+  "followers": 13962,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": true
  },
  "frontback_ia": {
   "first_seen": "2026-11-07",
@@ -1275,27 +1302,30 @@
   "verified": false
  },
  "harshsharma_ai": {
+  "apify_feed": "2026-12-14",
   "business": false,
   "checked": "2026-11-02",
   "followers": 85511,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 6,
+  "repo_reels": 4,
+  "seen": 9,
   "verified": true
  },
  "hasantoxr": {
+  "apify_feed": "2026-12-14",
   "business": false,
   "checked": "2026-11-07",
   "first_seen": "2026-10-30",
   "followers": 46471,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 7,
+  "repo_reels": 2,
+  "seen": 9,
   "verified": true
  },
  "haydenschmitty": {
+  "apify_feed": "2026-12-14",
   "business": true,
   "checked": "2026-10-29",
   "first_seen": "2026-10-29",
@@ -1303,19 +1333,26 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "hayderdotdev": {
+  "apify_feed": "2026-12-14",
   "business": false,
   "checked": "2026-12-01",
   "first_seen": "2026-12-01",
   "followers": 6462,
   "followers_source": "apify",
-  "kept": 2,
-  "repo_reels": 0,
-  "seen": 2,
+  "kept": 3,
+  "repo_reels": 1,
+  "seen": 9,
   "verified": false
+ },
+ "here": {
+  "first_seen": "2026-12-14",
+  "followers": null,
+  "probe": "pending",
+  "via": "hasantoxr"
  },
  "heysansser": {
   "business": true,
@@ -1398,6 +1435,17 @@
   "checked": "2026-11-30",
   "first_seen": "2026-11-30",
   "followers": 1161,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
+ "iamkaransoun": {
+  "business": false,
+  "checked": "2026-12-14",
+  "first_seen": "2026-12-14",
+  "followers": 3078,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
@@ -3286,7 +3334,7 @@
   "followers": 1600826,
   "followers_source": "apify",
   "kept": 1,
-  "repo_reels": 0,
+  "repo_reels": 1,
   "seen": 1,
   "verified": true
  },
@@ -3398,7 +3446,7 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 2,
   "verified": true
  },
  "zainspire": {

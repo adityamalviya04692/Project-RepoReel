@@ -1,4 +1,8 @@
 {
+"000-file": {
+"full_name": "cocos56/000DealVideoAndFilesTool",
+"stars": 10
+},
 "000-pixel": {
 "full_name": "rajamanraj0000-pixel/rajamanraj0000-pixel",
 "stars": 1
@@ -72,6 +76,10 @@
 "full_name": "1379388971/aid_2009_month02",
 "stars": 0
 },
+"200-line": {
+"full_name": "guolz-ml/easy_2048-in-200-lines",
+"stars": 52
+},
 "3-email": {
 "full_name": "0x4447/0x4447_product_s3_email",
 "stars": 3055
@@ -95,6 +103,10 @@
 "4-8": {
 "full_name": "start-angular/SB-Admin-BS4-Angular-8",
 "stars": 1916
+},
+"4-bit": {
+"full_name": "ciembor/4bit",
+"stars": 1059
 },
 "40-minute": {
 "full_name": "BillyONeal/14_cpp_features_in_40_minutes",
@@ -731,6 +743,10 @@
 "full_name": "KoljaB/LocalAIVoiceChat",
 "stars": 736
 },
+"aivoiceagent": {
+"full_name": "techwithtim/AIVoiceAgentAPI",
+"stars": 6
+},
 "aivoicecloning": {
 "full_name": "Mehdys/aivoicecloning",
 "stars": 0
@@ -879,6 +895,10 @@
 "anti-detect": {
 "full_name": "zhaodice/qemu-anti-detection",
 "stars": 1691
+},
+"anti-scraping": {
+"full_name": "hexsyro/Anti-Scraping-Playwright",
+"stars": 71
 },
 "anyps5": {
 "full_name": "boykopovar/AnyPS5",
@@ -1045,10 +1065,26 @@
 "full_name": "shaishaicookie/fcpx-auto-captions",
 "stars": 371
 },
+"auto-content": {
+"full_name": "cporter202/automate-faceless-content",
+"stars": 3406
+},
 "auto-deduped": null,
 "auto-detects": {
 "full_name": "gurpreet319/Automatic-Lights-Fans-detects-human-being-and-can-be-turn-ON-OFF-using-claps.",
 "stars": 1
+},
+"auto-hardening": {
+"full_name": "aws-samples/pipeline-for-hardening-eks-nodes-and-automating-updates",
+"stars": 11
+},
+"auto-messages": {
+"full_name": "inforkgodara/python-automated-bulk-whatsapp-messages",
+"stars": 217
+},
+"auto-posts": {
+"full_name": "adar2/Facebook-Posts-Automation",
+"stars": 137
 },
 "auto-replies": {
 "full_name": "joshuaquek/auto-expand-collapsed-replies-msteamsweb",
@@ -1553,6 +1589,10 @@
 "cli-anything-hub": {
 "full_name": "Mintplex-Labs/anythingllm-hub-cli",
 "stars": 6
+},
+"client-side": {
+"full_name": "DavyJonesLocker/client_side_validations",
+"stars": 2680
 },
 "clip": {
 "full_name": "router-for-me/CLIProxyAPI",
@@ -2471,11 +2511,20 @@
 "full_name": "sickcodes/Docker-OSX",
 "stars": 53005
 },
+"docker-compose": {
+"full_name": "docker/awesome-compose",
+"stars": 46849
+},
 "docusign": {
 "full_name": "docusign/docusign-esign-php-client",
 "stars": 208
 },
 "docx-originals": null,
+"dograh-hq": {
+"full_name": "dograh-hq/dograh",
+"stars": 6410
+},
+"dograhai": null,
 "dolphin3": {
 "full_name": "dondoko1970/Dolphin30",
 "stars": 2
@@ -2624,6 +2673,10 @@
 "full_name": "swzzl-com/nineteen-eighty-four",
 "stars": 7
 },
+"eighty-nine": {
+"full_name": "m-clark/NineteenEightyR",
+"stars": 59
+},
 "eighty-six": {
 "full_name": "japaric-archived/eighty-six",
 "stars": 28
@@ -2675,6 +2728,10 @@
 "empoweringeducation": {
 "full_name": "seemonz/empoweringEducation",
 "stars": 0
+},
+"end-to-end": {
+"full_name": "google/end-to-end",
+"stars": 4111
 },
 "engineer": {
 "full_name": "dair-ai/Prompt-Engineering-Guide",
@@ -2821,6 +2878,10 @@
 "fileconverter": {
 "full_name": "Tichau/FileConverter",
 "stars": 15808
+},
+"fileexplorer": {
+"full_name": "conaticus/FileExplorer",
+"stars": 1800
 },
 "filmindustryai": null,
 "filmmaking": {
@@ -3253,6 +3314,10 @@
 "full_name": "Gathin23/cleanyourtv",
 "stars": 50829
 },
+"gemini": {
+"full_name": "google-gemini/gemini-cli",
+"stars": 109968
+},
 "geminiai": {
 "full_name": "ibrahimethemsen/GeminiAI",
 "stars": 29
@@ -3621,6 +3686,10 @@
 "stars": 2388
 },
 "hereticai": null,
+"hermes": {
+"full_name": "NousResearch/hermes-agent",
+"stars": 272194
+},
 "hermesai": {
 "full_name": "ozgurdogan646/Acikhack2023_HermesAI_Teknofest",
 "stars": 5
@@ -3741,6 +3810,10 @@
 "full_name": "i3/i3",
 "stars": 10646
 },
+"i7": {
+"full_name": "RimoChan/i7h",
+"stars": 308
+},
 "icm-architect": {
 "full_name": "RinDig/icm-architect",
 "stars": 11574
@@ -3768,6 +3841,10 @@
 "iivisiple-dote": null,
 "illustratornavigation": null,
 "illustratorshortcuts": null,
+"image-to-video": {
+"full_name": "zhantong/Android-VideoToImages",
+"stars": 222
+},
 "imageflow": {
 "full_name": "imazen/imageflow",
 "stars": 4458
@@ -4398,6 +4475,10 @@
 "full_name": "CodebyGaurav/lovableAI",
 "stars": 1
 },
+"low-latency": {
+"full_name": "superpoweredSDK/Low-Latency-Android-iOS-Linux-Windows-tvOS-macOS-Interactive-Audio-Platform",
+"stars": 1451
+},
 "lowleveldesign": {
 "full_name": "lowleveldesign/process-governor",
 "stars": 826
@@ -4687,6 +4768,10 @@
 "full_name": "MobSF/Mobile-Security-Framework-MobSF",
 "stars": 22406
 },
+"mobiledev": {
+"full_name": "imkira/mobiledevice",
+"stars": 682
+},
 "mobileforensics": {
 "full_name": "partlowjoe/Mobileforensics",
 "stars": 29
@@ -4787,6 +4872,10 @@
 "multi-connection": {
 "full_name": "opencomputeproject/OCP-Multipath-Reliable-Connection",
 "stars": 34
+},
+"multi-node": {
+"full_name": "onedayitwillmake/RealtimeMultiplayerNodeJs",
+"stars": 549
 },
 "multi-phase": {
 "full_name": "fbaiodias/phaser-multiplayer-game",
@@ -5867,6 +5956,10 @@
 "full_name": "huang-sir1/radiology-skills",
 "stars": 1987
 },
+"raftaar": {
+"full_name": "suvi7896/TEAM-RAFTAAR-DTU",
+"stars": 14
+},
 "railway": {
 "full_name": "an-anime-team/the-honkers-railway-launcher",
 "stars": 1054
@@ -6035,6 +6128,10 @@
 "full_name": "wotakuro/AssetsReporter",
 "stars": 44
 },
+"reportage": {
+"full_name": "Stjorn/ReportAgent",
+"stars": 14
+},
 "repos": {
 "full_name": "andersao/l5-repository",
 "stars": 4194
@@ -6153,6 +6250,10 @@
 "full_name": "RoutineMiku/apkstart",
 "stars": 11833
 },
+"row-level": {
+"full_name": "mbuhot/ecto_row_level_security",
+"stars": 39
+},
 "royalty-free": {
 "full_name": "Kazuhito00/royalty-free-360-degree-images",
 "stars": 7
@@ -6186,6 +6287,10 @@
 "runnertests": {
 "full_name": "smolenkov/RunnerTests",
 "stars": 0
+},
+"rust": {
+"full_name": "rustdesk/rustdesk",
+"stars": 135357
 },
 "rustdesk": {
 "full_name": "rustdesk/rustdesk",
@@ -6242,6 +6347,7 @@
 "full_name": "saasdevelopment/docs",
 "stars": 0
 },
+"saasindia": null,
 "sabrinaramonov": {
 "full_name": "SabrinaRamonov/prompts",
 "stars": 1086
@@ -6305,6 +6411,10 @@
 "stars": 0
 },
 "scutta-pipe": null,
+"sec": {
+"full_name": "trimstray/the-book-of-secret-knowledge",
+"stars": 265994
+},
 "secret": {
 "full_name": "trimstray/the-book-of-secret-knowledge",
 "stars": 252873
@@ -6391,6 +6501,10 @@
 "full_name": "serpapi/awesome-seo-tools",
 "stars": 1171
 },
+"server-first": {
+"full_name": "BrentOzarULTD/SQL-Server-First-Responder-Kit",
+"stars": 3941
+},
 "serverbuild": {
 "full_name": "645187919/Stock-ServerBuilding",
 "stars": 9
@@ -6422,6 +6536,14 @@
 "shelf": {
 "full_name": "calibrain/shelfmark",
 "stars": 4152
+},
+"shield": {
+"full_name": "badges/shields",
+"stars": 27520
+},
+"shield-advisor": {
+"full_name": "mozilla/security-advisor-shield-study",
+"stars": 2
 },
 "ship": {
 "full_name": "ehazlett/shipyard",
@@ -6650,6 +6772,10 @@
 "staging": {
 "full_name": "dosbox-staging/dosbox-staging",
 "stars": 1853
+},
+"start_docker": {
+"full_name": "jolicode/docker-starter",
+"stars": 356
 },
 "startup": {
 "full_name": "ZachGoldberg/Startup-CTO-Handbook",
@@ -7089,6 +7215,10 @@
 "full_name": "codeshold/ddos-dos-tools",
 "stars": 739
 },
+"tokens": {
+"full_name": "PiotrMachowski/Xiaomi-cloud-tokens-extractor",
+"stars": 5063
+},
 "tokensavings": {
 "full_name": "codejunkie99/tokensavings-pro",
 "stars": 22
@@ -7441,6 +7571,10 @@
 "full_name": "yarinka82/Project_Videoproduction",
 "stars": 3
 },
+"videos": {
+"full_name": "yihui-dev/awesome-opus5-5-videos",
+"stars": 17827
+},
 "videotranslation": {
 "full_name": "pritishyuvraj/videoTranslation",
 "stars": 17
@@ -7725,6 +7859,10 @@
 "windows": {
 "full_name": "shadowsocks/shadowsocks-windows",
 "stars": 59506
+},
+"windows11": {
+"full_name": "awesome-windows11/windows11",
+"stars": 3644
 },
 "windowslinux": {
 "full_name": "karthik558/WindowsLinuxConfig",
