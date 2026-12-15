@@ -626,6 +626,7 @@
   "verified": false
  },
  "biswash.ai": {
+  "apify_feed": "2026-12-15",
   "business": false,
   "checked": "2026-12-14",
   "first_seen": "2026-12-14",
@@ -732,9 +733,9 @@
   "checked": "2026-11-11",
   "followers": 9286,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 10,
+  "seen": 11,
   "verified": false
  },
  "carterperez.dev": {
@@ -1107,7 +1108,7 @@
  "ezsnippet": {
   "first_seen": "2026-12-14",
   "followers": null,
-  "seen": 1
+  "seen": 2
  },
  "fabiojaniolima": {
   "first_seen": "2026-12-11",
@@ -1140,14 +1141,15 @@
   "seen": 1
  },
  "frames.explains": {
+  "apify_feed": "2026-12-15",
   "business": false,
   "checked": "2026-12-14",
   "first_seen": "2026-12-14",
   "followers": 13962,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 5,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "frontback_ia": {
@@ -1355,6 +1357,7 @@
   "via": "hasantoxr"
  },
  "heysansser": {
+  "apify_feed": "2026-12-15",
   "business": true,
   "checked": "2026-10-30",
   "first_seen": "2026-10-30",
@@ -1366,6 +1369,7 @@
   "verified": true
  },
  "heyshrutimishra": {
+  "apify_feed": "2026-12-15",
   "business": false,
   "checked": "2026-11-06",
   "first_seen": "2026-10-24",
@@ -1373,21 +1377,23 @@
   "followers_source": "apify",
   "kept": 4,
   "repo_reels": 1,
-  "seen": 4,
+  "seen": 9,
   "verified": true
  },
  "heystevetan": {
+  "apify_feed": "2026-12-15",
   "business": true,
   "checked": "2026-10-27",
   "first_seen": "2026-10-24",
   "followers": 383678,
   "followers_source": "apify",
-  "kept": 8,
+  "kept": 12,
   "repo_reels": 0,
-  "seen": 8,
+  "seen": 16,
   "verified": true
  },
  "heyypriyank": {
+  "apify_feed": "2026-12-15",
   "business": false,
   "checked": "2026-10-31",
   "first_seen": "2026-10-24",
@@ -1395,7 +1401,7 @@
   "followers_source": "apify",
   "kept": 2,
   "repo_reels": 0,
-  "seen": 2,
+  "seen": 10,
   "verified": true
  },
  "higgsfield.ai": {
@@ -2513,7 +2519,7 @@
   "followers": 248,
   "followers_source": "apify",
   "kept": 1,
-  "repo_reels": 1,
+  "repo_reels": 0,
   "seen": 1,
   "verified": false
  },
@@ -2616,7 +2622,7 @@
  "sag_media2.0": {
   "first_seen": "2026-11-23",
   "followers": null,
-  "seen": 1
+  "seen": 2
  },
  "sansser.ai": {
   "business": false,

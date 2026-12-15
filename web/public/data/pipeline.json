@@ -1,20 +1,20 @@
 {
  "last": {
-  "finished": "2026-12-14T19:37:14+00:00",
-  "seconds": 1440.5,
+  "finished": "2026-12-15T23:28:11+00:00",
+  "seconds": 1382.3,
   "stages": [
    {
     "name": "discover \u00b7 GitHub search",
-    "seconds": 336.68,
+    "seconds": 328.96,
     "rows": {
-     "repos": 4306
+     "repos": 4307
     }
    },
    {
     "name": "hn \u00b7 Algolia mentions",
-    "seconds": 18.4,
+    "seconds": 19.37,
     "rows": {
-     "repos_mentioned": 3083
+     "repos_mentioned": 3166
     }
    },
    {
@@ -28,78 +28,78 @@
    },
    {
     "name": "reels \u00b7 discover on Instagram",
-    "seconds": 63.32,
+    "seconds": 109.18,
     "rows": {
-     "fetched": 53,
-     "history": 757,
+     "fetched": 49,
+     "history": 766,
      "creators_seen": 403
     }
    },
    {
     "name": "enrich \u00b7 GitHub GraphQL",
-    "seconds": 765.93,
+    "seconds": 768.76,
     "rows": {
-     "repos": 4437,
-     "from_hn_or_reels": 138
+     "repos": 4441,
+     "from_hn_or_reels": 141
     }
    },
    {
     "name": "silver \u00b7 DuckDB transforms",
-    "seconds": 0.46,
+    "seconds": 0.41,
     "rows": {
-     "repos": 4433,
-     "snapshots": 213192,
-     "snapshot_days": 49
+     "repos": 4437,
+     "snapshots": 217629,
+     "snapshot_days": 50
     }
    },
    {
     "name": "embed \u00b7 all-MiniLM-L6-v2",
-    "seconds": 108.28,
+    "seconds": 90.58,
     "rows": {
-     "vectors": 4433,
+     "vectors": 4437,
      "dims": 384
     }
    },
    {
     "name": "match \u00b7 reels \u2192 repos",
-    "seconds": 95.4,
+    "seconds": 26.2,
     "rows": {
-     "reels": 757,
-     "matched": 184,
+     "reels": 766,
+     "matched": 183,
      "review_queue": 0
     }
    },
    {
     "name": "extend \u00b7 repos found in reels",
-    "seconds": 6.14,
+    "seconds": 5.48,
     "rows": {
      "added": 29
     }
    },
    {
     "name": "audit \u00b7 summaries & missing repos",
-    "seconds": 1.48,
+    "seconds": 1.5,
     "rows": {
-     "audited": 37,
-     "cached": 720,
+     "audited": 31,
+     "cached": 735,
      "llm": 0,
-     "fallback": 37,
-     "inferred_repos": 7
+     "fallback": 31,
+     "inferred_repos": 8
     }
    },
    {
     "name": "creators \u00b7 discover & vet",
-    "seconds": 8.55,
+    "seconds": 0.03,
     "rows": {
      "creators": 247,
-     "followers_filled": 3
+     "followers_filled": 0
     }
    },
    {
     "name": "score \u00b7 health, momentum, trust",
-    "seconds": 0.91,
+    "seconds": 0.95,
     "rows": {
-     "repos": 4462,
+     "repos": 4466,
      "creators": 247,
      "eligible_creators": 12
     }
@@ -115,7 +115,7 @@
    },
    {
     "name": "eval \u00b7 golden queries",
-    "seconds": 0.86,
+    "seconds": 0.83,
     "rows": {
      "queries": 12,
      "hit1": 0.25,
@@ -125,10 +125,10 @@
    },
    {
     "name": "gold \u00b7 publish site data",
-    "seconds": 5.66,
+    "seconds": 4.8,
     "rows": {
      "files": 7,
-     "repos": 4462
+     "repos": 4466
     }
    }
   ],
@@ -136,7 +136,7 @@
    {
     "name": "catalog not empty",
     "status": "pass",
-    "detail": "4462 repositories"
+    "detail": "4466 repositories"
    },
    {
     "name": "unique repositories",
@@ -156,17 +156,17 @@
    {
     "name": "embeddings aligned",
     "status": "pass",
-    "detail": "4462 vectors for 4462 repos"
+    "detail": "4466 vectors for 4466 repos"
    },
    {
     "name": "catalog size stable",
     "status": "pass",
-    "detail": "4452 \u2192 4462 (+0%)"
+    "detail": "4462 \u2192 4466 (+0%)"
    },
    {
     "name": "reels reference known creators",
     "status": "pass",
-    "detail": "757 reels, 247 creators"
+    "detail": "766 reels, 247 creators"
    },
    {
     "name": "reels reference known repositories",
@@ -176,7 +176,7 @@
    {
     "name": "every reel matched to a repo",
     "status": "warn",
-    "detail": "602 unmatched (see review queue)"
+    "detail": "612 unmatched (see review queue)"
    },
    {
     "name": "plausible star velocity",
@@ -226,7 +226,7 @@
      "top3": [
       "punkpeye/awesome-mcp-servers",
       "prefecthq/fastmcp",
-      "samanhappy/mcphub"
+      "modelcontextprotocol/servers"
      ]
     },
     {
@@ -340,8 +340,8 @@
      "first_hit": 10,
      "top3": [
       "mvschwarz/openrig",
-      "ashishpatel26/500-ai-agents-projects",
-      "rowboatlabs/rowboat"
+      "rowboatlabs/rowboat",
+      "ashishpatel26/500-ai-agents-projects"
      ]
     },
     {
@@ -361,16 +361,10 @@
     }
    ]
   },
-  "catalog": 4462,
-  "snapshot_days": 49
+  "catalog": 4466,
+  "snapshot_days": 50
  },
  "history": [
-  {
-   "finished": "2026-11-13T11:23:31+00:00",
-   "seconds": 1466.9,
-   "catalog": 4373,
-   "failed": 0
-  },
   {
    "finished": "2026-11-14T10:46:02+00:00",
    "seconds": 1254.9,
@@ -543,6 +537,12 @@
    "finished": "2026-12-14T19:37:14+00:00",
    "seconds": 1440.5,
    "catalog": 4462,
+   "failed": 0
+  },
+  {
+   "finished": "2026-12-15T23:28:11+00:00",
+   "seconds": 1382.3,
+   "catalog": 4466,
    "failed": 0
   }
  ]
