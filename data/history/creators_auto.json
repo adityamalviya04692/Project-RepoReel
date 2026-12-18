@@ -1176,9 +1176,9 @@
   "first_seen": "2026-12-14",
   "followers": 13962,
   "followers_source": "apify",
-  "kept": 5,
+  "kept": 6,
   "repo_reels": 1,
-  "seen": 9,
+  "seen": 10,
   "verified": true
  },
  "frontback_ia": {
@@ -1277,6 +1277,12 @@
   "seen": 10,
   "verified": false
  },
+ "googlegemini": {
+  "first_seen": "2026-12-18",
+  "followers": null,
+  "probe": "pending",
+  "via": "jens.heitmann"
+ },
  "graphixguruz": {
   "apify_feed": "2026-12-13",
   "business": false,
@@ -1286,6 +1292,17 @@
   "kept": 4,
   "repo_reels": 0,
   "seen": 8,
+  "verified": false
+ },
+ "grepgems": {
+  "business": false,
+  "checked": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "followers": 4449,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
   "verified": false
  },
  "grow.with.naman": {
@@ -1561,14 +1578,15 @@
   "seen": 2
  },
  "jackk_flick": {
+  "apify_feed": "2026-12-18",
   "business": false,
   "checked": "2026-12-08",
   "first_seen": "2026-12-08",
   "followers": 26477,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 8,
   "verified": false
  },
  "jacky_west": {
@@ -1582,13 +1600,14 @@
   "seen": 1
  },
  "jaipreetsoni": {
+  "apify_feed": "2026-12-18",
   "business": false,
   "checked": "2026-11-11",
   "followers": 266,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 8,
   "verified": false
  },
  "jaloliddin_si": {
@@ -1597,24 +1616,26 @@
   "seen": 1
  },
  "jayantigoyal": {
+  "apify_feed": "2026-12-18",
   "business": false,
   "checked": "2026-11-12",
   "followers": 588,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "jens.heitmann": {
+  "apify_feed": "2026-12-18",
   "business": false,
   "checked": "2026-11-27",
   "first_seen": "2026-11-27",
   "followers": 96781,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 8,
+  "repo_reels": 8,
+  "seen": 9,
   "verified": true
  },
  "jesserurka": {
@@ -1671,9 +1692,9 @@
   "first_seen": "2026-12-13",
   "followers": 1164,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 2,
   "verified": false
  },
  "kategari_chinmai": {
@@ -1954,9 +1975,9 @@
   "first_seen": "2026-10-24",
   "followers": 128377,
   "followers_source": "apify",
-  "kept": 15,
-  "repo_reels": 13,
-  "seen": 15,
+  "kept": 16,
+  "repo_reels": 14,
+  "seen": 16,
   "verified": true
  },
  "mariusposkus": {
@@ -2186,9 +2207,9 @@
   "first_seen": "2026-10-24",
   "followers": 716610,
   "followers_source": "apify",
-  "kept": 30,
-  "repo_reels": 9,
-  "seen": 32,
+  "kept": 31,
+  "repo_reels": 10,
+  "seen": 33,
   "verified": true
  },
  "nicksadler.io": {
@@ -3311,9 +3332,9 @@
   "first_seen": "2026-10-30",
   "followers": 4823,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 2,
+  "seen": 3,
   "verified": true
  },
  "tony.shev.ai": {
@@ -3470,6 +3491,11 @@
   "followers": null,
   "seen": 1
  },
+ "w3buddy": {
+  "first_seen": "2026-12-18",
+  "followers": null,
+  "seen": 1
+ },
  "wassimyounes_": {
   "business": false,
   "checked": "2026-10-24",
@@ -3480,6 +3506,17 @@
   "repo_reels": 2,
   "seen": 3,
   "verified": true
+ },
+ "watchthediff": {
+  "business": false,
+  "checked": "2026-12-18",
+  "first_seen": "2026-12-18",
+  "followers": 1758,
+  "followers_source": "apify",
+  "kept": 2,
+  "repo_reels": 2,
+  "seen": 2,
+  "verified": false
  },
  "wellnestdigest": {
   "first_seen": "2026-10-24",

@@ -5,44 +5,44 @@
   "graph_hashtags": "not configured",
   "topics": [
    {
-    "q": "claudecode",
-    "kind": "hashtag",
+    "q": "github repo",
+    "kind": "keyword",
     "reels": 13,
     "kept": 0
    },
    {
-    "q": "opensourceai",
-    "kind": "hashtag",
+    "q": "open source github",
+    "kind": "keyword",
     "reels": 13,
-    "kept": 5
+    "kept": 8
    }
   ],
-  "fetched": 52,
-  "kept": 24,
+  "fetched": 58,
+  "kept": 19,
   "rejected": {
-   "not_english": 0,
-   "off_topic": 15
+   "not_english": 8,
+   "off_topic": 12
   },
   "feeds": {
    "graph": 0,
    "apify": 4
   },
-  "ocr": 26,
+  "ocr": 17,
   "budget": {
-   "used": 3.3404638150520505,
+   "used": 3.4951397082716222,
    "plan_cap": 5.0,
    "resets": "2026-12-22T23:59:59.999Z"
   },
-  "allowance": 65,
-  "repo_creators": 235,
-  "creators_seen": 412,
+  "allowance": 66,
+  "repo_creators": 236,
+  "creators_seen": 416,
   "history_pages": 0,
   "pauses": 0,
   "backfilled_creators": 0,
   "candidates": 0,
   "boost_usd": 0.0
  },
- "history_reels": 811,
- "shown_reels": 809,
- "matched_reels": 171
+ "history_reels": 830,
+ "shown_reels": 826,
+ "matched_reels": 181
 }
