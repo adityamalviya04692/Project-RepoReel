@@ -1,5 +1,5 @@
 import {
-  siAnthropic, siRust, siApacheparquet, siCloudflare, siDuckdb, siGithub, siGithubactions, siGithubpages,
+  siAnthropic, siClaude, siRust, siApacheparquet, siCloudflare, siDuckdb, siGithub, siGithubactions, siGithubpages,
   siHuggingface, siInstagram, siJavascript, siJson, siMeta, siNodedotjs, siNpm, siOnnx, siPydantic, siPython,
   siCss, siGraphql, siHtml5, siMarkdown, siNumpy, siPytest, siReact, siSvg, siTypescript, siVite,
   siVitest, siWebassembly, siYaml, siYcombinator,
@@ -12,38 +12,38 @@ const panels = [
   ['Data tools', [
     ['Python', siPython.path], ['DuckDB', siDuckdb.path],
     ['Apache Parquet', siApacheparquet.path], ['Pydantic', siPydantic.path],
-    ['JSONL', siJson.path], ['HTTPX', siPython.path],
-    ['NumPy', siNumpy.path], ['PyYAML', siYaml.path], ['pytest', siPytest.path], ['pytz', siPython.path],
-    ['pathlib', siPython.path], ['datetime', siPython.path], ['Incremental ETL', siDuckdb.path],
+    ['JSONL', siJson.path], ['HTTPX', siGithub.path],
+    ['NumPy', siNumpy.path], ['PyYAML', siYaml.path], ['pytest', siPytest.path], ['pytz', siGithub.path],
+    ['pathlib', siGithub.path], ['datetime', siGithub.path], ['Incremental ETL', siGithub.path],
     ['DuckDB SQL', siDuckdb.path], ['JSON', siJson.path],
   ]],
   ['Web stack', [
     ['React', siReact.path], ['TypeScript', siTypescript.path], ['Vite', siVite.path],
-    ['Motion', 'M2 17 8 7h4L6 17Zm7 0 6-10h4l-6 10Zm7 0 6-10h2l-6 10Z'],
+    ['Motion', siGithub.path],
     ['JavaScript', siJavascript.path], ['npm', siNpm.path],
-    ['HTML5', siHtml5.path], ['CSS', siCss.path], ['Vitest', siVitest.path], ['Web Workers', siJavascript.path],
-    ['SVG', siSvg.path], ['Web Storage', siHtml5.path], ['Fetch API', siJavascript.path],
-    ['IntersectionObserver', siJavascript.path], ['CSS Grid', siCss.path],
+    ['HTML5', siHtml5.path], ['CSS', siCss.path], ['Vitest', siVitest.path], ['Web Workers', siGithub.path],
+    ['SVG', siSvg.path], ['Web Storage', siGithub.path], ['Fetch API', siGithub.path],
+    ['IntersectionObserver', siGithub.path], ['CSS Grid', siCss.path],
   ]],
   ['Search and OCR', [
-    ['MiniLM', siHuggingface.path], ['ONNX', siOnnx.path],
+    ['MiniLM', siGithub.path], ['ONNX', siOnnx.path],
     ['Transformers.js', siHuggingface.path],
-    ['Tesseract.js', 'M2 3h6v2H4v4H2Zm14 0h6v6h-2V5h-4ZM2 15h2v4h4v2H2Zm18 0h2v6h-6v-2h4ZM7 8h10v2h-4v7h-2v-7H7Z'],
-    ['fastembed', siPython.path], ['WebAssembly', siWebassembly.path],
-    ['BM25', siJson.path], ['Local OCR', siJavascript.path],
-    ['Semantic search', siHuggingface.path], ['Repo matching', siGithub.path],
-    ['Qwen 2.5', siHuggingface.path], ['WebGPU', siOnnx.path], ['Canvas 2D', siHtml5.path],
-    ['Tokenization', siHuggingface.path], ['Cosine similarity', siNumpy.path],
+    ['Tesseract.js', siGithub.path],
+    ['fastembed', siGithub.path], ['WebAssembly', siWebassembly.path],
+    ['BM25', siGithub.path], ['Local OCR', siGithub.path],
+    ['Semantic search', siGithub.path], ['Repo matching', siGithub.path],
+    ['Qwen 2.5', siGithub.path], ['WebGPU', siGithub.path], ['Canvas 2D', siGithub.path],
+    ['Tokenization', siGithub.path], ['Cosine similarity', siGithub.path],
   ]],
   ['Reels and creators', [
     ['Instagram', siInstagram.path], ['Meta Graph API', siMeta.path],
-    ['Creator directory', 'M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM4 21v-2a8 5 0 0 1 16 0v2Z'],
+    ['Creator directory', siGithub.path],
     ['Reel embeds', 'M2 4h20v16H2Zm8 4v8l6-4Z'],
     ['Hashtag Search', siMeta.path], ['Business Discovery', siMeta.path],
-    ['Creator feeds', siInstagram.path], ['Reel submissions', siInstagram.path],
-    ['Caption matching', siMeta.path], ['Tagged creators', siInstagram.path],
-    ['Creator vetting', siInstagram.path], ['Reel covers', siInstagram.path], ['Reel history', siInstagram.path],
-    ['Engagement signals', siMeta.path], ['Caption OCR', siInstagram.path],
+    ['Creator feeds', siInstagram.path], ['Reel submissions', siGithub.path],
+    ['Caption matching', siGithub.path], ['Tagged creators', siInstagram.path],
+    ['Creator vetting', siGithub.path], ['Reel covers', siInstagram.path], ['Reel history', siInstagram.path],
+    ['Engagement signals', siGithub.path], ['Caption OCR', siGithub.path],
   ]],
   ['GitHub resources', [
     ['GitHub', siGithub.path], ['GitHub API', siGithub.path],
@@ -56,7 +56,7 @@ const panels = [
   ]],
 ] as const;
 
-type Resource = { name: string; icon: string; owner?: string };
+type Resource = { name: string; icon: string };
 
 const featuredRepos = ['morluto/rea', 'walidboulanouar/freefall', 'stablyai/orca', 'lymvista/deskdive'];
 
@@ -76,7 +76,10 @@ function resourcesFromReels(data: Data | null): Resource[] {
       const anthropic = owner.toLowerCase() === 'anthropics';
       hasAnthropic ||= anthropic;
       hasRust ||= repo?.l === 'Rust';
-      repos.set(key, { name: project, icon: anthropic ? siAnthropic.path : siGithub.path, owner: anthropic ? undefined : owner });
+      const icon = key === 'anthropics/claude-code'
+        ? siClaude.path
+        : anthropic ? siAnthropic.path : siGithub.path;
+      repos.set(key, { name: project, icon });
     }
   }
   const featured = featuredRepos.flatMap((key) => {
@@ -93,13 +96,9 @@ function resourcesFromReels(data: Data | null): Resource[] {
 }
 
 function ResourceIcon({ resource }: { resource: Resource }) {
-  const [failed, setFailed] = useState(false);
-  if (resource.owner && !failed) {
-    return <img src={`https://github.com/${resource.owner}.png?size=40`} alt="" onError={() => setFailed(true)} />;
-  }
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d={failed ? siGithub.path : resource.icon} fill="currentColor" fillRule="evenodd" />
+      <path d={resource.icon} fill="currentColor" fillRule="evenodd" />
     </svg>
   );
 }

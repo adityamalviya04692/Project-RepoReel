@@ -1163,7 +1163,7 @@ html.paper {
 }
 .site-page .resource-band { gap: clamp(.65em, 2vw, 2em); }
 .resource-band > span.band-stage { flex: 0 0 11em; min-width: 0; white-space: nowrap; }
-.band-resources :is(svg, img) { width: 1.25em; height: 1.25em; flex: none; }
+.band-resources svg { width: 1.25em; height: 1.25em; flex: none; }
 @media (max-width: 700px) {
   .resource-band > span.band-stage { display: none; }
   .band-resource-items { flex-wrap: wrap; }
@@ -1173,9 +1173,4 @@ html.paper {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-}
-.band-resources img {
-  border-radius: .2em;
-  filter: grayscale(1) contrast(1.25);
-  mix-blend-mode: multiply;
 }
