@@ -1165,10 +1165,10 @@ html.paper {
 }
 
 .site-page .resource-band { gap: clamp(.65em, 2vw, 2em); }
-.resource-band > .band-stage { min-width: 0; white-space: nowrap; }
+.resource-band > span.band-stage { min-width: 0; white-space: nowrap; }
 .band-resources svg { width: 1.25em; height: 1.25em; flex: none; }
 @media (max-width: 700px) {
-  .resource-band > .band-stage { display: none; }
+  .resource-band > span.band-stage { display: none; }
 }
 
 @media (701px <= width <= 1050px) {
