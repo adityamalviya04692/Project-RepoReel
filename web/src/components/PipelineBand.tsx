@@ -106,7 +106,7 @@ function ResourceIcon({ resource }: { resource: Resource }) {
 
 function packResources(
   resources: Resource[],
-  layout: { width: number; font: string; em: number; rows: number },
+  layout: { width: number; font: string; em: number; gap: number; rows: number },
 ) {
   const context = document.createElement('canvas').getContext('2d');
   if (!context || layout.width <= 0) return [resources.slice(0, 4)];
@@ -117,7 +117,7 @@ function packResources(
   let row = 1;
   for (const resource of resources) {
     const width = Math.min(layout.width, Math.ceil(context.measureText(resource.name).width + 1.65 * layout.em));
-    const gap = used ? 0.85 * layout.em : 0;
+    const gap = used ? layout.gap : 0;
     if (used + gap + width > layout.width) {
       used = 0;
       row += 1;
@@ -136,7 +136,7 @@ function packResources(
 
 export default function PipelineBand({ start = 0, data }: { start?: number; data: Data | null }) {
   const viewport = useRef<HTMLDivElement>(null);
-  const [layout, setLayout] = useState({ width: 0, font: '12px monospace', em: 12, rows: 1 });
+  const [layout, setLayout] = useState({ width: 0, font: '12px monospace', em: 12, gap: 0, rows: 1 });
   useEffect(() => {
     const element = viewport.current!;
     const measure = () => {
@@ -145,6 +145,7 @@ export default function PipelineBand({ start = 0, data }: { start?: number; data
         width: element.clientWidth - parseFloat(style.paddingRight),
         font: `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`,
         em: parseFloat(style.fontSize),
+        gap: parseFloat(getComputedStyle(element.firstElementChild!).columnGap),
         rows: matchMedia('(max-width: 700px)').matches ? 2 : 1,
       });
     };
