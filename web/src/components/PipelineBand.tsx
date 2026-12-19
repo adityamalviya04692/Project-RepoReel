@@ -5,7 +5,7 @@ import {
   siVitest, siWebassembly, siYaml, siYcombinator,
 } from 'simple-icons';
 import { Meter } from './Interactions';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Data } from '../lib/data';
 
 const panels = [
@@ -99,32 +99,73 @@ function ResourceIcon({ resource }: { resource: Resource }) {
   }
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d={resource.icon} fill="currentColor" fillRule="evenodd" />
+      <path d={failed ? siGithub.path : resource.icon} fill="currentColor" fillRule="evenodd" />
     </svg>
   );
 }
 
+function packResources(
+  resources: Resource[],
+  layout: { width: number; font: string; em: number; rows: number },
+) {
+  const context = document.createElement('canvas').getContext('2d');
+  if (!context || layout.width <= 0) return [resources.slice(0, 4)];
+  context.font = layout.font;
+  const pages: Resource[][] = [];
+  let page: Resource[] = [];
+  let used = 0;
+  let row = 1;
+  for (const resource of resources) {
+    const width = Math.min(layout.width, Math.ceil(context.measureText(resource.name).width + 1.65 * layout.em));
+    const gap = used ? 0.85 * layout.em : 0;
+    if (used + gap + width > layout.width) {
+      used = 0;
+      row += 1;
+      if (row > layout.rows) {
+        pages.push(page);
+        page = [];
+        row = 1;
+      }
+    }
+    used += (used ? gap : 0) + width;
+    page.push(resource);
+  }
+  if (page.length) pages.push(page);
+  return pages;
+}
+
 export default function PipelineBand({ start = 0, data }: { start?: number; data: Data | null }) {
-  const compactQuery = '(max-width: 1050px)';
-  const [compact, setCompact] = useState(() => matchMedia(compactQuery).matches);
+  const viewport = useRef<HTMLDivElement>(null);
+  const [layout, setLayout] = useState({ width: 0, font: '12px monospace', em: 12, rows: 1 });
   useEffect(() => {
-    const query = matchMedia(compactQuery);
-    const update = () => setCompact(query.matches);
-    query.addEventListener('change', update);
-    return () => query.removeEventListener('change', update);
+    const element = viewport.current!;
+    const measure = () => {
+      const style = getComputedStyle(element);
+      setLayout({
+        width: element.clientWidth - parseFloat(style.paddingRight),
+        font: `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`,
+        em: parseFloat(style.fontSize),
+        rows: matchMedia('(max-width: 700px)').matches ? 2 : 1,
+      });
+    };
+    const observer = new ResizeObserver(measure);
+    observer.observe(element);
+    document.fonts.addEventListener('loadingdone', measure);
+    return () => {
+      observer.disconnect();
+      document.fonts.removeEventListener('loadingdone', measure);
+    };
   }, []);
   const reelResources = useMemo(() => resourcesFromReels(data), [data]);
   const [position, setPosition] = useState(0);
   const stage = (Math.max(0, start) + position % panels.length) % panels.length;
-  const [label, tools] = panels[stage];
-  const resources = [
+  const [label] = panels[stage];
+  const packed = useMemo(() => panels.map(([, tools]) => packResources([
     ...reelResources,
     ...tools.map(([name, icon]) => ({ name, icon })),
-  ];
-  const pageCount = Math.ceil(resources.length / (compact ? 4 : 5));
-  const page = Math.floor(position / panels.length) % pageCount;
-  const first = Math.floor(page * resources.length / pageCount);
-  const last = Math.floor((page + 1) * resources.length / pageCount);
+  ], layout)), [reelResources, layout]);
+  const pages = packed[stage];
+  const page = Math.floor(position / panels.length) % pages.length;
   const advance = () => setPosition((value) => value + 1);
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -138,13 +179,15 @@ export default function PipelineBand({ start = 0, data }: { start?: number; data
         <Meter value={String(stage + 1).padStart(3, '0')} />
       </strong>
       <span key={'label-' + stage} className="band-stage">{label}</span>
-      <div key={stage + ':' + first} className="band-resources band-stage">
-        {resources.slice(first, last).map((resource, index) => (
-          <span key={first + index} title={resource.name}>
-            <ResourceIcon resource={resource} />
-            <span className="band-resource-name">{resource.name}</span>
-          </span>
-        ))}
+      <div className="band-resources" ref={viewport}>
+        <div key={stage + ':' + page} className="band-resource-items band-stage">
+          {pages[page].map((resource, index) => (
+            <span key={index} title={resource.name}>
+              <ResourceIcon resource={resource} />
+              <span className="band-resource-name">{resource.name}</span>
+            </span>
+          ))}
+        </div>
       </div>
     </button>
   );

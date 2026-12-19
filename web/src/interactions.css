@@ -1140,44 +1140,34 @@ html.paper {
 }
 
 .band-resources {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, max-content));
-  justify-content: space-between;
-  align-items: center;
-  gap: .25em 1em;
   flex: 1;
   min-width: 0;
   padding-right: var(--gap);
+  overflow: hidden;
   text-transform: none;
   text-align: left;
+  font-weight: 500;
 }
-.band-resources > span {
+.band-resource-items {
+  display: flex;
+  align-items: center;
+  gap: .25em .85em;
+}
+.band-resource-items > span {
   display: inline-flex;
   align-items: center;
+  flex: 0 0 auto;
   gap: .4em;
-  overflow-wrap: anywhere;
+  min-width: 0;
+  max-width: 100%;
 }
-@media (max-width: 1050px) {
-  .band-resources { grid-template-columns: repeat(4, minmax(0, max-content)); }
-}
-@media (max-width: 700px) {
-  .band-resources { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
 .site-page .resource-band { gap: clamp(.65em, 2vw, 2em); }
-.resource-band > span.band-stage { min-width: 0; white-space: nowrap; }
-.band-resources svg { width: 1.25em; height: 1.25em; flex: none; }
+.resource-band > span.band-stage { flex: 0 0 11em; min-width: 0; white-space: nowrap; }
+.band-resources :is(svg, img) { width: 1.25em; height: 1.25em; flex: none; }
 @media (max-width: 700px) {
   .resource-band > span.band-stage { display: none; }
+  .band-resource-items { flex-wrap: wrap; }
 }
-
-@media (701px <= width <= 1050px) {
-  .band-resources:not(:has(> :nth-child(4))) {
-    grid-template-columns: repeat(3, minmax(0, max-content));
-  }
-}
-
-.band-resources > span { min-width: 0; }
 .band-resource-name {
   min-width: 0;
   overflow: hidden;
@@ -1185,9 +1175,6 @@ html.paper {
   white-space: nowrap;
 }
 .band-resources img {
-  width: 1.25em;
-  height: 1.25em;
-  flex: none;
   border-radius: .2em;
   filter: grayscale(1) contrast(1.25);
   mix-blend-mode: multiply;
