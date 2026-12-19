@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><radialGradient id="g" cx="0.28" cy="1.08" r="1.25"><stop offset="0" stop-color="#FFDC80"/><stop offset="0.22" stop-color="#F77737"/><stop offset="0.5" stop-color="#E1306C"/><stop offset="0.72" stop-color="#C13584"/><stop offset="1" stop-color="#833AB4"/></radialGradient></defs><rect width="32" height="32" rx="9" fill="url(#g)"/><path d="M11 8v16" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.4 10.9 22.6 16l-9.2 5.1z" fill="#fff" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><circle cx="11" cy="8" r="2.4" fill="url(#g)" stroke="#fff" stroke-width="1.9"/><circle cx="11" cy="24" r="2.4" fill="url(#g)" stroke="#fff" stroke-width="1.9"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" aria-label="RepoReel">
+          <rect width="64" height="64" rx="14" fill="#000000"/>
+          <path d="M19 7h12.2c1.1 0 2 .6 2.5 1.5l2.5 4.8H14V12c0-2.8 2.2-5 5-5Z" fill="#f6f6f6"/>
+          <path d="M40 7h5c2.8 0 5 2.2 5 5v1.3H37.8l-1.4-2.8c-.9-1.7.3-3.5 2.2-3.5H40Z" fill="#f6f6f6"/>
+          <rect x="6" y="16.5" width="52" height="40.5" rx="12" fill="#f6f6f6"/>
+          <path d="M25.5 26.5 43.2 36.8 25.5 47V26.5Z" fill="#ff3600" stroke="#ff3600" stroke-width="1.2" stroke-linejoin="round"/>
+        </svg>

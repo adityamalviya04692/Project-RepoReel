@@ -1,3 +1,4 @@
+import {Meter,Check} from '../components/Interactions';
 import { useState } from 'react';
 import type { Data } from '../lib/data';
 import { compact, pct } from '../lib/format';
@@ -18,16 +19,17 @@ export default function Creators({ data }: { data: Data }) {
       <section className="tile light page">
         <div className="wrap">
           <p className="eyebrow pill">Creator Hub</p>
-          <h1 className="h-lg">Proof has to be earned.<br /><span className="grad">The Vetted Creator Network.</span></h1>
+          <div className="creator-title"><h1 className="h-lg">Creator index.</h1>
+ <div className="avatar-fan">{eligible.slice(0,5).map((c,i)=><a key={c.handle} href={'https://www.instagram.com/'+c.handle+'/'} target="_blank" rel="noreferrer" aria-label={'Open @'+c.handle} title={'@'+c.handle} style={{'--fan':i-2} as React.CSSProperties}>{initials(c.handle)}</a>)}</div></div>
           <p className="lead">Reels are linked to repositories even while a creator is pending. Creator badges require the thresholds below; trust is recomputed on each pipeline run.</p>
           <div className="hub-stats">
-            <div><small>Vetted creators</small><b>{eligible.length}</b><span>passed every gate</span></div>
-            <div><small>Pending review</small><b>{pending.length}</b><span>found, not yet eligible</span></div>
-            <div><small>Reels indexed</small><b>{data.reels.reels.length}</b><span>{linked} linked to a repo</span></div>
+            <div><small>Vetted creators</small><b><Meter value={String(eligible.length)}/></b><span>passed every gate</span></div>
+            <div><small>Pending review</small><b><Meter value={String(pending.length)}/></b><span>found, not yet eligible</span></div>
+            <div><small>Reels indexed</small><b><Meter value={String(data.reels.reels.length)}/></b><span>{linked} linked to a repo</span></div>
             <div><small>Follower gate</small><b>{compact(gates.min_followers)}+</b><span>and {gates.min_posts_60d}+ repo posts in 60 days</span></div>
           </div>
           <div className="protocol">
-            <span className="pi" aria-hidden="true">✓</span>
+            <span className="pi" aria-hidden="true"><Check/></span>
             <div><b>Verification protocol</b><p>Every repo claim is checked against GitHub: the repository must exist, be active and healthy.</p></div>
             <em>Follower threshold</em><em>Posting cadence</em><em>Repo accuracy</em><em>Recency</em>
           </div>

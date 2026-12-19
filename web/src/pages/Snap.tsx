@@ -49,7 +49,7 @@ export default function Snap({ data, onOpen }: { data: Data; onOpen: (row: numbe
     <section className="tile light page">
       <div className="wrap">
         <p className="eyebrow pill">Vision OCR · runs in your browser</p>
-        <h1 className="h-lg">Snap a reel somewhere?<br /><span className="grad">Get the exact repo in seconds.</span></h1>
+        <h1 className="h-lg">Scan a reel.</h1>
         <p className="lead">Screenshot the moment the reel shows the repo name, then drop it here or paste it with ⌘V. Text recognition runs on your device; nothing is uploaded.</p>
 
         <div className="snap-grid">

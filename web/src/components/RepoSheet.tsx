@@ -1,3 +1,4 @@
+import {CopyRepo} from './Interactions';
 import { useEffect, useRef, useState } from 'react';
 import { animate, motion, useMotionValue, useTransform } from 'motion/react';
 import { reelsForRepo, type Data } from '../lib/data';
@@ -74,7 +75,7 @@ export default function RepoSheet({ data, row, onClose, onOpen }: { data: Data; 
           </header>
           <p className="lead">{r.d}</p>
           <HealthStrip r={r} />
-          <div className="sheet-actions">
+          <div className="sheet-actions"><CopyRepo key={r.n} name={r.n}/>
             <a className="btn primary" href={`https://github.com/${r.n}`} target="_blank" rel="noreferrer">Open on GitHub</a>
             {safeHp && <a className="btn secondary" href={safeHp} target="_blank" rel="noreferrer">Website</a>}
           </div>

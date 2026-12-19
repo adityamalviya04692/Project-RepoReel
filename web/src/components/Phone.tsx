@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCycle } from '../lib/useCycle';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Data } from '../lib/data';
 import { ago, compact } from '../lib/format';
 import { cleanCaption, type ReelItem } from '../lib/reels';
@@ -10,10 +11,10 @@ import { cleanCaption, type ReelItem } from '../lib/reels';
    on a timer instead; tapping a reel plays it with sound in Instagram's own player, and a reel that
    is playing (the embed has focus) holds the feed until the visitor moves on. */
 
-const ADVANCE_MS = 9000;
+const ADVANCE_MS = 4500;
 
 export default function Phone({
-  items, data, activeKey, onActive, autoplay, onAdd, searching = false,
+  items, data, activeKey, onActive, autoplay, onAdd, searching = false, compactView = false,
 }: {
   items: ReelItem[];
   data: Data;
@@ -22,33 +23,103 @@ export default function Phone({
   autoplay: boolean;
   onAdd: () => void;
   searching?: boolean;
+  compactView?: boolean;
 }) {
   const screen = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState<Set<string>>(new Set()); // embeds that finished loading
   const [playing, setPlaying] = useState<string | null>(null); // the reel the visitor tapped into
-  const [hover, setHover] = useState(false);
+
+  const [paused, setPaused] = useState(false);
+  const [transition, setTransition] = useState<{ from: string; to: string } | null>(null);
   const fromScroll = useRef(false);
+  const touchStart = useRef<number | null>(null);
   const index = Math.max(0, items.findIndex((i) => i.key === activeKey));
 
-  // External selection (a result card) → scroll the phone to that reel and load it.
+  // Instagram lays out a 400 × 500 player below a 54px profile row.
+  // Scale its central portrait area to the phone, leaving the embed intact for taps.
+  useLayoutEffect(() => {
+    const viewport = screen.current!;
+    const resize = new ResizeObserver(([entry]) => {
+      viewport.style.setProperty('--reel-zoom', String(entry.contentRect.width / 279));
+    });
+    resize.observe(viewport);
+    return () => resize.disconnect();
+  }, []);
+
+  const step = useCallback((direction: number) => {
+    if (items.length < 2 || transition) return;
+    const to = items[(index + direction + items.length) % items.length].key;
+    if (activeKey) {
+      // Keep catalog order while sliding the next preview down from above.
+      setTransition({ from: activeKey, to });
+    }
+    onActive(to);
+  }, [items, index, activeKey, onActive, transition]);
+
+  // Treat each wheel gesture as one change, including trackpad momentum.
+  const lastWheel = useRef(0);
   useEffect(() => {
+    const phone = screen.current?.parentElement;
+    if (!phone || items.length < 2) return;
+    const wheel = (event: WheelEvent) => {
+      if (event.ctrlKey || !event.deltaY || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
+      event.preventDefault();
+      const now = performance.now();
+      if (now - lastWheel.current > 170 && Math.abs(event.deltaY) >= 1) step(Math.sign(event.deltaY));
+      lastWheel.current = now;
+    };
+    phone.addEventListener('wheel', wheel, { passive: false });
+    return () => phone.removeEventListener('wheel', wheel);
+  }, [items.length, step]);
+
+  // Position the real scrollport first, then animate just two adjacent frames.
+  // At the loop boundary this skips hundreds of intervening slides.
+  useLayoutEffect(() => {
     if (fromScroll.current) {
       fromScroll.current = false;
       return;
     }
     const root = screen.current;
-    const el = root?.querySelector<HTMLElement>(`[data-key="${CSS.escape(activeKey ?? '')}"]`);
-    if (root && el) {
-      // Scroll the phone only; scrollIntoView also moves the outer document on idle advance.
-      const top = root.scrollTop + el.getBoundingClientRect().top - root.getBoundingClientRect().top - root.clientTop;
-      root.scrollTo({ top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    if (!root) return;
+    const slide = (key: string) => root.querySelector<HTMLElement>(`[data-key="${CSS.escape(key)}"]`);
+    const incoming = activeKey && slide(activeKey);
+    const outgoing = transition && slide(transition.from);
+    if (!incoming) {
+      if (transition) setTransition(null);
+      return;
     }
-  }, [activeKey]);
+    const top = root.getBoundingClientRect().top + root.clientTop;
+    if (transition && outgoing && transition.to === activeKey) {
+      root.style.scrollSnapType = 'none';
+      root.style.overflowY = 'hidden';
+    }
+    root.scrollTop += incoming.getBoundingClientRect().top - top;
+    if (!transition) return;
+    if (!outgoing || transition.to !== activeKey) {
+      setTransition(null);
+      return;
+    }
+    const distance = -root.clientHeight;
+    const offset = top - outgoing.getBoundingClientRect().top;
+    const move = (element: HTMLElement, start: number) => element.animate(
+      [start, start - distance].map(y => ({ transform: `translate3d(0,${y}px,0)` })),
+      { duration: 610, easing: 'cubic-bezier(.32,.03,.16,1)', fill: 'both' }
+    );
+    const exit = move(outgoing, offset);
+    const enter = move(incoming, distance);
+    enter.onfinish = () => setTransition(null);
+    return () => {
+      enter.cancel();
+      exit.cancel();
+      root.style.overflowY = '';
+      root.style.scrollSnapType = '';
+    };
+  }, [activeKey, transition]);
 
   // Scrolling inside the phone → the snapped reel becomes active.
   useEffect(() => {
     const root = screen.current;
-    if (!root) return;
+    if (!root || transition) return;
     const io = new IntersectionObserver(
       (entries) => {
         for (const e of entries) {
@@ -65,7 +136,7 @@ export default function Phone({
     );
     root.querySelectorAll('[data-key]').forEach((n) => io.observe(n));
     return () => io.disconnect();
-  }, [items, activeKey, onActive]);
+  }, [items, activeKey, onActive, transition]);
 
   // Tapping into an embed moves focus into its iframe: that's the only signal Instagram gives us.
   useEffect(() => {
@@ -78,36 +149,69 @@ export default function Phone({
   }, []);
   useEffect(() => setPlaying((p) => (p === activeKey ? p : null)), [activeKey]);
 
-  // Idle feed: advance on a timer unless the visitor is hovering or a reel is playing.
-  useEffect(() => {
-    if (!autoplay || hover || items.length < 2 || (activeKey && playing === activeKey)) return;
-    const t = setTimeout(() => onActive(items[(index + 1) % items.length].key), ADVANCE_MS);
-    return () => clearTimeout(t);
-  }, [autoplay, hover, items, index, activeKey, playing, onActive]);
+  const cycle = useCycle<HTMLDivElement>(() => {
+    if (!transition && playing !== activeKey) step(1);
+  }, ADVANCE_MS, autoplay && !paused && items.length > 1, true);
 
   const nextKey = items.length > 1 ? items[(index + 1) % items.length].key : null;
-  const step = (d: number) => items.length && onActive(items[(index + d + items.length) % items.length].key);
+
+
+  // A previously visited embed must load again after it leaves the preload window.
+  useEffect(() => {
+    if (transition) return;
+    setReady(old => {
+      const kept = new Set([...old].filter(k => k === activeKey || k === nextKey));
+      return kept.size === old.size ? old : kept;
+    });
+  }, [activeKey, nextKey, transition]);
 
   return (
-    <div className="phone-wrap" onPointerEnter={() => setHover(true)} onPointerLeave={() => setHover(false)}>
-      <img className="phone-hand" src={`${import.meta.env.BASE_URL}images/phone-hand.png`} alt="" aria-hidden="true" />
-      <div className="phone" aria-label="Reels">
-        <div className="phone-status" aria-hidden="true">
+    <div className="phone-wrap" ref={cycle}>
+      {!compactView && <img className="phone-hand" src={`${import.meta.env.BASE_URL}images/phone-hand.png`} alt="" aria-hidden="true" />}
+      <div className="phone" role="region" aria-label="Reels" onKeyDown={event => {
+        if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+          event.preventDefault();
+          step(event.key === 'ArrowDown' ? 1 : -1);
+        }
+      }}>
+        {!compactView && <div className="phone-status" aria-hidden="true">
           <span>9:41</span>
           <i className="island" />
           <span className="sig">●●● ▮</span>
-        </div>
-        <div className="phone-top" aria-hidden="true">
-          <b>Reels</b>
+        </div>}
+        <div className="phone-top">
+          {items[index]?.creator ? <a className="reel-author" target="_blank" rel="noreferrer" href={items[index].url}>@{items[index].creator}</a> : <b>Reels</b>}
           {activeKey && ready.has(activeKey) && playing !== activeKey && (
             <span key={activeKey} className="sound-hint">
               <svg viewBox="0 0 24 24" width="13" height="13"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" /><path d="m17 9 5 6m0-6-5 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg>
-              tap the reel for sound
+              Tap to play
             </span>
+          )}
+          {autoplay && items.length > 1 && (
+            <button type="button" className="reel-cycle" onClick={() => setPaused(value => !value)}
+              aria-label={paused ? 'Resume auto-scroll' : 'Pause auto-scroll'}>
+              <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14">
+                <path fill="currentColor" d={paused ? 'M4 2L14 8L4 14Z' : 'M3 2H7V14H3ZM9 2H13V14H9Z'} />
+              </svg>
+            </button>
           )}
           <span>{items.length ? `${index + 1} / ${items.length}` : ''}</span>
         </div>
-        <div className="phone-screen" ref={screen}>
+        <div
+          className="phone-screen"
+          ref={screen}
+          onTouchStart={(event) => {
+            touchStart.current = event.touches.length === 1 ? event.touches[0].clientY : null;
+          }}
+          onTouchCancel={() => { touchStart.current = null; }}
+          onTouchEnd={(event) => {
+            const start = touchStart.current;
+            touchStart.current = null;
+            if (start === null || event.touches.length) return;
+            const distance = event.changedTouches[0].clientY - start;
+            if (Math.abs(distance) >= 36) step(distance > 0 ? 1 : -1);
+          }}
+        >
           {items.length === 0 && (
             <div className="slide empty">
               <div>
@@ -118,11 +222,17 @@ export default function Phone({
               </div>
             </div>
           )}
-          {items.map((it) => {
+          {/* Place the next reel above the current one for native touch scrolling. */}
+          {items.slice().reverse().map((it, reversePosition) => {
+            const position = items.length - 1 - reversePosition;
+            // Keep scroll snapping across the catalog without building hundreds of offscreen cards.
+            if (compactView && Math.abs(position - index) > 1 && it.key !== nextKey && it.key !== transition?.from) {
+              return <section key={it.key} className="slide" data-key={it.key} aria-hidden="true" />;
+            }
             const repo = it.repoRow !== undefined ? data.repos[it.repoRow] : undefined;
             const isOn = it.key === activeKey;
-            const mounted = isOn || it.key === nextKey; // the reel in view, plus the next one preloaded
-            const live = ready.has(it.key);
+            const mounted = isOn || it.key === nextKey || it.key === transition?.from; // the reel in view, plus the next one preloaded
+            const live = mounted && ready.has(it.key);
             return (
               <section key={it.key} className={`slide${isOn ? ' on' : ''}`} data-key={it.key}>
                 <div className="slide-media">
@@ -135,7 +245,7 @@ export default function Phone({
                     </span>
                   </div>
                   {mounted && (
-                    <iframe
+                    <iframe scrolling="no"
                       title={`Reel by @${it.creator}`}
                       src={`https://www.instagram.com/reel/${it.shortcode}/embed/`}
                       allow="autoplay; encrypted-media; picture-in-picture; clipboard-write"
@@ -144,7 +254,7 @@ export default function Phone({
                     />
                   )}
                 </div>
-                {(it.likes != null || it.comments != null) && (
+                {!compactView && (it.likes != null || it.comments != null) && (
                   <div className="rail-actions" aria-label="Engagement">
                     {it.likes != null && <span><i>♥</i>{compact(it.likes)}</span>}
                     {it.comments != null && <span><i>💬</i>{compact(it.comments)}</span>}
@@ -183,14 +293,14 @@ export default function Phone({
             );
           })}
         </div>
+        {items.length > 1 && (
+          <button type="button" className="reel-hint" onClick={() => step(1)} aria-label="Show next reel. Use up and down keys to change reels.">
+            <i aria-hidden="true" />
+            <span>Scroll for more</span><span>Swipe down</span>
+          </button>
+        )}
         <i className="home-bar" aria-hidden="true" />
       </div>
-      {items.length > 1 && (
-        <div className="phone-nav">
-          <button className="icon-btn" onClick={() => step(-1)} aria-label="Previous reel">↑</button>
-          <button className="icon-btn" onClick={() => step(1)} aria-label="Next reel">↓</button>
-        </div>
-      )}
     </div>
   );
 }

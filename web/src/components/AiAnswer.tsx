@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import Logo from './Logo';
 import type { Data, Repo } from '../lib/data';
 import { compact } from '../lib/format';
 import type { ChatModelState } from '../lib/chat';
@@ -50,7 +51,9 @@ export default function AiAnswer({
         transition={{ duration: 0.2 }}
       >
         <div className="ai-card-head">
-          <span className="chat-avatar" aria-hidden="true">AI</span>
+          <span className="chat-avatar chat-avatar-logo" aria-hidden="true">
+          <Logo size={20} />
+        </span>
           <div className="ai-card-meta">
             <b>{modelState.progress > 0 ? `Browser AI is loading (${modelState.progress}%)` : 'Browser AI is loading…'}</b>
             <small>Downloading Qwen2.5-0.5B once to your browser cache — instant matches are shown below and the AI answer will appear automatically when ready.</small>
@@ -73,7 +76,9 @@ export default function AiAnswer({
       transition={{ duration: 0.2 }}
     >
       <div className="ai-card-head">
-        <span className="chat-avatar" aria-hidden="true">AI</span>
+        <span className="chat-avatar chat-avatar-logo" aria-hidden="true">
+          <Logo size={20} />
+        </span>
         <div className="ai-card-meta">
           <b>RepoReel AI</b>
           <small className={`chat-status ${modelState.status}`}>

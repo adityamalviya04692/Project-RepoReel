@@ -317,8 +317,8 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
       <section className="stage-hero">
         <div className="wrap stage-grid">
           <div className="ask">
-            <p className="eyebrow">Find the reel. Then the repo.</p>
-            <h1 className={`ask-title${searching ? ' small' : ''}`}>{searching ? <>Your answer, <span className="grad">as a reel</span></> : <>What are you<br /><span className="grad">trying to build?</span></>}</h1>
+            <p className="eyebrow">01 / Repository search</p>
+            <h1 className={`ask-title${searching ? ' small' : ''}`}>{searching ? <>Search results</> : <>Search the<br />catalog.</>}</h1>
             <form className="ask-box" onSubmit={(e) => (e.preventDefault(), submit(draft))} role="search">
               <textarea
                 ref={box}
@@ -348,7 +348,7 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
               </div>
             </form>
             {!searching && (
-              <div className="chips">
+              <div className="chips" aria-label="Example searches">
                 {EXAMPLES.map((e) => (
                   <button key={e} className="chip" onClick={() => (setDraft(e), submit(e))}>{e}</button>
                 ))}
@@ -417,7 +417,7 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
           </div>
 
           <aside className={`phone-col${searching && !feed.length ? ' no-reels' : ''}`}>
-            <Phone searching={searching} items={feed} data={data} activeKey={active} onActive={onActive} autoplay={!searching} onAdd={() => setAdding(true)} />
+            <div className="device"><Phone compactView searching={searching} items={feed} data={data} activeKey={active} onActive={onActive} autoplay={!searching} onAdd={() => setAdding(true)} /></div>
             <button className="link add-reel" onClick={() => setAdding(true)}>Know a reel we missed? Add it</button>
           </aside>
         </div>
@@ -430,7 +430,7 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
               <div className="section-head">
                 <div>
                   <p className="eyebrow">Rising this week</p>
-                  <h2>Repos creators will be talking <span className="grad">about next.</span></h2>
+                  <h2>Trending repositories.</h2>
                 </div>
                 <a className="link" href="#/pipeline">Full leaderboard →</a>
               </div>
@@ -457,7 +457,7 @@ export default function Home({ data, query, setQuery, onOpen }: { data: Data; qu
               </div>
               <div className="glow-card">
                 <p className="eyebrow">Creator trust, explained</p>
-                <h2>Proof has to be <span className="grad">earned.</span></h2>
+                <h2>Creator signals.</h2>
                 <p className="lead">{compact(data.creators.gates.min_followers)}+ followers and regular repo posts are required for a creator badge. Repository health and available engagement counts contribute to trust.</p>
                 <a className="btn secondary" href="#/creators">How creators are vetted</a>
               </div>

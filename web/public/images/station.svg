@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1300" viewBox="0 0 1000 1300">
+<defs>
+ <linearGradient id="stone" x2="1" y2=".16">
+  <stop stop-color="#303030"/><stop offset=".16" stop-color="#bfbfbf"/><stop offset=".23" stop-color="#fff"/><stop offset=".6" stop-color="#747474"/><stop offset=".92" stop-color="#bbb"/><stop offset="1" stop-color="#555"/>
+ </linearGradient>
+ <linearGradient id="soffit" x2=".2" y2="1">
+  <stop stop-color="#181818"/><stop offset=".52" stop-color="#636363"/><stop offset="1" stop-color="#080808"/>
+ </linearGradient>
+ <pattern id="rib" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(21)">
+  <path stroke="#aaa" stroke-width="2" d="M1 0v14"/><path stroke="black" stroke-width="4" d="M5 0v14"/>
+ </pattern>
+ <pattern id="glass" width="117" height="201" patternUnits="userSpaceOnUse" patternTransform="skewY(-27)">
+  <rect width="117" height="201" fill="#181818"/><path d="M8 6H111V137H8Z" fill="#444"/>
+  <path d="M8 22h70v8H8Zm31 21h72v4H39Z" fill="white"/><path d="M19 4v129m60-129v129M4 140h109" stroke="#aaa" stroke-width="4"/>
+  <path d="M0 90h117m-61 0v110" stroke="#111" stroke-width="8"/>
+ </pattern>
+ <filter id="grain"><feTurbulence baseFrequency=".31" numOctaves="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <g id="wing">
+  <path d="M-20 947 497 98H500V1350H-20Z" fill="url(#glass)"/>
+  <path d="M-20 952 500 90V595L-20 1140Z" fill="url(#soffit)"/>
+  <path d="M-20 952 500 90V595L-20 1140Z" fill="url(#rib)" opacity=".45"/>
+  <path d="M-20 923 487 87H500V270L-20 1010Z" fill="url(#stone)"/>
+  <path d="M-20 935 489 93H500M-20 1008 489 272H500" stroke="white" stroke-width="12" fill="none"/>
+  <path d="M-20 908 491 74M-20 934 489 101M-20 947 487 131M-20 987 493 240M-20 1023 493 307" stroke="#111" stroke-width="7"/>
+  <path d="M-10 1120 500 791V1016L-10 1210Z" fill="url(#soffit)"/>
+  <path d="M-10 1120 500 791V891L-10 1170Z" fill="url(#stone)"/>
+  <path d="M-10 1120 500 791M-10 1166 500 885" stroke="white" stroke-width="9"/>
+  <path d="M-20 1298 500 1157V1200L-20 1340Z" fill="#aaa"/>
+  <path d="M490 85 465 1300H500V85Z" fill="#333"/>
+  <path d="M490 91 471 1300" stroke="#ddd" stroke-width="4"/>
+  <path d="M498 91V1300" stroke="#999" stroke-width="3"/>
+ </g>
+</defs>
+<rect width="1000" height="1300" fill="#000"/>
+<use href="#wing"/><use href="#wing" transform="translate(1000) scale(-1 1)" opacity=".78"/>
+<rect width="1000" height="1300" filter="url(#grain)" opacity=".25" style="mix-blend-mode:overlay"/>
+</svg>

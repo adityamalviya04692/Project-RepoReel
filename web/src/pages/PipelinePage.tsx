@@ -1,3 +1,5 @@
+import {useCycle} from '../lib/useCycle';
+import {Decode,Meter} from '../components/Interactions';
 import { useMemo, useState } from 'react';
 import type { Data } from '../lib/data';
 import { ago, compact, pct } from '../lib/format';
@@ -163,6 +165,10 @@ function Trending({ data, onOpen }: { data: Data; onOpen: (row: number) => void 
     for (const { r } of movers) for (const c of r.cat) m.set(c, (m.get(c) ?? 0) + 1);
     return [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, 7);
   }, [movers]);
+  const rotate=useCycle<HTMLDivElement>(()=>{
+    const keys=['',...cats.map(([key])=>key)];
+    setCat(previous=>keys[(keys.indexOf(previous)+1)%keys.length]);
+  },9000,cats.length>0);
   const sum = (key: (r: Data['repos'][number]) => string[]) => {
     const m = new Map<string, number>();
     for (const { r } of movers) for (const k of key(r)) if (k) m.set(k, (m.get(k) ?? 0) + (r.mo.d7 ?? 0));
@@ -180,17 +186,17 @@ function Trending({ data, onOpen }: { data: Data; onOpen: (row: number) => void 
         <div className="section-head">
           <div>
             <p className="eyebrow pill">Trending pipeline</p>
-            <h1 className="h-lg">Repos creators will be talking <span className="grad">about next.</span></h1>
+            <h1 className="h-lg">Trending repos.</h1>
             <p className="lead">Ranked by stars gained in the last 7 days, measured from daily snapshots of the catalog. Values marked * are estimated from a new repo's age.</p>
           </div>
           <div className="hub-stats" style={{ gridTemplateColumns: 'repeat(2, minmax(140px, 1fr))', marginTop: 0 }}>
-            <div><small>Rising repos</small><b>{movers.length.toLocaleString()}</b><span>gained stars this week</span></div>
+            <div><small>Rising repos</small><b><Meter value={movers.length.toLocaleString()}/></b><span>gained stars this week</span></div>
             <div><small>Stars gained</small><b>{compact(gained)}</b><span>across the catalog · 7d</span></div>
           </div>
         </div>
-        <div className="filters" role="group" aria-label="Filter by category">
+        <div ref={rotate} className="filters" role="group" aria-label="Filter by category">
           <button className={cat ? '' : 'on'} onClick={() => setCat('')}>All<em>{movers.length}</em></button>
-          {cats.map(([c, n]) => <button key={c} className={cat === c ? 'on' : ''} onClick={() => setCat(c)}>{label(c)}<em>{n}</em></button>)}
+          {cats.map(([c, n]) => <button key={c} className={cat === c ? 'on' : ''} onClick={() => setCat(c)}><Decode text={label(c)}/><em>{n}</em></button>)}
         </div>
         <div className="lb-wrap">
           <table className="lb">
@@ -208,7 +214,7 @@ function Trending({ data, onOpen }: { data: Data; onOpen: (row: number) => void 
                     <td className="tags">{[r.l, ...r.cat.slice(0, 1).map(label)].filter(Boolean).map((t) => <em key={t}>{t}</em>)}</td>
                     <td className="lic">{r.lic && r.lic !== 'NOASSERTION' ? r.lic : '—'}</td>
                     <td><div className="act">
-                      {reels > 0 && <a className="btn small primary" href={`#/?q=${encodeURIComponent(r.n.split('/')[1])}`}>Watch</a>}
+                      {reels > 0 && <a className="btn small primary" href={`#/discover?q=${encodeURIComponent(r.n.split('/')[1])}`}>Watch</a>}
                       <button className="btn small ghost" onClick={() => onOpen(i)}>Details</button>
                       <a className="btn small secondary" href={`https://github.com/${r.n}`} target="_blank" rel="noreferrer">Open</a>
                     </div></td>
