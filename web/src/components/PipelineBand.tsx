@@ -1,11 +1,13 @@
 import {
-  siApacheparquet, siCloudflare, siDuckdb, siGithub, siGithubactions, siGithubpages,
+  siAnthropic, siRust, siApacheparquet, siCloudflare, siDuckdb, siGithub, siGithubactions, siGithubpages,
   siHuggingface, siInstagram, siJavascript, siJson, siMeta, siNodedotjs, siNpm, siOnnx, siPydantic, siPython,
   siCss, siGraphql, siHtml5, siMarkdown, siNumpy, siPytest, siReact, siSvg, siTypescript, siVite,
   siVitest, siWebassembly, siYaml, siYcombinator,
 } from 'simple-icons';
 import { Meter } from './Interactions';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import type { Data } from '../lib/data';
+
 const panels = [
   ['Data tools', [
     ['Python', siPython.path], ['DuckDB', siDuckdb.path],
@@ -54,7 +56,55 @@ const panels = [
   ]],
 ] as const;
 
-export default function PipelineBand({ start = 0 }: { start?: number }) {
+type Resource = { name: string; icon: string; owner?: string };
+
+const featuredRepos = ['morluto/rea', 'walidboulanouar/freefall', 'stablyai/orca', 'lymvista/deskdive'];
+
+function resourcesFromReels(data: Data | null): Resource[] {
+  if (!data) return [];
+  const repos = new Map<string, Resource>();
+  let hasRust = false;
+  let hasAnthropic = false;
+  for (const reel of data.reels.reels) {
+    for (const ref of [reel.repo, ...(reel.inferred_repos ?? [])]) {
+      if (!ref || !/^[\w.-]+\/[\w.-]+$/.test(ref)) continue;
+      const key = ref.toLowerCase();
+      if (repos.has(key)) continue;
+      const row = data.byName.get(key);
+      const repo = row === undefined ? undefined : data.repos[row];
+      const [owner, project] = (repo?.n ?? ref).split('/');
+      const anthropic = owner.toLowerCase() === 'anthropics';
+      hasAnthropic ||= anthropic;
+      hasRust ||= repo?.l === 'Rust';
+      repos.set(key, { name: project, icon: anthropic ? siAnthropic.path : siGithub.path, owner: anthropic ? undefined : owner });
+    }
+  }
+  const featured = featuredRepos.flatMap((key) => {
+    const item = repos.get(key);
+    repos.delete(key);
+    return item ? [item] : [];
+  });
+  return [
+    ...featured,
+    ...(hasAnthropic ? [{ name: 'Anthropic', icon: siAnthropic.path }] : []),
+    ...(hasRust ? [{ name: 'Rust', icon: siRust.path }] : []),
+    ...repos.values(),
+  ];
+}
+
+function ResourceIcon({ resource }: { resource: Resource }) {
+  const [failed, setFailed] = useState(false);
+  if (resource.owner && !failed) {
+    return <img src={`https://github.com/${resource.owner}.png?size=40`} alt="" onError={() => setFailed(true)} />;
+  }
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d={resource.icon} fill="currentColor" fillRule="evenodd" />
+    </svg>
+  );
+}
+
+export default function PipelineBand({ start = 0, data }: { start?: number; data: Data | null }) {
   const compactQuery = '(max-width: 1050px)';
   const [compact, setCompact] = useState(() => matchMedia(compactQuery).matches);
   useEffect(() => {
@@ -63,10 +113,18 @@ export default function PipelineBand({ start = 0 }: { start?: number }) {
     query.addEventListener('change', update);
     return () => query.removeEventListener('change', update);
   }, []);
-  const groups = compact ? [[0, 4], [4, 8], [8, 12], [12, 15]] : [[0, 5], [5, 10], [10, 15]];
+  const reelResources = useMemo(() => resourcesFromReels(data), [data]);
   const [position, setPosition] = useState(0);
-  const stage = (Math.max(0, start) + Math.floor(position / groups.length)) % panels.length;
-  const [first, last] = groups[position % groups.length];
+  const stage = (Math.max(0, start) + position % panels.length) % panels.length;
+  const [label, tools] = panels[stage];
+  const resources = [
+    ...reelResources,
+    ...tools.map(([name, icon]) => ({ name, icon })),
+  ];
+  const pageCount = Math.ceil(resources.length / (compact ? 4 : 5));
+  const page = Math.floor(position / panels.length) % pageCount;
+  const first = Math.floor(page * resources.length / pageCount);
+  const last = Math.floor((page + 1) * resources.length / pageCount);
   const advance = () => setPosition((value) => value + 1);
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -79,14 +137,12 @@ export default function PipelineBand({ start = 0 }: { start?: number }) {
       <strong>
         <Meter value={String(stage + 1).padStart(3, '0')} />
       </strong>
-      <span key={'label-' + stage} className="band-stage">{panels[stage][0]}</span>
+      <span key={'label-' + stage} className="band-stage">{label}</span>
       <div key={stage + ':' + first} className="band-resources band-stage">
-        {panels[stage][1].slice(first, last).map(([resource, path]) => (
-          <span key={resource}>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d={path} fill="currentColor" fillRule="evenodd" />
-            </svg>
-            {resource}
+        {resources.slice(first, last).map((resource, index) => (
+          <span key={first + index} title={resource.name}>
+            <ResourceIcon resource={resource} />
+            <span className="band-resource-name">{resource.name}</span>
           </span>
         ))}
       </div>

@@ -203,7 +203,7 @@ export default function App() {
               transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
             >
               <div className="tool-page">
-                <PipelineBand start={NAV.findIndex(([path]) => path === route.path)} />
+                <PipelineBand data={data} start={NAV.findIndex(([path]) => path === route.path)} />
                 {error && <p className="empty-note wrap">Couldn't load the catalog ({error}).</p>}
                 {!data && !error && <div className="boot">Loading the catalog…</div>}
                 {data && route.path === '/discover' && (

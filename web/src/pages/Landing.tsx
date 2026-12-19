@@ -476,7 +476,7 @@ export default function Landing({ data, onOpen }: { data: Data | null; onOpen: (
           <div className="hero-device">
             <Device data={data} items={items} />
           </div>
-          <PipelineBand />
+          <PipelineBand data={data} />
           <div className="cue">
             <a href="#/snap">Snap a reel ↗</a>
             <button onClick={() => scrollToId('view')}>Scroll to explore ↓</button>
