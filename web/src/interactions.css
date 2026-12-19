@@ -1151,7 +1151,7 @@ html.paper {
 .band-resource-items {
   display: flex;
   align-items: center;
-  gap: .25em .35em;
+  gap: .25em .5em;
 }
 .band-resource-items > span {
   display: inline-flex;
