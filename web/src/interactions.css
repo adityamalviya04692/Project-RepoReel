@@ -19,21 +19,11 @@
 .work-header .theme-toggle:hover {
   background: #252525;
 }
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation: none;
-  mix-blend-mode: normal;
-}
-::view-transition-new(root) {
-  animation: mode-wipe 0.63s cubic-bezier(0.3, 0.04, 0.16, 1) both;
-}
-@keyframes mode-wipe {
-  from {
-    clip-path: circle(0 at var(--wipe-x) var(--wipe-y));
-  }
-  to {
-    clip-path: circle(150vmax at var(--wipe-x) var(--wipe-y));
-  }
+.theme-fill {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  pointer-events: none;
 }
 .spoken {
   position: absolute !important;

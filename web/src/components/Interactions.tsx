@@ -13,11 +13,10 @@ export function ThemeToggle() {
   useEffect(() => {
     document.documentElement.classList.toggle('paper', light);
   }, [light]);
-  function change(button: HTMLButtonElement) {
+  const wiping = useRef(false);
+  async function change(button: HTMLButtonElement) {
+    if (wiping.current) return;
     const root = document.documentElement;
-    const rect = button.getBoundingClientRect();
-    root.style.setProperty('--wipe-x', rect.left + rect.width / 2 + 'px');
-    root.style.setProperty('--wipe-y', rect.top + rect.height / 2 + 'px');
     const update = () => {
       root.classList.toggle('paper', !light);
       setLight(!light);
@@ -27,8 +26,30 @@ export function ThemeToggle() {
         /* Storage may be disabled. */
       }
     };
-    if (!reduced() && document.startViewTransition) document.startViewTransition(update);
-    else update();
+    const rect = button.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const radius = Math.ceil(Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y))) + 2;
+    const fill = document.createElement('div');
+    fill.className = 'theme-fill';
+    fill.style.backgroundColor = light ? '#000' : '#f6f5f1';
+    fill.setAttribute('aria-hidden', 'true');
+    document.body.append(fill);
+    wiping.current = true;
+    const reducedMotion = reduced();
+    try {
+      await fill.animate(
+        reducedMotion
+          ? [{ opacity: 0 }, { opacity: 1 }]
+          : [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(${radius}px at ${x}px ${y}px)` }],
+        { duration: reducedMotion ? 160 : 520, easing: 'cubic-bezier(.25,.7,.2,1)', fill: 'both' },
+      ).finished;
+      update();
+      await fill.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 230, easing: 'ease-out', fill: 'forwards' }).finished;
+    } finally {
+      fill.remove();
+      wiping.current = false;
+    }
   }
   const label = light ? 'Switch to dark mode' : 'Switch to light mode';
   return (
