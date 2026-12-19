@@ -271,6 +271,17 @@
   "seen": 9,
   "verified": false
  },
+ "aiwithsurabhi": {
+  "business": false,
+  "checked": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "followers": 1941,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "aiwithunnati": {
   "apify_feed": "2026-11-02",
   "business": false,
@@ -427,6 +438,17 @@
   "seen": 10,
   "verified": true
  },
+ "artem.novitckii": {
+  "business": false,
+  "checked": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "followers": 102642,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
+ },
  "aru_code": {
   "apify_feed": "2026-11-25",
   "business": true,
@@ -445,9 +467,9 @@
   "first_seen": "2026-10-24",
   "followers": 18693,
   "followers_source": "apify",
-  "kept": 6,
+  "kept": 7,
   "repo_reels": 1,
-  "seen": 8,
+  "seen": 9,
   "verified": false
  },
  "askgpts": {
@@ -656,9 +678,9 @@
   "first_seen": "2026-12-14",
   "followers": 9313,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 2,
+  "seen": 3,
   "verified": false
  },
  "botsgone.wild": {
@@ -814,6 +836,11 @@
  },
  "clubedasskills": {
   "first_seen": "2026-12-11",
+  "followers": null,
+  "seen": 1
+ },
+ "code.banger": {
+  "first_seen": "2026-12-19",
   "followers": null,
   "seen": 1
  },
@@ -1098,6 +1125,17 @@
   "seen": 22,
   "verified": true
  },
+ "ekimakes": {
+  "business": false,
+  "checked": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "followers": 6323,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
+ },
  "el_cuarto_404": {
   "first_seen": "2026-12-08",
   "followers": null,
@@ -1158,6 +1196,12 @@
   "first_seen": "2026-10-23",
   "kept": 0,
   "seen": 1
+ },
+ "fishaudio_ai": {
+  "first_seen": "2026-12-19",
+  "followers": null,
+  "probe": "pending",
+  "via": "jesserurka"
  },
  "flaviorodrigues.tech": {
   "first_seen": "2026-10-27",
@@ -1295,14 +1339,15 @@
   "verified": false
  },
  "grepgems": {
+  "apify_feed": "2026-12-19",
   "business": false,
   "checked": "2026-12-18",
   "first_seen": "2026-12-18",
   "followers": 4449,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 7,
+  "repo_reels": 4,
+  "seen": 9,
   "verified": false
  },
  "grow.with.naman": {
@@ -1507,6 +1552,17 @@
   "seen": 9,
   "verified": false
  },
+ "iamkylebalmer": {
+  "business": true,
+  "checked": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "followers": 38905,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
+ },
  "igao.ia": {
   "first_seen": "2026-10-28",
   "followers": null,
@@ -1570,6 +1626,17 @@
   "kept": 8,
   "repo_reels": 0,
   "seen": 9,
+  "verified": false
+ },
+ "itsm3sammy": {
+  "business": false,
+  "checked": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "followers": 4212,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
   "verified": false
  },
  "itstundeanthony": {
@@ -1639,14 +1706,15 @@
   "verified": true
  },
  "jesserurka": {
+  "apify_feed": "2026-12-19",
   "business": true,
   "checked": "2026-11-24",
   "first_seen": "2026-11-24",
   "followers": 52359,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 8,
   "verified": true
  },
  "joaopaulodealmeidapradocosta": {
@@ -1655,25 +1723,27 @@
   "seen": 1
  },
  "johannships": {
+  "apify_feed": "2026-12-19",
   "business": true,
   "checked": "2026-11-26",
   "first_seen": "2026-11-26",
   "followers": 11836,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "jonathan.ai.innovate": {
+  "apify_feed": "2026-12-19",
   "business": false,
   "checked": "2026-12-13",
   "first_seen": "2026-12-13",
   "followers": 105,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 7,
+  "repo_reels": 3,
+  "seen": 9,
   "verified": false
  },
  "joojhome": {
@@ -1687,14 +1757,15 @@
   "seen": 1
  },
  "jordanroberts.ai": {
+  "apify_feed": "2026-12-19",
   "business": false,
   "checked": "2026-12-13",
   "first_seen": "2026-12-13",
   "followers": 1164,
   "followers_source": "apify",
-  "kept": 2,
-  "repo_reels": 0,
-  "seen": 2,
+  "kept": 4,
+  "repo_reels": 2,
+  "seen": 10,
   "verified": false
  },
  "kategari_chinmai": {
@@ -1832,9 +1903,9 @@
   "checked": "2026-11-01",
   "followers": 2337,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 1,
-  "seen": 2,
+  "seen": 3,
   "verified": true
  },
  "leotalksgen": {
@@ -1937,15 +2008,21 @@
   "seen": 1,
   "verified": false
  },
+ "lukegarv.ai": {
+  "first_seen": "2026-12-19",
+  "followers": null,
+  "probe": "pending",
+  "via": "lukegarvai"
+ },
  "lukegarvai": {
   "business": false,
   "checked": "2026-12-08",
   "first_seen": "2026-12-08",
   "followers": 14211,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 2,
   "verified": false
  },
  "madetoscale2026": {
@@ -1997,6 +2074,11 @@
  },
  "marketinglobalseoia": {
   "first_seen": "2026-10-28",
+  "followers": null,
+  "seen": 1
+ },
+ "marketswithsanjeevv": {
+  "first_seen": "2026-12-19",
   "followers": null,
   "seen": 1
  },
@@ -2260,6 +2342,17 @@
   "seen": 1,
   "verified": true
  },
+ "nocodealex": {
+  "business": false,
+  "checked": "2026-12-19",
+  "first_seen": "2026-12-19",
+  "followers": 87490,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": true
+ },
  "nolimitswill": {
   "first_seen": "2026-10-24",
   "kept": 0,
@@ -2441,9 +2534,9 @@
   "checked": "2026-10-24",
   "followers": 6835,
   "followers_source": "apify",
-  "kept": 22,
+  "kept": 23,
   "repo_reels": 6,
-  "seen": 22,
+  "seen": 23,
   "verified": true
  },
  "privatekey_ai": {
@@ -3440,7 +3533,7 @@
   "followers": 29906,
   "followers_source": "apify",
   "kept": 1,
-  "repo_reels": 0,
+  "repo_reels": 1,
   "seen": 1,
   "verified": true
  },
