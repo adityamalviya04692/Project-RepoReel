@@ -41,8 +41,8 @@ export default function PipelineBand({ start = 0 }: { start?: number }) {
       <strong>
         <Meter value={String(stage + 1).padStart(3, '0')} />
       </strong>
-      <span key={stage} className="band-stage">{stages[stage][0]}</span>
-      <div key={stage} className="belt band-stage">
+      <span key={'label-' + stage} className="band-stage">{stages[stage][0]}</span>
+      <div key={'belt-' + stage} className="belt band-stage">
         <div>
           {[0, 1, 2].map((i) => (
             <b key={i}>{stages[stage][1]} &nbsp; · &nbsp; </b>
