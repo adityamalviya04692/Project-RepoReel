@@ -30,7 +30,7 @@ export default function Phone({
   const [playing, setPlaying] = useState<string | null>(null); // the reel the visitor tapped into
 
   const [paused, setPaused] = useState(false);
-  const [transition, setTransition] = useState<{ from: string; to: string } | null>(null);
+  const [transition, setTransition] = useState<{ from: string; to: string; direction: number } | null>(null);
   const fromScroll = useRef(false);
   const touchStart = useRef<number | null>(null);
   const index = Math.max(0, items.findIndex((i) => i.key === activeKey));
@@ -50,8 +50,8 @@ export default function Phone({
     if (items.length < 2 || transition) return;
     const to = items[(index + direction + items.length) % items.length].key;
     if (activeKey) {
-      // Keep catalog order while sliding the next preview down from above.
-      setTransition({ from: activeKey, to });
+      // Keep catalog order while bringing the next preview in from below.
+      setTransition({ from: activeKey, to, direction });
     }
     onActive(to);
   }, [items, index, activeKey, onActive, transition]);
@@ -99,7 +99,7 @@ export default function Phone({
       setTransition(null);
       return;
     }
-    const distance = -root.clientHeight;
+    const distance = transition.direction * root.clientHeight;
     const offset = top - outgoing.getBoundingClientRect().top;
     const move = (element: HTMLElement, start: number) => element.animate(
       [start, start - distance].map(y => ({ transform: `translate3d(0,${y}px,0)` })),
@@ -209,7 +209,7 @@ export default function Phone({
             touchStart.current = null;
             if (start === null || event.touches.length) return;
             const distance = event.changedTouches[0].clientY - start;
-            if (Math.abs(distance) >= 36) step(distance > 0 ? 1 : -1);
+            if (Math.abs(distance) >= 36) step(distance < 0 ? 1 : -1);
           }}
         >
           {items.length === 0 && (
@@ -222,9 +222,7 @@ export default function Phone({
               </div>
             </div>
           )}
-          {/* Place the next reel above the current one for native touch scrolling. */}
-          {items.slice().reverse().map((it, reversePosition) => {
-            const position = items.length - 1 - reversePosition;
+          {items.map((it, position) => {
             // Keep scroll snapping across the catalog without building hundreds of offscreen cards.
             if (compactView && Math.abs(position - index) > 1 && it.key !== nextKey && it.key !== transition?.from) {
               return <section key={it.key} className="slide" data-key={it.key} aria-hidden="true" />;
@@ -296,7 +294,7 @@ export default function Phone({
         {items.length > 1 && (
           <button type="button" className="reel-hint" onClick={() => step(1)} aria-label="Show next reel. Use up and down keys to change reels.">
             <i aria-hidden="true" />
-            <span>Scroll for more</span><span>Swipe down</span>
+            <span>Scroll for more</span><span>Swipe up</span>
           </button>
         )}
         <i className="home-bar" aria-hidden="true" />

@@ -1,6 +1,5 @@
-import { useCycle } from '../lib/useCycle';
 import { Meter } from './Interactions';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 const stages = [
   [
     'Live view / pipeline',
@@ -31,15 +30,20 @@ const stages = [
 export default function PipelineBand({ start = 0 }: { start?: number }) {
   const [stage, setStage] = useState(start);
   const advance = () => setStage((v) => (v + 1) % stages.length);
-  const cycle = useCycle<HTMLButtonElement>(advance, 4200);
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      if (!document.hidden) setStage((value) => (value + 1) % stages.length);
+    }, 4200);
+    return () => window.clearInterval(timer);
+  }, [stage]);
   return (
-    <button ref={cycle} className="band" onClick={advance} aria-label="Next pipeline stage">
+    <button className="band" onClick={advance} aria-label="Next pipeline stage">
       <strong>
         <Meter value={String(stage + 1).padStart(3, '0')} />
       </strong>
-      <span>{stages[stage][0]}</span>
-      <div className="belt">
-        <div key={stages[stage][0]}>
+      <span key={stage} className="band-stage">{stages[stage][0]}</span>
+      <div key={stage} className="belt band-stage">
+        <div>
           {[0, 1, 2].map((i) => (
             <b key={i}>{stages[stage][1]} &nbsp; · &nbsp; </b>
           ))}

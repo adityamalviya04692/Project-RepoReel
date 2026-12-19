@@ -1125,3 +1125,16 @@ html.paper {
 @keyframes index-fade {
   from { opacity: 0; }
 }
+
+.site-page .band .band-stage {
+  animation: band-stage-enter .52s cubic-bezier(.22, 1, .36, 1) both !important;
+}
+@keyframes band-stage-enter {
+  from { opacity: 0; transform: translateY(7px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-page .band .band-stage { animation-name: band-stage-fade !important; }
+}
+@keyframes band-stage-fade {
+  from { opacity: 0; }
+}
