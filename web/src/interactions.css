@@ -1138,3 +1138,23 @@ html.paper {
 @keyframes band-stage-fade {
   from { opacity: 0; }
 }
+
+.band-resources {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: .25em 1em;
+  flex: 1;
+  min-width: 0;
+  padding-right: var(--gap);
+  text-transform: none;
+  text-align: left;
+}
+.band-resources > span {
+  border-inline-start: 1px solid #0006;
+  padding-inline-start: .75em;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .band-resources { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
