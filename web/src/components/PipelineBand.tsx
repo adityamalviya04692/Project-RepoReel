@@ -1,7 +1,7 @@
 import {
   siApacheparquet, siCloudflare, siDuckdb, siGithub, siGithubactions, siGithubpages,
   siHuggingface, siInstagram, siJavascript, siJson, siMeta, siNodedotjs, siNpm, siOnnx, siPydantic, siPython,
-  siCss, siGraphql, siHtml5, siNumpy, siPytest, siReact, siTypescript, siVite,
+  siCss, siGraphql, siHtml5, siMarkdown, siNumpy, siPytest, siReact, siSvg, siTypescript, siVite,
   siVitest, siWebassembly, siYaml, siYcombinator,
 } from 'simple-icons';
 import { Meter } from './Interactions';
@@ -12,12 +12,16 @@ const panels = [
     ['Apache Parquet', siApacheparquet.path], ['Pydantic', siPydantic.path],
     ['JSONL', siJson.path], ['HTTPX', siPython.path],
     ['NumPy', siNumpy.path], ['PyYAML', siYaml.path], ['pytest', siPytest.path], ['pytz', siPython.path],
+    ['pathlib', siPython.path], ['datetime', siPython.path], ['Incremental ETL', siDuckdb.path],
+    ['DuckDB SQL', siDuckdb.path], ['JSON', siJson.path],
   ]],
   ['Web stack', [
     ['React', siReact.path], ['TypeScript', siTypescript.path], ['Vite', siVite.path],
     ['Motion', 'M2 17 8 7h4L6 17Zm7 0 6-10h4l-6 10Zm7 0 6-10h2l-6 10Z'],
     ['JavaScript', siJavascript.path], ['npm', siNpm.path],
     ['HTML5', siHtml5.path], ['CSS', siCss.path], ['Vitest', siVitest.path], ['Web Workers', siJavascript.path],
+    ['SVG', siSvg.path], ['Web Storage', siHtml5.path], ['Fetch API', siJavascript.path],
+    ['IntersectionObserver', siJavascript.path], ['CSS Grid', siCss.path],
   ]],
   ['Search and OCR', [
     ['MiniLM', siHuggingface.path], ['ONNX', siOnnx.path],
@@ -26,6 +30,8 @@ const panels = [
     ['fastembed', siPython.path], ['WebAssembly', siWebassembly.path],
     ['BM25', siJson.path], ['Local OCR', siJavascript.path],
     ['Semantic search', siHuggingface.path], ['Repo matching', siGithub.path],
+    ['Qwen 2.5', siHuggingface.path], ['WebGPU', siOnnx.path], ['Canvas 2D', siHtml5.path],
+    ['Tokenization', siHuggingface.path], ['Cosine similarity', siNumpy.path],
   ]],
   ['Reels and creators', [
     ['Instagram', siInstagram.path], ['Meta Graph API', siMeta.path],
@@ -34,6 +40,8 @@ const panels = [
     ['Hashtag Search', siMeta.path], ['Business Discovery', siMeta.path],
     ['Creator feeds', siInstagram.path], ['Reel submissions', siInstagram.path],
     ['Caption matching', siMeta.path], ['Tagged creators', siInstagram.path],
+    ['Creator vetting', siInstagram.path], ['Reel covers', siInstagram.path], ['Reel history', siInstagram.path],
+    ['Engagement signals', siMeta.path], ['Caption OCR', siInstagram.path],
   ]],
   ['GitHub resources', [
     ['GitHub', siGithub.path], ['GitHub API', siGithub.path],
@@ -41,6 +49,8 @@ const panels = [
     ['Node.js', siNodedotjs.path], ['Cloudflare Workers', siCloudflare.path],
     ['GitHub Search', siGithub.path], ['GraphQL', siGraphql.path],
     ['GitHub Releases', siGithub.path], ['Hacker News', siYcombinator.path],
+    ['Repository topics', siGithub.path], ['READMEs', siMarkdown.path], ['Star snapshots', siGithub.path],
+    ['Fork counts', siGithub.path], ['Cloudflare KV', siCloudflare.path],
   ]],
 ] as const;
 
@@ -53,7 +63,7 @@ export default function PipelineBand({ start = 0 }: { start?: number }) {
     query.addEventListener('change', update);
     return () => query.removeEventListener('change', update);
   }, []);
-  const groups = compact ? [[0, 4], [4, 7], [7, 10]] : [[0, 5], [5, 10]];
+  const groups = compact ? [[0, 4], [4, 8], [8, 12], [12, 15]] : [[0, 5], [5, 10], [10, 15]];
   const [position, setPosition] = useState(0);
   const stage = (Math.max(0, start) + Math.floor(position / groups.length)) % panels.length;
   const [first, last] = groups[position % groups.length];
