@@ -159,7 +159,7 @@
   justify-content: space-between;
 }
 .avatar-fan {
-  padding: 0 1.2em;
+  padding: 0.4em 1.2em;
 }
 .avatar-fan a {
   display: grid;
@@ -175,7 +175,12 @@
   color: #000;
   background: #eee;
   text-decoration: none;
-  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.24, 1.24);
+  will-change: transform;
+  transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  transition:
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.32s ease;
 }
 .avatar-fan a img {
   width: 100%;
@@ -191,14 +196,18 @@
   background: var(--signal);
 }
 .avatar-fan:is(:hover, :focus-within) a {
-  transform: translate(calc(var(--fan) * 0.92em), calc(var(--fan) * var(--fan) * 0.22em - 0.7em))
-    rotate(calc(var(--fan) * 9deg));
+  transform: translate3d(calc(var(--fan) * 0.9em), calc(var(--fan) * var(--fan) * 0.18em - 0.55em), 0)
+    rotate(calc(var(--fan) * 6deg)) scale(1);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.28);
 }
 .avatar-fan a:is(:hover, :focus-visible) {
-  z-index: 1;
+  z-index: 2;
+  border-color: var(--signal, #ff6637);
   background: #ff6637;
   color: black;
-  scale: 1.14;
+  transform: translate3d(calc(var(--fan) * 0.9em), calc(var(--fan) * var(--fan) * 0.18em - 0.85em), 0)
+    rotate(0deg) scale(1.14);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.42);
 }
 .depth-stack {
   position: relative;
