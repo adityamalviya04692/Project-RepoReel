@@ -272,14 +272,15 @@
   "verified": false
  },
  "aiwithsurabhi": {
+  "apify_feed": "2026-12-20",
   "business": false,
   "checked": "2026-12-19",
   "first_seen": "2026-12-19",
   "followers": 1941,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "aiwithunnati": {
@@ -439,14 +440,15 @@
   "verified": true
  },
  "artem.novitckii": {
+  "apify_feed": "2026-12-20",
   "business": false,
   "checked": "2026-12-19",
   "first_seen": "2026-12-19",
   "followers": 102642,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 4,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "aru_code": {
@@ -554,6 +556,17 @@
   "first_seen": "2026-10-26",
   "followers": null,
   "seen": 1
+ },
+ "ayushidecodes.ai": {
+  "business": false,
+  "checked": "2026-12-20",
+  "first_seen": "2026-12-20",
+  "followers": 17870,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
  },
  "badarmunir_official": {
   "apify_feed": "2026-11-27",
@@ -1126,14 +1139,15 @@
   "verified": true
  },
  "ekimakes": {
+  "apify_feed": "2026-12-20",
   "business": false,
   "checked": "2026-12-19",
   "first_seen": "2026-12-19",
   "followers": 6323,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 6,
+  "repo_reels": 2,
+  "seen": 9,
   "verified": false
  },
  "el_cuarto_404": {
@@ -1288,6 +1302,11 @@
  },
  "gen.z.frame": {
   "first_seen": "2026-12-13",
+  "followers": null,
+  "seen": 1
+ },
+ "genzbestie": {
+  "first_seen": "2026-12-20",
   "followers": null,
   "seen": 1
  },
@@ -1553,6 +1572,7 @@
   "verified": false
  },
  "iamkylebalmer": {
+  "apify_feed": "2026-12-20",
   "business": true,
   "checked": "2026-12-19",
   "first_seen": "2026-12-19",
@@ -1560,7 +1580,7 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "igao.ia": {
@@ -1629,6 +1649,7 @@
   "verified": false
  },
  "itsm3sammy": {
+  "apify_feed": "2026-12-20",
   "business": false,
   "checked": "2026-12-19",
   "first_seen": "2026-12-19",
@@ -1636,7 +1657,7 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "itstundeanthony": {

@@ -1,20 +1,20 @@
 {
  "last": {
-  "finished": "2026-12-19T09:36:37+00:00",
-  "seconds": 1417.6,
+  "finished": "2026-12-20T09:43:25+00:00",
+  "seconds": 1241.6,
   "stages": [
    {
     "name": "discover \u00b7 GitHub search",
-    "seconds": 307.09,
+    "seconds": 305.52,
     "rows": {
-     "repos": 4306
+     "repos": 4303
     }
    },
    {
     "name": "hn \u00b7 Algolia mentions",
-    "seconds": 18.37,
+    "seconds": 19.37,
     "rows": {
-     "repos_mentioned": 3192
+     "repos_mentioned": 3194
     }
    },
    {
@@ -28,79 +28,79 @@
    },
    {
     "name": "reels \u00b7 discover on Instagram",
-    "seconds": 75.19,
+    "seconds": 85.32,
     "rows": {
-     "fetched": 67,
-     "history": 859,
-     "creators_seen": 426
+     "fetched": 57,
+     "history": 870,
+     "creators_seen": 428
     }
    },
    {
     "name": "enrich \u00b7 GitHub GraphQL",
-    "seconds": 639.95,
+    "seconds": 662.98,
     "rows": {
-     "repos": 4435,
+     "repos": 4432,
      "from_hn_or_reels": 135
     }
    },
    {
     "name": "silver \u00b7 DuckDB transforms",
-    "seconds": 0.5,
+    "seconds": 0.41,
     "rows": {
-     "repos": 4431,
-     "snapshots": 235349,
-     "snapshot_days": 54
+     "repos": 4428,
+     "snapshots": 239777,
+     "snapshot_days": 55
     }
    },
    {
     "name": "embed \u00b7 all-MiniLM-L6-v2",
-    "seconds": 177.48,
+    "seconds": 90.15,
     "rows": {
-     "vectors": 4431,
+     "vectors": 4428,
      "dims": 384
     }
    },
    {
     "name": "match \u00b7 reels \u2192 repos",
-    "seconds": 141.27,
+    "seconds": 33.86,
     "rows": {
-     "reels": 859,
-     "matched": 227,
+     "reels": 870,
+     "matched": 229,
      "review_queue": 0
     }
    },
    {
     "name": "extend \u00b7 repos found in reels",
-    "seconds": 7.45,
+    "seconds": 6.74,
     "rows": {
      "added": 35
     }
    },
    {
     "name": "audit \u00b7 summaries & missing repos",
-    "seconds": 3.41,
+    "seconds": 1.76,
     "rows": {
-     "audited": 51,
-     "cached": 808,
+     "audited": 33,
+     "cached": 837,
      "llm": 0,
-     "fallback": 51,
-     "inferred_repos": 9
+     "fallback": 33,
+     "inferred_repos": 8
     }
    },
    {
     "name": "creators \u00b7 discover & vet",
-    "seconds": 11.48,
+    "seconds": 5.96,
     "rows": {
-     "creators": 261,
-     "followers_filled": 6
+     "creators": 262,
+     "followers_filled": 1
     }
    },
    {
     "name": "score \u00b7 health, momentum, trust",
-    "seconds": 1.28,
+    "seconds": 0.94,
     "rows": {
-     "repos": 4466,
-     "creators": 261,
+     "repos": 4463,
+     "creators": 262,
      "eligible_creators": 11
     }
    },
@@ -115,7 +115,7 @@
    },
    {
     "name": "eval \u00b7 golden queries",
-    "seconds": 1.26,
+    "seconds": 0.79,
     "rows": {
      "queries": 12,
      "hit1": 0.333,
@@ -125,10 +125,10 @@
    },
    {
     "name": "gold \u00b7 publish site data",
-    "seconds": 9.62,
+    "seconds": 5.39,
     "rows": {
      "files": 7,
-     "repos": 4466
+     "repos": 4463
     }
    }
   ],
@@ -136,7 +136,7 @@
    {
     "name": "catalog not empty",
     "status": "pass",
-    "detail": "4466 repositories"
+    "detail": "4463 repositories"
    },
    {
     "name": "unique repositories",
@@ -156,17 +156,17 @@
    {
     "name": "embeddings aligned",
     "status": "pass",
-    "detail": "4466 vectors for 4466 repos"
+    "detail": "4463 vectors for 4463 repos"
    },
    {
     "name": "catalog size stable",
     "status": "pass",
-    "detail": "4464 \u2192 4466 (+0%)"
+    "detail": "4466 \u2192 4463 (-0%)"
    },
    {
     "name": "reels reference known creators",
     "status": "pass",
-    "detail": "859 reels, 261 creators"
+    "detail": "870 reels, 262 creators"
    },
    {
     "name": "reels reference known repositories",
@@ -176,7 +176,7 @@
    {
     "name": "every reel matched to a repo",
     "status": "warn",
-    "detail": "662 unmatched (see review queue)"
+    "detail": "672 unmatched (see review queue)"
    },
    {
     "name": "plausible star velocity",
@@ -325,8 +325,8 @@
      ],
      "first_hit": 3,
      "top3": [
-      "oomol-lab/pdf-craft",
       "datalab-to/marker",
+      "oomol-lab/pdf-craft",
       "docling-project/docling"
      ]
     },
@@ -361,16 +361,10 @@
     }
    ]
   },
-  "catalog": 4466,
-  "snapshot_days": 54
+  "catalog": 4463,
+  "snapshot_days": 55
  },
  "history": [
-  {
-   "finished": "2026-11-18T12:06:32+00:00",
-   "seconds": 1484.3,
-   "catalog": 4378,
-   "failed": 0
-  },
   {
    "finished": "2026-11-19T12:04:40+00:00",
    "seconds": 1332.4,
@@ -543,6 +537,12 @@
    "finished": "2026-12-19T09:36:37+00:00",
    "seconds": 1417.6,
    "catalog": 4466,
+   "failed": 0
+  },
+  {
+   "finished": "2026-12-20T09:43:25+00:00",
+   "seconds": 1241.6,
+   "catalog": 4463,
    "failed": 0
   }
  ]

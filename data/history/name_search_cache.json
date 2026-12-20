@@ -929,6 +929,10 @@
 "full_name": "pystardust/ani-cli",
 "stars": 14036
 },
+"animate": {
+"full_name": "animate-css/animate.css",
+"stars": 83152
+},
 "animatedcaptions": null,
 "animation": {
 "full_name": "MisterBooo/LeetCodeAnimation",
@@ -1175,6 +1179,10 @@
 "auto-switching": {
 "full_name": "NOALBS/nginx-obs-automatic-low-bitrate-switching",
 "stars": 510
+},
+"auto-test": {
+"full_name": "atinfo/awesome-test-automation",
+"stars": 7244
 },
 "auto-zoom": {
 "full_name": "v8hid/infinite-zoom-automatic1111-webui",
@@ -2873,6 +2881,10 @@
 "full_name": "japaric-archived/eighty-six",
 "stars": 28
 },
+"ekimakes": {
+"full_name": "ekimakes/unearth",
+"stars": 2
+},
 "elasticache": {
 "full_name": "aws-samples/elasticache-refarch-chatapp",
 "stars": 149
@@ -3915,6 +3927,10 @@
 "full_name": "Gaurav-Van/Scripted_Insights-Handwritten_DS_ML_Notes",
 "stars": 10
 },
+"handbrake": {
+"full_name": "HandBrake/HandBrake",
+"stars": 25450
+},
 "handlelogin": {
 "full_name": "SamanSepahvand/handleLoginEvent",
 "stars": 0
@@ -4297,6 +4313,10 @@
 "inukaastvwindestel": null,
 "inukasittytwindeske": null,
 "ioctl_bth_disconnect_device": null,
+"iosdev": {
+"full_name": "filsv/iOSDeviceSupport",
+"stars": 7192
+},
 "iphone": {
 "full_name": "onehumanbeing/esp32-iphone-agent",
 "stars": 6207
@@ -4830,6 +4850,10 @@
 "full_name": "superpoweredSDK/Low-Latency-Android-iOS-Linux-Windows-tvOS-macOS-Interactive-Audio-Platform",
 "stars": 1451
 },
+"low-poly": {
+"full_name": "CoXier/LowPoly",
+"stars": 872
+},
 "lowleveldesign": {
 "full_name": "lowleveldesign/process-governor",
 "stars": 826
@@ -4980,6 +5004,10 @@
 "stars": 182
 },
 "manychatalternative": null,
+"map-route": {
+"full_name": "ar-android/DrawRouteMaps",
+"stars": 352
+},
 "mappinginterface": {
 "full_name": "VinceNaude/CRMD_MappingInterface",
 "stars": 0
@@ -5106,6 +5134,10 @@
 "mind-blowing": {
 "full_name": "Remarkably-Mind-Blowing-Lab/Awesome-MLSecOps",
 "stars": 141
+},
+"minecraft": {
+"full_name": "itzg/docker-minecraft-server",
+"stars": 14656
 },
 "minimax": {
 "full_name": "MiniMax-AI/skills",
@@ -7453,6 +7485,10 @@
 "full_name": "dvgodoy/PyTorchStepByStep",
 "stars": 1503
 },
+"stick-figure": {
+"full_name": "deenukhan/stick-figure-shorts",
+"stars": 77
+},
 "stick-scene": {
 "full_name": "nilbuild/stick-scene",
 "stars": 726
@@ -8120,6 +8156,10 @@
 "full_name": "renatosoriano/AUTOSAR-MCAL-Embedded-Upskilling-Bootcamp",
 "stars": 76
 },
+"uptimerobot": {
+"full_name": "giuem/uptimerobot-page",
+"stars": 162
+},
 "useful": {
 "full_name": "oldratlee/useful-scripts",
 "stars": 7517
@@ -8616,6 +8656,10 @@
 "full_name": "karthik558/WindowsLinuxConfig",
 "stars": 17
 },
+"windowstips": {
+"full_name": "awitwicki/WindowsTips",
+"stars": 5
+},
 "windowstools": {
 "full_name": "antatura/WindowsTools",
 "stars": 54
@@ -8691,6 +8735,10 @@
 "stars": 1822
 },
 "xt4xdz": null,
+"xtool": {
+"full_name": "xtool-org/xtool",
+"stars": 19054
+},
 "xtool-org": {
 "full_name": "xtool-org/xtool",
 "stars": 18961
@@ -8773,6 +8821,7 @@
 "full_name": "nodeloc666/yt-dlp-script",
 "stars": 143
 },
+"zach-3d-films": null,
 "zainspire": null,
 "zelda": {
 "full_name": "Zelda64Recomp/Zelda64Recomp",
