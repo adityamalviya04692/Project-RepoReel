@@ -1632,6 +1632,10 @@
 "full_name": "Choices-js/Choices",
 "stars": 6818
 },
+"chrome": {
+"full_name": "ChromeDevTools/chrome-devtools-mcp",
+"stars": 64030
+},
 "ci-ready": {
 "full_name": "woodpecker-ci/plugin-ready-release-go",
 "stars": 10
@@ -2749,6 +2753,10 @@
 "full_name": "spotDL/spotify-downloader",
 "stars": 26976
 },
+"downloadmanager": {
+"full_name": "duzechao/DownloadManager",
+"stars": 275
+},
 "drag-and-drop": {
 "full_name": "atlassian/pragmatic-drag-and-drop",
 "stars": 12804
@@ -3054,6 +3062,10 @@
 "full_name": "FarmBot/farmbot_os",
 "stars": 1181
 },
+"fast": {
+"full_name": "fastapi/fastapi",
+"stars": 105606
+},
 "fastest": {
 "full_name": "dog-qiuqiu/Yolo-Fastest",
 "stars": 2099
@@ -3188,6 +3200,10 @@
 "stars": 1
 },
 "followforfollowback": null,
+"forecast": {
+"full_name": "amazon-science/chronos-forecasting",
+"stars": 6602
+},
 "forensicinvestigation": {
 "full_name": "RohithS001/ForensicInvestigation",
 "stars": 0
@@ -5567,6 +5583,10 @@
 "full_name": "kinfey/Microsoft-Phi-3-NvidiaNIMWorkshop",
 "stars": 22
 },
+"o-5": {
+"full_name": "yihui-dev/awesome-opus5-5-videos",
+"stars": 18047
+},
 "o0": {
 "full_name": "o0/linear-algebra",
 "stars": 18
@@ -6907,6 +6927,10 @@
 "full_name": "rajannpatel/Pi-Hole-PiVPN-on-Google-Compute-Engine-Free-Tier-with-Full-Tunnel-and-Split-Tunnel-OpenVPN-Configs",
 "stars": 1354
 },
+"s.": {
+"full_name": "donnemartin/system-design-primer",
+"stars": 380931
+},
 "s004": {
 "full_name": "yyzwz/s004",
 "stars": 6
@@ -7988,6 +8012,10 @@
 "trade-off": {
 "full_name": "ghostscript3r/poe-trade-official-site-enhancer",
 "stars": 89
+},
+"trading": {
+"full_name": "TauricResearch/TradingAgents",
+"stars": 126937
 },
 "tradingaaents": null,
 "tradingautomation": {
