@@ -249,6 +249,22 @@
   "followers": null,
   "seen": 1
  },
+ "aiwith.zaka": {
+  "business": false,
+  "checked": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "followers": 815,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
+ },
+ "aiwithbuntyshah": {
+  "first_seen": "2026-12-22",
+  "followers": null,
+  "seen": 1
+ },
  "aiwithdivyam": {
   "apify_feed": "2026-10-31",
   "business": false,
@@ -259,6 +275,11 @@
   "repo_reels": 0,
   "seen": 9,
   "verified": true
+ },
+ "aiwithmagdy": {
+  "first_seen": "2026-12-22",
+  "followers": null,
+  "seen": 1
  },
  "aiwithsameer": {
   "apify_feed": "2026-11-01",
@@ -1177,6 +1198,11 @@
   "seen": 4,
   "verified": false
  },
+ "engineerchirag": {
+  "first_seen": "2026-12-22",
+  "followers": null,
+  "seen": 1
+ },
  "entreprefy": {
   "first_seen": "2026-10-24",
   "kept": 0,
@@ -1842,13 +1868,14 @@
   "verified": true
  },
  "kgn.tech": {
+  "apify_feed": "2026-12-22",
   "business": true,
   "checked": "2026-11-09",
   "followers": 248,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "khadafimuhayat": {
@@ -1857,46 +1884,50 @@
   "seen": 3
  },
  "krishna.ai_9": {
+  "apify_feed": "2026-12-22",
   "business": false,
   "checked": "2026-10-30",
   "first_seen": "2026-10-30",
   "followers": 5888,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 8,
   "verified": false
  },
  "kshitiz.kamal": {
+  "apify_feed": "2026-12-22",
   "business": false,
   "checked": "2026-12-05",
   "first_seen": "2026-12-05",
   "followers": 10684,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 9,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "kumud.deepali01": {
+  "apify_feed": "2026-12-22",
   "business": false,
   "checked": "2026-12-08",
   "first_seen": "2026-12-08",
   "followers": 584,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "kunalthinks_ai": {
+  "apify_feed": "2026-12-22",
   "business": false,
   "checked": "2026-10-25",
   "followers": 123,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 5,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "kushaldubal": {
@@ -1959,6 +1990,17 @@
   "business": false,
   "checked": "2026-11-06",
   "followers": 91435,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
+ },
+ "liamjohnston.ai": {
+  "business": true,
+  "checked": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "followers": 118687,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
@@ -2083,9 +2125,9 @@
   "first_seen": "2026-10-24",
   "followers": 128377,
   "followers_source": "apify",
-  "kept": 16,
+  "kept": 17,
   "repo_reels": 14,
-  "seen": 16,
+  "seen": 17,
   "verified": true
  },
  "mariusposkus": {
@@ -2591,6 +2633,11 @@
   "seen": 1,
   "verified": false
  },
+ "qa_map": {
+  "first_seen": "2026-12-22",
+  "followers": null,
+  "seen": 1
+ },
  "qendresahhoti": {
   "business": true,
   "checked": "2026-11-02",
@@ -2637,6 +2684,11 @@
   "repo_reels": 0,
   "seen": 2,
   "verified": true
+ },
+ "rakan.builds": {
+  "first_seen": "2026-12-22",
+  "followers": null,
+  "seen": 1
  },
  "ramnad_coder": {
   "first_seen": "2026-10-23",
@@ -2842,6 +2894,17 @@
   "followers": null,
   "seen": 2
  },
+ "sambutlerai": {
+  "business": false,
+  "checked": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "followers": 14223,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
+ },
  "sansser.ai": {
   "business": false,
   "checked": "2026-11-28",
@@ -2852,6 +2915,14 @@
   "repo_reels": 0,
   "seen": 2,
   "verified": true
+ },
+ "saucelab.ai": {
+  "business": false,
+  "checked": "2026-12-22",
+  "followers": 3078,
+  "followers_source": "apify",
+  "repo_reels": 0,
+  "verified": false
  },
  "seb.ai": {
   "business": false,
@@ -3058,6 +3129,11 @@
  },
  "sohail_systems": {
   "first_seen": "2026-12-08",
+  "followers": null,
+  "seen": 1
+ },
+ "sosnovskiy.g": {
+  "first_seen": "2026-12-22",
   "followers": null,
   "seen": 1
  },
