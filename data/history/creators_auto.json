@@ -250,14 +250,15 @@
   "seen": 1
  },
  "aiwith.zaka": {
+  "apify_feed": "2026-12-23",
   "business": false,
   "checked": "2026-12-22",
   "first_seen": "2026-12-22",
   "followers": 815,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 2,
+  "repo_reels": 2,
+  "seen": 9,
   "verified": false
  },
  "aiwithbuntyshah": {
@@ -1931,13 +1932,14 @@
   "verified": false
  },
  "kushaldubal": {
+  "apify_feed": "2026-12-23",
   "business": false,
   "checked": "2026-11-03",
   "followers": 7120,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "lanascreatives_": {
@@ -1946,13 +1948,14 @@
   "seen": 1
  },
  "learnwithmubeen": {
+  "apify_feed": "2026-12-23",
   "business": false,
   "checked": "2026-11-12",
   "followers": 92302,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "leoerdman.ai": {
@@ -2175,6 +2178,12 @@
   "followers": null,
   "seen": 2
  },
+ "maxinspo": {
+  "first_seen": "2026-12-23",
+  "followers": null,
+  "probe": "pending",
+  "via": "nateherkai"
+ },
  "maxjohnscn": {
   "business": false,
   "checked": "2026-10-28",
@@ -2310,6 +2319,17 @@
   "seen": 1,
   "verified": false
  },
+ "nateherkai": {
+  "business": true,
+  "checked": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "followers": 362795,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
+ },
  "neuralninjaaa": {
   "business": false,
   "checked": "2026-11-12",
@@ -2362,9 +2382,9 @@
   "first_seen": "2026-10-24",
   "followers": 716610,
   "followers_source": "apify",
-  "kept": 31,
-  "repo_reels": 10,
-  "seen": 33,
+  "kept": 33,
+  "repo_reels": 11,
+  "seen": 35,
   "verified": true
  },
  "nicksadler.io": {
@@ -2921,7 +2941,9 @@
   "checked": "2026-12-22",
   "followers": 3078,
   "followers_source": "apify",
+  "kept": 1,
   "repo_reels": 0,
+  "seen": 1,
   "verified": false
  },
  "seb.ai": {
@@ -3115,6 +3137,17 @@
   "repo_reels": 1,
   "seen": 1,
   "verified": true
+ },
+ "softdigi.in": {
+  "business": false,
+  "checked": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "followers": 930,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
  },
  "softwaresolved": {
   "business": false,
@@ -3702,9 +3735,9 @@
   "first_seen": "2026-10-24",
   "followers": 72829,
   "followers_source": "apify",
-  "kept": 3,
+  "kept": 4,
   "repo_reels": 2,
-  "seen": 3,
+  "seen": 4,
   "verified": true
  },
  "watchthediff": {

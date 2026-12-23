@@ -229,6 +229,10 @@
 "full_name": "ikostrikov/pytorch-a3c",
 "stars": 1338
 },
+"a3b": {
+"full_name": "DiffuSpace/Clover-35B-A3B-Preview",
+"stars": 175
+},
 "a4": {
 "full_name": "dennyzhang/cheatsheet-kubernetes-A4",
 "stars": 2183
@@ -386,6 +390,10 @@
 "ai-generated": {
 "full_name": "mitmedialab/AI-generated-characters",
 "stars": 477
+},
+"ai-made": {
+"full_name": "ai-made-approachable/rivet-examples",
+"stars": 67
 },
 "ai-powered": {
 "full_name": "treygrainger/ai-powered-search",
@@ -1127,6 +1135,10 @@
 "full_name": "astralapp/astral",
 "stars": 3592
 },
+"astra-luna-orchestrator": {
+"full_name": "donvito/codex-astra-luna-orchestrator",
+"stars": 1765
+},
 "atomic-red-team": {
 "full_name": "redcanaryco/atomic-red-team",
 "stars": 12773
@@ -1395,6 +1407,10 @@
 "full_name": "FaculdadeDescomplica/b2btech",
 "stars": 58
 },
+"btechlife": {
+"full_name": "Srinathyadav21/btechlife",
+"stars": 0
+},
 "btechstudents": null,
 "bug": {
 "full_name": "elementalsouls/Claude-BugHunter",
@@ -1651,6 +1667,10 @@
 "check-up": {
 "full_name": "raineorshine/npm-check-updates",
 "stars": 10335
+},
+"cheggindia": {
+"full_name": "Cheggindia60/Cheggindia60",
+"stars": 0
 },
 "china": {
 "full_name": "TapXWorld/ChinaTextbook",
@@ -2041,6 +2061,11 @@
 "collections": {
 "full_name": "RongleXie/java-books-collections",
 "stars": 6696
+},
+"collegestudentstelugu": null,
+"collegetips": {
+"full_name": "sharajmm/collegetips",
+"stars": 6
 },
 "commandline": {
 "full_name": "commandlineparser/commandline",
@@ -2888,6 +2913,11 @@
 "full_name": "Bala-0630/Early-Stage-Behavioral-Detection-Prevention-Of-Ransomware-Attacks-On-Devices-",
 "stars": 63
 },
+"earnasastudent": null,
+"earnfromhome": {
+"full_name": "EarnFromHome-1/EarnFromHome",
+"stars": 0
+},
 "ebooks": {
 "full_name": "hehonghui/awesome-english-ebooks",
 "stars": 40415
@@ -2957,6 +2987,10 @@
 "ekimakes": {
 "full_name": "ekimakes/unearth",
 "stars": 2
+},
+"el4cteo": {
+"full_name": "EL4CTEO/fast-anything",
+"stars": 8193
 },
 "elasticache": {
 "full_name": "aws-samples/elasticache-refarch-chatapp",
@@ -3429,6 +3463,7 @@
 "full_name": "sam-hosseini/freelancing-in-finland",
 "stars": 1671
 },
+"freelancingindia": null,
 "freelearning": {
 "full_name": "PaulWaltersDev/FreeLearningResourcesForSoftwareTesters",
 "stars": 1245
@@ -3979,6 +4014,10 @@
 "full_name": "umautobots/GTAVisionExport",
 "stars": 137
 },
+"guanmo-ai": {
+"full_name": "guanmo-ai/awesome-ai-motion",
+"stars": 770
+},
 "gym": {
 "full_name": "openai/gym",
 "stars": 37234
@@ -4180,6 +4219,10 @@
 "full_name": "QMRonline/HostYourWebsiteInDarkWeb",
 "stars": 1
 },
+"howtoearnmoney": {
+"full_name": "HowtoEarnMoney/-",
+"stars": 0
+},
 "howtostartcoding": null,
 "hub": {
 "full_name": "521xueweihan/HelloGitHub",
@@ -4217,6 +4260,10 @@
 "hy-mt2": {
 "full_name": "Tencent-Hunyuan/Hy-MT2",
 "stars": 1518
+},
+"hyp": {
+"full_name": "heygen-com/hyperframes",
+"stars": 112501
 },
 "hyper-real": {
 "full_name": "ltt1598/Quasi-Newton-Methods-for-Real-time-Simulation-of-Hyperelastic-Materials",
@@ -4555,6 +4602,10 @@
 "full_name": "jub0t/Concat",
 "stars": 11266
 },
+"juliusbrussee": {
+"full_name": "JuliusBrussee/caveman",
+"stars": 128346
+},
 "k3": {
 "full_name": "k3s-io/k3s",
 "stars": 34245
@@ -4789,6 +4840,7 @@
 "full_name": "nerdyamigo/learntohack",
 "stars": 1
 },
+"learnwithmubeen": null,
 "leetcodesolutions": {
 "full_name": "hqztrue/LeetCodeSolutions",
 "stars": 393
@@ -5260,6 +5312,10 @@
 "militarytech": {
 "full_name": "IvanDanchev/MilitaryTech",
 "stars": 0
+},
+"million-token": {
+"full_name": "Million-Token-Community/million-discord-bot",
+"stars": 3
 },
 "mind-bending": {
 "full_name": "magnunleno/MindBending-pt",
@@ -6051,6 +6107,15 @@
 "full_name": "orbstack/orbstack",
 "stars": 9494
 },
+"orcacyber": {
+"full_name": "Continuum-AI-Corp/OrcaCyber-Harness-CyberGym-Technical-Report",
+"stars": 7
+},
+"orcarouter": {
+"full_name": "Continuum-AI-Corp/OrcaRouter-Lite",
+"stars": 4527
+},
+"oreacyber": null,
 "organizationaldesign": null,
 "orionstore": {
 "full_name": "AlexJamesHQ/OrionStore",
@@ -6067,6 +6132,10 @@
 "osinttools": {
 "full_name": "WebBreacher/osinttools",
 "stars": 499
+},
+"outlier": {
+"full_name": "hendrycks/outlier-exposure",
+"stars": 572
 },
 "outreach": {
 "full_name": "eracle/OpenOutreach",
@@ -6115,6 +6184,8 @@
 "full_name": "bmvantunes/youtube-2020-march-nextjs-part6",
 "stars": 25
 },
+"parttimejobsforstudents": null,
+"passiveincomeforstudents": null,
 "passwordmanager": {
 "full_name": "girst/hardpass-passwordmanager-mirror-of-git.gir.st",
 "stars": 99
@@ -6277,6 +6348,10 @@
 "full_name": "halfmage/pixelarticons",
 "stars": 920
 },
+"placementpreparation": {
+"full_name": "NITG-Aficionados/PlacementPreparation-Checklist",
+"stars": 8
+},
 "placementready": {
 "full_name": "divya-vewall/PlacementReady",
 "stars": 1
@@ -6317,6 +6392,10 @@
 "pm-skills": {
 "full_name": "phuryn/pm-skills",
 "stars": 28791
+},
+"pocketmoney": {
+"full_name": "BenEmdon/PocketMoney",
+"stars": 20
 },
 "point-in-time": {
 "full_name": "abinav2307/azure-cosmosdb-custom-pointInTimeRestore",
@@ -7720,6 +7799,11 @@
 "full_name": "JCCourt/StudentDiscountsNZ",
 "stars": 16
 },
+"studentearnings": null,
+"studentincome": {
+"full_name": "beanayak/studentincomebalance",
+"stars": 0
+},
 "studentlife": {
 "full_name": "frycast/studentlife",
 "stars": 25
@@ -8036,6 +8120,8 @@
 "stars": 19852
 },
 "telugudeveloper": null,
+"telugumotivation": null,
+"telugureels": null,
 "telugustudents": null,
 "terminal-bench": {
 "full_name": "harbor-framework/terminal-bench-1",
@@ -8254,6 +8340,10 @@
 "full_name": "mdshorif-islam/TubeGuruji",
 "stars": 0
 },
+"tuios": {
+"full_name": "Gaurav-Gosain/tuios",
+"stars": 7031
+},
 "tutor": {
 "full_name": "HKUDS/DeepTutor",
 "stars": 64166
@@ -8301,6 +8391,10 @@
 "uditya-kumar": {
 "full_name": "uditya-kumar/MultiPath",
 "stars": 102
+},
+"ui-moments": {
+"full_name": "guanmo-ai/ui-moments",
+"stars": 753
 },
 "uidesign": {
 "full_name": "HenJigg/wpf-uidesign",
@@ -8913,6 +9007,7 @@
 "full_name": "Zie619/n8n-workflows",
 "stars": 57149
 },
+"workfromhomeindia": null,
 "working-calculator": {
 "full_name": "abnervr/working-hours-calculator",
 "stars": 8
