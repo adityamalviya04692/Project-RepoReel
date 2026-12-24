@@ -160,6 +160,10 @@
 "full_name": "zephyo/5fonts10hours",
 "stars": 30
 },
+"5-level": {
+"full_name": "xds0112/5G_based_System_level_Integrated_Sensing_and_Communication_Simulator",
+"stars": 172
+},
 "50-day": {
 "full_name": "bradtraversy/50projects50days",
 "stars": 40638
@@ -1056,6 +1060,10 @@
 "full_name": "apple/container",
 "stars": 50882
 },
+"apple-style": {
+"full_name": "f728743/AppleMusicStylePlayer",
+"stars": 151
+},
 "applicationprogramminginterface": {
 "full_name": "MapStore-DEV/ApplicationProgrammingInterface",
 "stars": 1
@@ -1143,6 +1151,7 @@
 "full_name": "redcanaryco/atomic-red-team",
 "stars": 12773
 },
+"atomic_chat_hq": null,
 "atsresume": {
 "full_name": "sauravhathi/atsresume",
 "stars": 606
@@ -1349,6 +1358,10 @@
 "billion-dollar": {
 "full_name": "codeReadyy/billion-dollar-galaxy",
 "stars": 7
+},
+"billionmail": {
+"full_name": "Billionmail/BillionMail",
+"stars": 16573
 },
 "bitcoin": {
 "full_name": "bitcoin/bitcoin",
@@ -3357,6 +3370,10 @@
 "full_name": "skyzhao1223/free-for-creators",
 "stars": 134
 },
+"free-for-dev": {
+"full_name": "ripienaar/free-for-dev",
+"stars": 146412
+},
 "free-llm-api-resources": {
 "full_name": "jtig37/free-llm-api-resources",
 "stars": 146
@@ -4406,6 +4423,10 @@
 "full_name": "sc1341/InstagramOSINT",
 "stars": 1721
 },
+"instagramreels": {
+"full_name": "ddenizdemirtas/InstagramReelSearchTool",
+"stars": 7
+},
 "install": {
 "full_name": "Nyr/openvpn-install",
 "stars": 20689
@@ -4869,6 +4890,7 @@
 "full_name": "LewisOrton/tailremote",
 "stars": 9436
 },
+"lexnlin": null,
 "libreoffice": {
 "full_name": "LibreOffice/core",
 "stars": 4587
@@ -5285,6 +5307,10 @@
 "full_name": "FoundationAgents/MetaGPT",
 "stars": 71004
 },
+"metaai": {
+"full_name": "mir-ashiq/metaai-api",
+"stars": 100
+},
 "metamuse": {
 "full_name": "Innei/MetaMuse",
 "stars": 24
@@ -5590,6 +5616,10 @@
 "full_name": "NawfalMotii79/PLFM_RADAR",
 "stars": 27151
 },
+"near-original": {
+"full_name": "HaniL112/EatsNearMe-original",
+"stars": 0
+},
 "neondb": {
 "full_name": "santosh-d3vpl3x/neondb-self-hosted",
 "stars": 7
@@ -5745,6 +5775,7 @@
 "full_name": "notionnext-org/NotionNext",
 "stars": 11903
 },
+"nsored-gguf": null,
 "nst_note": {
 "full_name": "saranchockan/NSTextView-Notepad",
 "stars": 2
@@ -5780,6 +5811,10 @@
 "o88": {
 "full_name": "webmural/o88o",
 "stars": 1
+},
+"o8g": {
+"full_name": "O8G/O8G",
+"stars": 0
 },
 "oa94ytor": null,
 "objectediting": null,
@@ -5969,6 +6004,10 @@
 "openhardware": {
 "full_name": "openhardwaremonitor/openhardwaremonitor",
 "stars": 6455
+},
+"openhiggsfield": {
+"full_name": "thehiggsfieldai/OpenHiggsfield",
+"stars": 280
 },
 "openjarvis": {
 "full_name": "open-jarvis/OpenJarvis",
@@ -7250,6 +7289,10 @@
 "full_name": "lorien/awesome-web-scraping",
 "stars": 8199
 },
+"scrcpy-mcp": {
+"full_name": "JuanCF/scrcpy-mcp",
+"stars": 161
+},
 "screenshottocode": {
 "full_name": "CKGrafico/ScreenshotToCodeSandbox",
 "stars": 20
@@ -7474,6 +7517,10 @@
 "sign-up": {
 "full_name": "sefyudem/Sliding-Sign-In-Sign-Up-Form",
 "stars": 739
+},
+"sign-ups": {
+"full_name": "szj1006/upSign",
+"stars": 16
 },
 "significant-gravitas": {
 "full_name": "Significant-Gravitas/AutoGPT",
@@ -8331,6 +8378,10 @@
 "trunk-based": {
 "full_name": "cgbystrom/awesome-trunk-based-dev",
 "stars": 78
+},
+"trypost": {
+"full_name": "trypostit/trypost",
+"stars": 1738
 },
 "tt-a1i": {
 "full_name": "tt-a1i/archify",
