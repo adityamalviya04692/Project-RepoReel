@@ -176,6 +176,10 @@
 "full_name": "blark/a500plus-chipram-expansion",
 "stars": 32
 },
+"6-page": {
+"full_name": "flexibeast/s6-man-pages",
+"stars": 23
+},
 "6-pro": {
 "full_name": "stefanpenner/es6-promise",
 "stars": 7247
@@ -1513,6 +1517,7 @@
 "full_name": "SAGAR-TAMANG/ultron-by-sagar-builds",
 "stars": 1035
 },
+"bzo0": null,
 "c0018": {
 "full_name": "Ma-Tao007/c00187-ssm-lvyouziyuan",
 "stars": 1
@@ -3262,6 +3267,10 @@
 "stars": 2011
 },
 "finarnctapanatyst": null,
+"find-skills": {
+"full_name": "Neeeophytee/finding-unknowns-skills",
+"stars": 390
+},
 "fine-tune": {
 "full_name": "ronitsingh10/FineTune",
 "stars": 9967
@@ -3341,6 +3350,10 @@
 "forensicinvestigation": {
 "full_name": "RohithS001/ForensicInvestigation",
 "stars": 0
+},
+"forever": {
+"full_name": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
+"stars": 33251
 },
 "form-filling": {
 "full_name": "1lck/AI-Resume-Form-Filling-Assistant",
@@ -3521,6 +3534,10 @@
 "freescreenrecorder": {
 "full_name": "plter/FreeScreenRecorder",
 "stars": 39
+},
+"freeserver": {
+"full_name": "BookerLiu/FreeServer",
+"stars": 104
 },
 "freesoftware": {
 "full_name": "nimafanniasl/FreeSoftwareAlts",
@@ -4689,6 +4706,10 @@
 "karpathy": {
 "full_name": "multica-ai/andrej-karpathy-skills",
 "stars": 223274
+},
+"keep-it-alive": {
+"full_name": "GabrielOnDelphi/Keep-It-Alive",
+"stars": 5
 },
 "kevbuildsapps": null,
 "kgntechnologies": {
@@ -8055,6 +8076,11 @@
 "full_name": "pingdotgg/t3code",
 "stars": 82568
 },
+"t4": {
+"full_name": "timothymiller/t4-app",
+"stars": 1719
+},
+"t4qpu": null,
 "t_intervi": {
 "full_name": "yangshun/tech-interview-handbook",
 "stars": 143931
@@ -8347,6 +8373,10 @@
 "full_name": "codeshold/ddos-dos-tools",
 "stars": 739
 },
+"tocolab": {
+"full_name": "BrucellariaLeonardo/ToColab",
+"stars": 0
+},
 "tokens": {
 "full_name": "PiotrMachowski/Xiaomi-cloud-tokens-extractor",
 "stars": 5063
@@ -8449,6 +8479,10 @@
 "tricks": {
 "full_name": "microsoft/vscode-tips-and-tricks",
 "stars": 9016
+},
+"triple": {
+"full_name": "Triple-T/gradle-play-publisher",
+"stars": 4324
 },
 "truenas": {
 "full_name": "truenas/middleware",
@@ -8671,6 +8705,10 @@
 "v5": {
 "full_name": "btholt/complete-intro-to-react-v5",
 "stars": 3569
+},
+"v5e-1": {
+"full_name": "troyjohnes/repo-v5eee1eu",
+"stars": 14
 },
 "v6": {
 "full_name": "vuejs/devtools-v6",
