@@ -61,9 +61,9 @@
   "first_seen": "2026-12-09",
   "followers": 5177,
   "followers_source": "apify",
-  "kept": 9,
-  "repo_reels": 3,
-  "seen": 9,
+  "kept": 10,
+  "repo_reels": 4,
+  "seen": 10,
   "verified": false
  },
  "aarohi.inframe": {
@@ -223,14 +223,15 @@
   "seen": 1
  },
  "aiminutehack.official": {
+  "apify_feed": "2026-12-27",
   "business": false,
   "checked": "2026-12-26",
   "first_seen": "2026-12-26",
   "followers": 126,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 2,
+  "repo_reels": 2,
+  "seen": 2,
   "verified": false
  },
  "aiminutes1": {
@@ -722,6 +723,17 @@
   "followers": null,
   "seen": 1
  },
+ "beyondtahir.explain": {
+  "business": false,
+  "checked": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "followers": 10196,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "beyondthesyllabus5": {
   "first_seen": "2026-12-21",
   "followers": null,
@@ -873,6 +885,17 @@
   "repo_reels": 0,
   "seen": 9,
   "verified": true
+ },
+ "catnologix": {
+  "business": false,
+  "checked": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "followers": 11638,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
  },
  "chanti.dev": {
   "first_seen": "2026-10-23",
@@ -1574,7 +1597,7 @@
   "followers": 8888,
   "followers_source": "apify",
   "kept": 4,
-  "repo_reels": 1,
+  "repo_reels": 2,
   "seen": 9,
   "verified": true
  },
@@ -1586,7 +1609,7 @@
   "followers": 383678,
   "followers_source": "apify",
   "kept": 12,
-  "repo_reels": 0,
+  "repo_reels": 2,
   "seen": 16,
   "verified": true
  },
@@ -1637,9 +1660,9 @@
   "first_seen": "2026-12-25",
   "followers": 5978,
   "followers_source": "apify",
-  "kept": 5,
+  "kept": 7,
   "repo_reels": 0,
-  "seen": 7,
+  "seen": 10,
   "verified": false
  },
  "hyperprostranstvo": {
@@ -1836,6 +1859,17 @@
   "kept": 3,
   "repo_reels": 0,
   "seen": 8,
+  "verified": true
+ },
+ "joanna.stoffregen": {
+  "business": false,
+  "checked": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "followers": 58192,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
   "verified": true
  },
  "joaopaulodealmeidapradocosta": {
@@ -2110,6 +2144,7 @@
   "verified": true
  },
  "lisaworldverse": {
+  "apify_feed": "2026-12-27",
   "business": false,
   "checked": "2026-12-08",
   "first_seen": "2026-12-08",
@@ -2117,10 +2152,11 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "livdawnson": {
+  "apify_feed": "2026-12-27",
   "business": false,
   "checked": "2026-11-25",
   "first_seen": "2026-11-25",
@@ -2128,7 +2164,7 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "localhostvicky": {
@@ -2493,7 +2529,7 @@
   "followers": 716610,
   "followers_source": "apify",
   "kept": 33,
-  "repo_reels": 11,
+  "repo_reels": 12,
   "seen": 35,
   "verified": true
  },
@@ -2882,6 +2918,17 @@
   "seen": 1,
   "verified": false
  },
+ "reelsuniai": {
+  "business": false,
+  "checked": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "followers": 35694,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 1,
+  "seen": 1,
+  "verified": false
+ },
  "refaelleviii": {
   "first_seen": "2026-11-08",
   "followers": null,
@@ -3067,6 +3114,17 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": true
+ },
+ "sammy_nashed": {
+  "business": false,
+  "checked": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "followers": 1155,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
  },
  "sansser.ai": {
   "business": false,
@@ -3507,6 +3565,17 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": false
+ },
+ "tecmint": {
+  "business": false,
+  "checked": "2026-12-27",
+  "first_seen": "2026-12-27",
+  "followers": 40303,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
  },
  "teju_techzone": {
   "first_seen": "2026-10-27",

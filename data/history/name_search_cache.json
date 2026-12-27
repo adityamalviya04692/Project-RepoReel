@@ -40,6 +40,10 @@
 "full_name": "Saran-pariyar/100_Days_Of_Frontend_Interview_Questions",
 "stars": 592
 },
+"10-second": {
+"full_name": "eieioxyz/Beyond-Dotfiles-in-100-Seconds",
+"stars": 184
+},
 "100": {
 "full_name": "jackfrued/Python-100-Days",
 "stars": 188192
@@ -209,6 +213,10 @@
 "full_name": "w8sgms4l8e/qwen3.8-max-api-ja",
 "stars": 62
 },
+"8-page": {
+"full_name": "xiaojiaqi/k8seasy_release_page",
+"stars": 328
+},
 "8-week": {
 "full_name": "katiehuangx/8-Week-SQL-Challenge",
 "stars": 332
@@ -309,6 +317,10 @@
 "add-on": {
 "full_name": "kedacore/http-add-on",
 "stars": 558
+},
+"aditya": {
+"full_name": "aditya-grover/node2vec",
+"stars": 2740
 },
 "adobe": {
 "full_name": "adobe/brackets",
@@ -1360,6 +1372,10 @@
 "bestdevtools": null,
 "bestplatforms": null,
 "betterthanelevenlabs": null,
+"beyondtahir": {
+"full_name": "beyondtahir/beyondseo",
+"stars": 311
+},
 "big-picture": {
 "full_name": "git-big-picture/git-big-picture",
 "stars": 561
@@ -1508,6 +1524,10 @@
 "businessowners": {
 "full_name": "QuintenBallard/BusinessOwnersInChicago",
 "stars": 1
+},
+"busy-pc": {
+"full_name": "advanceinfocommunication/BusyData_PC",
+"stars": 0
 },
 "buttons": {
 "full_name": "alexwolfe/Buttons",
@@ -3287,6 +3307,10 @@
 "full_name": "anohana-007/FinTechAI",
 "stars": 1
 },
+"firefox": {
+"full_name": "mozilla-firefox/firefox",
+"stars": 14255
+},
 "firegeo": {
 "full_name": "firecrawl/firegeo",
 "stars": 666
@@ -3333,6 +3357,10 @@
 "focusai": {
 "full_name": "Dlinw/FocusAide",
 "stars": 3
+},
+"folio": {
+"full_name": "alshedivat/al-folio",
+"stars": 16448
 },
 "follow-up": {
 "full_name": "pandly/follow-up-system",
@@ -4301,6 +4329,10 @@
 "full_name": "huggingface/transformers",
 "stars": 168404
 },
+"huhdept": {
+"full_name": "HuhDept/WinRust",
+"stars": 16876
+},
 "human": {
 "full_name": "blader/humanizer",
 "stars": 81979
@@ -5008,6 +5040,10 @@
 "full_name": "Kamilahsantos/Java-week-LinuxTips",
 "stars": 584
 },
+"linuxadmin": {
+"full_name": "ShadowVMX/LinuxAdminTool",
+"stars": 30
+},
 "linuxcommands": {
 "full_name": "thegeekyb0y/linuxcommands",
 "stars": 82
@@ -5382,6 +5418,10 @@
 "metamuse": {
 "full_name": "Innei/MetaMuse",
 "stars": 24
+},
+"microsoft": {
+"full_name": "microsoft/markitdown",
+"stars": 204725
 },
 "microsoft-decision-1-1": {
 "full_name": "seilorjunior/microsoft-decision-1",
@@ -6672,6 +6712,10 @@
 "full_name": "dsbmac/ProfessionalDevelopment",
 "stars": 6
 },
+"programdata": {
+"full_name": "xavierpuigf/ProgramDataCollection",
+"stars": 4
+},
 "programmer": {
 "full_name": "mtdvio/every-programmer-should-know",
 "stars": 100632
@@ -7248,6 +7292,10 @@
 "full_name": "smolenkov/RunnerTests",
 "stars": 0
 },
+"runtimebroker": {
+"full_name": "matatabi-ux/RuntimeBrokerSample",
+"stars": 3
+},
 "rust": {
 "full_name": "rustdesk/rustdesk",
 "stars": 135357
@@ -7319,6 +7367,10 @@
 "sabrinaramonov": {
 "full_name": "SabrinaRamonov/prompts",
 "stars": 1086
+},
+"safe": {
+"full_name": "chaitin/SafeLine",
+"stars": 23728
 },
 "sale": {
 "full_name": "saleor/saleor",
@@ -7854,6 +7906,10 @@
 "full_name": "dosbox-staging/dosbox-staging",
 "stars": 1853
 },
+"stars": {
+"full_name": "starship/starship",
+"stars": 61436
+},
 "start_docker": {
 "full_name": "jolicode/docker-starter",
 "stars": 356
@@ -8047,6 +8103,10 @@
 "system-design-primer.": {
 "full_name": "donnemartin/system-design-primer",
 "stars": 375438
+},
+"system32": {
+"full_name": "SparkWasTaken/batch-file-to-delete-system32",
+"stars": 7
 },
 "systemdesign": {
 "full_name": "Admol/SystemDesign",
@@ -8376,6 +8436,10 @@
 "tocolab": {
 "full_name": "BrucellariaLeonardo/ToColab",
 "stars": 0
+},
+"todoc": {
+"full_name": "azat-io/todoctor",
+"stars": 526
 },
 "tokens": {
 "full_name": "PiotrMachowski/Xiaomi-cloud-tokens-extractor",
