@@ -378,6 +378,11 @@
   "seen": 19,
   "verified": false
  },
+ "ali.builds.things": {
+  "first_seen": "2026-12-28",
+  "followers": null,
+  "seen": 1
+ },
  "allenvert": {
   "apify_feed": "2026-12-17",
   "business": false,
@@ -412,6 +417,11 @@
   "repo_reels": 0,
   "seen": 9,
   "verified": true
+ },
+ "alria.ai": {
+  "first_seen": "2026-12-28",
+  "followers": null,
+  "seen": 1
  },
  "alstackdaily": {
   "apify_feed": "2026-12-17",
@@ -724,6 +734,7 @@
   "seen": 1
  },
  "beyondtahir.explain": {
+  "apify_feed": "2026-12-28",
   "business": false,
   "checked": "2026-12-27",
   "first_seen": "2026-12-27",
@@ -731,8 +742,13 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 8,
   "verified": false
+ },
+ "beyondtahiracademy": {
+  "first_seen": "2026-12-28",
+  "followers": null,
+  "seen": 1
  },
  "beyondthesyllabus5": {
   "first_seen": "2026-12-21",
@@ -782,7 +798,7 @@
   "followers": 1633,
   "followers_source": "apify",
   "kept": 5,
-  "repo_reels": 5,
+  "repo_reels": 4,
   "seen": 9,
   "verified": true
  },
@@ -887,14 +903,15 @@
   "verified": true
  },
  "catnologix": {
+  "apify_feed": "2026-12-28",
   "business": false,
   "checked": "2026-12-27",
   "first_seen": "2026-12-27",
   "followers": 11638,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 8,
+  "repo_reels": 4,
+  "seen": 9,
   "verified": false
  },
  "chanti.dev": {
@@ -1636,6 +1653,11 @@
   "kept": 0,
   "seen": 1
  },
+ "holcdenis": {
+  "first_seen": "2026-12-28",
+  "followers": null,
+  "seen": 1
+ },
  "howhub001": {
   "first_seen": "2026-11-07",
   "followers": null,
@@ -1862,14 +1884,15 @@
   "verified": true
  },
  "joanna.stoffregen": {
+  "apify_feed": "2026-12-28",
   "business": false,
   "checked": "2026-12-27",
   "first_seen": "2026-12-27",
   "followers": 58192,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "joaopaulodealmeidapradocosta": {
@@ -1922,6 +1945,11 @@
   "repo_reels": 2,
   "seen": 10,
   "verified": false
+ },
+ "karam.mahaan": {
+  "first_seen": "2026-12-28",
+  "followers": null,
+  "seen": 1
  },
  "karami_ali__": {
   "first_seen": "2026-12-26",
@@ -2528,9 +2556,9 @@
   "first_seen": "2026-10-24",
   "followers": 716610,
   "followers_source": "apify",
-  "kept": 33,
+  "kept": 36,
   "repo_reels": 12,
-  "seen": 35,
+  "seen": 38,
   "verified": true
  },
  "nicksadler.io": {
@@ -2691,6 +2719,11 @@
   "repo_reels": 1,
   "seen": 1,
   "verified": false
+ },
+ "pedrambuilds": {
+  "first_seen": "2026-12-28",
+  "followers": null,
+  "seen": 1
  },
  "petergriffin.ai": {
   "business": false,

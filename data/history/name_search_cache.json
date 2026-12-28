@@ -398,6 +398,10 @@
 "full_name": "asinghcsu/AgenticRAG-Survey",
 "stars": 1747
 },
+"agentswarm": {
+"full_name": "AgentSwarms-fyi/agentswarms",
+"stars": 325
+},
 "agpl-3": {
 "full_name": "PyQt6/agpl3",
 "stars": 3
@@ -1582,6 +1586,10 @@
 "california-only": {
 "full_name": "SerenaCavicchia/Only-California",
 "stars": 0
+},
+"call.md": {
+"full_name": "video-db/call.md",
+"stars": 2731
 },
 "camerajet": {
 "full_name": "AnonymousJoker619/camerajetcom",
@@ -2869,6 +2877,10 @@
 "full_name": "hwyba28/DolphinAir-Web-Site",
 "stars": 1
 },
+"done": {
+"full_name": "gsd-build/get-shit-done",
+"stars": 63989
+},
 "done.": {
 "full_name": "gsd-build/get-shit-done",
 "stars": 64090
@@ -2973,6 +2985,7 @@
 "stars": 63
 },
 "earnasastudent": null,
+"earnedits": null,
 "earnfromhome": {
 "full_name": "EarnFromHome-1/EarnFromHome",
 "stars": 0
@@ -3314,6 +3327,10 @@
 "firegeo": {
 "full_name": "firecrawl/firegeo",
 "stars": 666
+},
+"first-frame": {
+"full_name": "ReversePOCO/EntityFramework-Reverse-POCO-Code-First-Generator",
+"stars": 715
 },
 "fishaudio": {
 "full_name": "fishaudio/fish-speech",
@@ -3927,6 +3944,10 @@
 "full_name": "jiwoochris/artex-global",
 "stars": 6766
 },
+"gnm": {
+"full_name": "google/GNM",
+"stars": 10882
+},
 "goal-driven": {
 "full_name": "lidangzzz/goal-driven",
 "stars": 1749
@@ -4329,6 +4350,10 @@
 "full_name": "huggingface/transformers",
 "stars": 168404
 },
+"huggingfaceai": {
+"full_name": "abbas-malu/huggingfaceAI",
+"stars": 0
+},
 "huhdept": {
 "full_name": "HuhDept/WinRust",
 "stars": 16876
@@ -4657,6 +4682,10 @@
 "full_name": "JetBrains/kotlin",
 "stars": 53556
 },
+"jithin-sabu": {
+"full_name": "jithin-sabu/purge-app",
+"stars": 2297
+},
 "job": {
 "full_name": "ai-job-search-dev/ai-job-search",
 "stars": 69236
@@ -4759,6 +4788,10 @@
 "kimiai": {
 "full_name": "Kimiaiz/Kimiaiz",
 "stars": 3
+},
+"kingmrock": {
+"full_name": "KingMrock/video-shrink",
+"stars": 94
 },
 "kiwix": {
 "full_name": "kiwix/kiwix-desktop",
@@ -5008,6 +5041,10 @@
 "stars": 162955
 },
 "line-art-aniaation": null,
+"line-art-animation": {
+"full_name": "JDhruv14/line-art-animation",
+"stars": 1802
+},
 "link": {
 "full_name": "Ebazhanov/linkedin-skill-assessments-quizzes",
 "stars": 28869
@@ -5426,6 +5463,10 @@
 "microsoft-decision-1-1": {
 "full_name": "seilorjunior/microsoft-decision-1",
 "stars": 2
+},
+"mid-sentence": {
+"full_name": "gavrieltal/mid-sentence",
+"stars": 0
 },
 "mid-session": {
 "full_name": "akrabat/rka-slim-session-middleware",
@@ -5903,6 +5944,10 @@
 "nvidia": {
 "full_name": "NVIDIA/SkillSpector",
 "stars": 24990
+},
+"nvidiaai": {
+"full_name": "DeclanRussell/NvidiaAIDenoiser",
+"stars": 446
 },
 "nvidianim": {
 "full_name": "kinfey/Microsoft-Phi-3-NvidiaNIMWorkshop",
@@ -6434,6 +6479,10 @@
 "full_name": "christopharantony/Personalwebsite",
 "stars": 25
 },
+"personaplex": {
+"full_name": "NVIDIA/personaplex",
+"stars": 12816
+},
 "pewdiepie": {
 "full_name": "pewdiepie-archdaemon/dionysus",
 "stars": 3504
@@ -6712,6 +6761,10 @@
 "full_name": "dsbmac/ProfessionalDevelopment",
 "stars": 6
 },
+"profilestore": {
+"full_name": "MadStudioRoblox/ProfileStore",
+"stars": 394
+},
 "programdata": {
 "full_name": "xavierpuigf/ProgramDataCollection",
 "stars": 4
@@ -6831,6 +6884,10 @@
 "pure-rust": {
 "full_name": "x37v/puredata-rust",
 "stars": 55
+},
+"purge-app": {
+"full_name": "jithin-sabu/purge-app",
+"stars": 2297
 },
 "pymobiledevice3": {
 "full_name": "doronz88/pymobiledevice3",
@@ -7234,6 +7291,18 @@
 "stars": 370306
 },
 "roadmapseries": null,
+"roblox": {
+"full_name": "Roblox/cube",
+"stars": 1395
+},
+"robloxdev": {
+"full_name": "MichaelGoodeaux/RobloxDevKit",
+"stars": 14
+},
+"robloxgames": {
+"full_name": "Roblox-Devs/RobloxGameScraper",
+"stars": 17
+},
 "rohit267": {
 "full_name": "rohit267/cloudflare-ddns-updater",
 "stars": 33
@@ -7744,6 +7813,10 @@
 "full_name": "Robertribbon25/smarttech-hrms",
 "stars": 19
 },
+"smolswarm": {
+"full_name": "UltraInstinct0x/smolswarms",
+"stars": 2
+},
 "smtg-ai": {
 "full_name": "smtg-ai/claude-squad",
 "stars": 9002
@@ -7969,6 +8042,10 @@
 "stockscanner": {
 "full_name": "FarhoudFlair/StockScanner",
 "stars": 8
+},
+"stop-slop": {
+"full_name": "hardikpandya/stop-slop",
+"stars": 19866
 },
 "storage": {
 "full_name": "react-native-async-storage/async-storage",
@@ -8828,9 +8905,17 @@
 "full_name": "Developer-Y/cs-video-courses",
 "stars": 83758
 },
+"video-db": {
+"full_name": "video-db/call.md",
+"stars": 2731
+},
 "video-generation": {
 "full_name": "AlonzoLeeeooo/awesome-video-generation",
 "stars": 797
+},
+"video-shrink": {
+"full_name": "KingMrock/video-shrink",
+"stars": 94
 },
 "video-watermark-rem": {
 "full_name": "xuliang2024/video-watermark-remover",
