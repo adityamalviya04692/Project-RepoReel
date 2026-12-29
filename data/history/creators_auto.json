@@ -1041,9 +1041,9 @@
   "checked": "2026-10-25",
   "followers": 50170,
   "followers_source": "apify",
-  "kept": 10,
+  "kept": 11,
   "repo_reels": 2,
-  "seen": 12,
+  "seen": 13,
   "verified": false
  },
  "cursorhub": {
@@ -1427,6 +1427,17 @@
   "first_seen": "2026-12-05",
   "followers": null,
   "seen": 1
+ },
+ "gaurav.shares": {
+  "business": false,
+  "checked": "2026-12-29",
+  "first_seen": "2026-12-29",
+  "followers": 131350,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
  },
  "gen.z.frame": {
   "first_seen": "2026-12-13",
@@ -2201,24 +2212,26 @@
   "seen": 1
  },
  "lore.of.ai": {
+  "apify_feed": "2026-12-29",
   "business": false,
   "checked": "2026-11-15",
   "first_seen": "2026-11-15",
   "followers": 1338,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 1,
-  "seen": 1,
+  "kept": 7,
+  "repo_reels": 2,
+  "seen": 8,
   "verified": false
  },
  "louis_rlee": {
+  "apify_feed": "2026-12-29",
   "business": false,
   "checked": "2026-10-31",
   "followers": 18206,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "luatech.ia": {
@@ -2227,6 +2240,7 @@
   "seen": 1
  },
  "lukebuilds.ai": {
+  "apify_feed": "2026-12-29",
   "business": false,
   "checked": "2026-12-17",
   "first_seen": "2026-12-17",
@@ -2244,14 +2258,15 @@
   "via": "lukegarvai"
  },
  "lukegarvai": {
+  "apify_feed": "2026-12-29",
   "business": false,
   "checked": "2026-12-08",
   "first_seen": "2026-12-08",
   "followers": 14211,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 2,
+  "seen": 10,
   "verified": false
  },
  "madetoscale2026": {
@@ -2556,9 +2571,9 @@
   "first_seen": "2026-10-24",
   "followers": 716610,
   "followers_source": "apify",
-  "kept": 36,
+  "kept": 37,
   "repo_reels": 12,
-  "seen": 38,
+  "seen": 39,
   "verified": true
  },
  "nicksadler.io": {
@@ -2746,6 +2761,11 @@
   "repo_reels": 0,
   "seen": 1,
   "verified": true
+ },
+ "pietrodrame.ai": {
+  "first_seen": "2026-12-29",
+  "followers": null,
+  "seen": 1
  },
  "placementdrive.in": {
   "first_seen": "2026-11-24",
@@ -3475,6 +3495,17 @@
   "followers": null,
   "seen": 2
  },
+ "sudaisclaude": {
+  "business": false,
+  "checked": "2026-12-29",
+  "first_seen": "2026-12-29",
+  "followers": 4741,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "supermoderno.tv": {
   "business": true,
   "checked": "2026-12-01",
@@ -3762,6 +3793,17 @@
   "checked": "2026-12-25",
   "first_seen": "2026-12-25",
   "followers": 248668,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": true
+ },
+ "theopenstack": {
+  "business": false,
+  "checked": "2026-12-29",
+  "first_seen": "2026-12-29",
+  "followers": 92956,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,

@@ -128,6 +128,10 @@
 "full_name": "barryxc/388ab8c3-0462-43b8-8fff-6bbf27ce323f",
 "stars": 0
 },
+"3blue1brown-style": {
+"full_name": "iqbalatvideogen-png/3blue1brown-style",
+"stars": 0
+},
 "3d-model-anything": {
 "full_name": "wesbos/3d-model-anything",
 "stars": 3244
@@ -357,6 +361,10 @@
 "full_name": "msitarzewski/agency-agents",
 "stars": 163668
 },
+"agency-level": {
+"full_name": "toddwschneider/agency-loan-level",
+"stars": 224
+},
 "agencygrowth": {
 "full_name": "rigocrypto/agencygrowthai",
 "stars": 0
@@ -431,6 +439,10 @@
 "full_name": "treygrainger/ai-powered-search",
 "stars": 417
 },
+"ai-written": {
+"full_name": "HotanLee/Poems-written-by-AI",
+"stars": 9
+},
 "ai2": {
 "full_name": "allenai/ai2thor",
 "stars": 1841
@@ -503,6 +515,10 @@
 "aibuilders": {
 "full_name": "ai-builders/aibuilders-exam-thai-instructions",
 "stars": 6
+},
+"aicareer": {
+"full_name": "linkhui/BuildAICareer",
+"stars": 29
 },
 "aicareers": {
 "full_name": "sumangc14122/aicareersuite",
@@ -677,6 +693,10 @@
 "aimodels": {
 "full_name": "AIModelShare/aimodelshare",
 "stars": 38
+},
+"aimusic": {
+"full_name": "aidaole/AiMusic",
+"stars": 54
 },
 "ainews": {
 "full_name": "AAAI/AINews",
@@ -1262,6 +1282,10 @@
 "full_name": "atinfo/awesome-test-automation",
 "stars": 7244
 },
+"auto-updates": {
+"full_name": "awslabs/aws-automating-security-group-updates",
+"stars": 52
+},
 "auto-zoom": {
 "full_name": "v8hid/infinite-zoom-automatic1111-webui",
 "stars": 670
@@ -1465,6 +1489,10 @@
 "bug": {
 "full_name": "elementalsouls/Claude-BugHunter",
 "stars": 39090
+},
+"bug-hunting": {
+"full_name": "mdpsec/bug-bounty-hunting-prompts",
+"stars": 1187
 },
 "bugbounty": {
 "full_name": "EdOverflow/bugbounty-cheatsheet",
@@ -1673,6 +1701,10 @@
 "stars": 24507
 },
 "censorship-like": null,
+"cert": {
+"full_name": "certbot/certbot",
+"stars": 33397
+},
 "certification": {
 "full_name": "sathishvj/awesome-gcp-certifications",
 "stars": 4501
@@ -2021,6 +2053,10 @@
 "codevisualization": {
 "full_name": "Coiness/CodeVisualization-Client",
 "stars": 1
+},
+"codewiki": {
+"full_name": "FSoft-AI4Code/CodeWiki",
+"stars": 1946
 },
 "codewithme": {
 "full_name": "codewithme/main-curriculum",
@@ -3209,6 +3245,10 @@
 "full_name": "dan1471/FREE-openai-api-keys",
 "stars": 5965
 },
+"f2": {
+"full_name": "antvis/F2",
+"stars": 7992
+},
 "fable": {
 "full_name": "fable-compiler/Fable",
 "stars": 3159
@@ -3357,6 +3397,10 @@
 "five-axis": {
 "full_name": "caozenghuan/Five-AXIS",
 "stars": 7
+},
+"five-key": {
+"full_name": "JaredScar/Fivem-Keybase-Anticheat",
+"stars": 6
 },
 "flat-lays": null,
 "flighttracker": {
@@ -3720,6 +3764,15 @@
 "futuretech": {
 "full_name": "Roxonn-FutureTech/Roxonn-Platform",
 "stars": 24
+},
+"fy22": {
+"full_name": "team-tier4-FY22/autoware.robotaxi",
+"stars": 3
+},
+"fy22-fy24": null,
+"fy24": {
+"full_name": "anchals0915/Wipro-TalentNext-FY24_25",
+"stars": 6
 },
 "fypage": {
 "full_name": "SP23-BSE-106/fypagent",
@@ -5720,6 +5773,10 @@
 "full_name": "musescore/MuseScore",
 "stars": 15320
 },
+"musicproducer": {
+"full_name": "kumarbrajesh06808-ctrl/musicproducers",
+"stars": 1
+},
 "n-templates": {
 "full_name": "enescingoz/awesome-n8n-templates",
 "stars": 26786
@@ -6165,6 +6222,7 @@
 "full_name": "opencv/opencv_contrib",
 "stars": 10222
 },
+"opendl-compatible": null,
 "opengymfreadme": null,
 "openhardware": {
 "full_name": "openhardwaremonitor/openhardwaremonitor",
@@ -7005,6 +7063,10 @@
 "full_name": "rust-embedded/rust-raspberrypi-OS-tutorials",
 "stars": 14746
 },
+"rate-limite": {
+"full_name": "animir/node-rate-limiter-flexible",
+"stars": 3615
+},
 "rate-limiting": {
 "full_name": "danharrin/livewire-rate-limiting",
 "stars": 407
@@ -7012,6 +7074,10 @@
 "ray-lea": {
 "full_name": "Ray-lea/Argus",
 "stars": 25235
+},
+"re-check": {
+"full_name": "lmc999/RegionRestrictionCheck",
+"stars": 5186
 },
 "re-edit": {
 "full_name": "unlayer/react-email-editor",
@@ -7138,6 +7204,10 @@
 "reelsindia": {
 "full_name": "RAJESH2003232/ReelsIndia",
 "stars": 0
+},
+"refactoring": {
+"full_name": "emilybache/GildedRose-Refactoring-Kata",
+"stars": 4344
 },
 "refusal-test": {
 "full_name": "rjmacleod/erp-refusal-test",
@@ -7702,6 +7772,10 @@
 "full_name": "Anil-matcha/AI-Youtube-Shorts-Generator",
 "stars": 5703
 },
+"shotcraft": {
+"full_name": "Vincentwei1021/video-shotcraft",
+"stars": 29750
+},
 "showerror": {
 "full_name": "VeroFess/ShowError",
 "stars": 7
@@ -7922,6 +7996,10 @@
 "full_name": "CrazyTim/spin-wheel",
 "stars": 351
 },
+"spot-on": {
+"full_name": "raywo/MMM-NowPlayingOnSpotify",
+"stars": 209
+},
 "sql-data-analysis-and-visualization-projects": {
 "full_name": "ptyadana/SQL-Data-Analysis-and-Visualization-Projects",
 "stars": 1846
@@ -8034,6 +8112,10 @@
 "stockmarket": {
 "full_name": "philipplackner/StockMarketApp",
 "stars": 194
+},
+"stockmarketindia": {
+"full_name": "billburr958/StockMarketIndia",
+"stars": 1
 },
 "stocks": {
 "full_name": "StockSharp/StockSharp",
@@ -8404,6 +8486,10 @@
 "telugumotivation": null,
 "telugureels": null,
 "telugustudents": null,
+"tensorflow": {
+"full_name": "tensorflow/tensorflow",
+"stars": 200443
+},
 "terminal-bench": {
 "full_name": "harbor-framework/terminal-bench-1",
 "stars": 2606
@@ -8601,6 +8687,10 @@
 "full_name": "YiiGuxing/TranslationPlugin",
 "stars": 11868
 },
+"tree": {
+"full_name": "tree-sitter/tree-sitter",
+"stars": 27882
+},
 "trellis2": {
 "full_name": "visualbruno/ComfyUI-Trellis2",
 "stars": 882
@@ -8750,6 +8840,10 @@
 "univer": {
 "full_name": "jwasham/coding-interview-university",
 "stars": 365788
+},
+"untangle-codebase": {
+"full_name": "Mrsavage92/codebase-untangler",
+"stars": 17
 },
 "upcode": {
 "full_name": "Srivaths-P/UpCode",
@@ -9223,6 +9317,10 @@
 "full_name": "websiteinspiration/SolanaProject-frontend",
 "stars": 1
 },
+"websiteoptimization": {
+"full_name": "eduffner/WebsiteOptimization",
+"stars": 1
+},
 "websites": {
 "full_name": "sdmg15/Best-websites-a-programmer-should-visit",
 "stars": 76127
@@ -9250,6 +9348,10 @@
 "well-written": {
 "full_name": "dhamaniasad/well-written-docs",
 "stars": 6
+},
+"what": {
+"full_name": "alex/what-happens-when",
+"stars": 43530
 },
 "whatsapp": {
 "full_name": "wwebjs/whatsapp-web.js",
