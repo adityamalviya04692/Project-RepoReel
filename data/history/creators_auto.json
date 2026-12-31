@@ -1009,14 +1009,15 @@
   "verified": false
  },
  "codexsecura": {
+  "apify_feed": "2026-12-31",
   "business": false,
   "checked": "2026-12-30",
   "first_seen": "2026-12-30",
   "followers": 57762,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 8,
   "verified": false
  },
  "codexx.02": {
@@ -1047,14 +1048,15 @@
   "verified": false
  },
  "cookin.code": {
+  "apify_feed": "2026-12-31",
   "business": true,
   "checked": "2026-12-30",
   "first_seen": "2026-12-30",
   "followers": 21519,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 8,
   "verified": false
  },
  "cracked.artificial": {
@@ -1317,14 +1319,15 @@
   "verified": false
  },
  "emricbuilds": {
+  "apify_feed": "2026-12-31",
   "business": false,
   "checked": "2026-12-30",
   "first_seen": "2026-12-30",
   "followers": 6044,
   "followers_source": "apify",
-  "kept": 2,
+  "kept": 3,
   "repo_reels": 0,
-  "seen": 2,
+  "seen": 10,
   "verified": false
  },
  "engineerchirag": {
@@ -3013,9 +3016,9 @@
   "first_seen": "2026-12-27",
   "followers": 35694,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 2,
   "verified": false
  },
  "refaelleviii": {

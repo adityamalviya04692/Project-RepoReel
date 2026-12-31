@@ -4197,6 +4197,14 @@
 "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
 "stars": 278
 },
+"gta6_setup": {
+"full_name": "BrianJr03/gta6-vimodloader-setup-ps5",
+"stars": 1
+},
+"gta6pc": {
+"full_name": "YunxiRamito/GTA6PC-PortTracker",
+"stars": 8
+},
 "gtavi": {
 "full_name": "umautobots/GTAVisionExport",
 "stars": 137
@@ -7241,6 +7249,7 @@
 "full_name": "RAJESH2003232/ReelsIndia",
 "stars": 0
 },
+"reelsuniversity": null,
 "refactoring": {
 "full_name": "emilybache/GildedRose-Refactoring-Kata",
 "stars": 4344
@@ -7673,6 +7682,10 @@
 "securityaudit": {
 "full_name": "zouvier/SecurityAuditSearch",
 "stars": 6
+},
+"securitybrief": {
+"full_name": "securitybrief/securitybrief.github.io",
+"stars": 0
 },
 "self-asked": null,
 "self-contained": {
@@ -8360,6 +8373,10 @@
 "full_name": "tailscale/tailscale",
 "stars": 38827
 },
+"take-two": {
+"full_name": "Call-for-Code-for-Racial-Justice/TakeTwo",
+"stars": 27
+},
 "talkwithrk": null,
 "tanger": {
 "full_name": "nileane/TangerineUI-for-Mastodon",
@@ -8368,6 +8385,10 @@
 "targets.": {
 "full_name": "arkadiyt/bounty-targets-data",
 "stars": 3983
+},
+"task": {
+"full_name": "chenfei-wu/TaskMatrix",
+"stars": 33836
 },
 "taskmaster": {
 "full_name": "anombyte93/prd-taskmaster",
@@ -8483,6 +8504,10 @@
 },
 "techskills": {
 "full_name": "debabratasaha-dev/techskills",
+"stars": 10
+},
+"techspot": {
+"full_name": "techspotbr/Techspot_Brcustomer",
 "stars": 10
 },
 "techstack": {
@@ -8738,6 +8763,10 @@
 "translation": {
 "full_name": "YiiGuxing/TranslationPlugin",
 "stars": 11868
+},
+"translator": {
+"full_name": "nextai-translator/nextai-translator",
+"stars": 25151
 },
 "tree": {
 "full_name": "tree-sitter/tree-sitter",
