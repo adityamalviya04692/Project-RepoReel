@@ -269,6 +269,10 @@
 "full_name": "QAQLeonard/a7c2-tools",
 "stars": 1439
 },
+"a8": {
+"full_name": "lewisstephanie1997/universal-audio-studer-a800",
+"stars": 636
+},
 "a95": {
 "full_name": "corestaq/A95X-Linux-BuildEnv",
 "stars": 35
@@ -1012,6 +1016,10 @@
 "androidonly": {
 "full_name": "RHUBois08/androidonlyebida",
 "stars": 0
+},
+"androidtricks": {
+"full_name": "cashow/AndroidTricks",
+"stars": 15
 },
 "androidtv": {
 "full_name": "jellyfin/jellyfin-androidtv",
@@ -6666,6 +6674,10 @@
 "full_name": "divya-vewall/PlacementReady",
 "stars": 1
 },
+"placements": {
+"full_name": "riti2409/Resources-for-preparation-Of-Placements",
+"stars": 3760
+},
 "placementseason": {
 "full_name": "GowthamJaga/PlacementSeason",
 "stars": 0
@@ -7764,6 +7776,10 @@
 "serpapi": {
 "full_name": "serpapi/awesome-seo-tools",
 "stars": 1171
+},
+"server": {
+"full_name": "punkpeye/awesome-mcp-servers",
+"stars": 99800
 },
 "server-first": {
 "full_name": "BrentOzarULTD/SQL-Server-First-Responder-Kit",
@@ -9470,6 +9486,14 @@
 "full_name": "karthik558/WindowsLinuxConfig",
 "stars": 17
 },
+"windowsonandroid": {
+"full_name": "matei9/WindowsOnAndroid",
+"stars": 27
+},
+"windowsphone": {
+"full_name": "jovanovski/windowsphonelauncher",
+"stars": 74
+},
 "windowstips": {
 "full_name": "awitwicki/WindowsTips",
 "stars": 5
@@ -9477,6 +9501,14 @@
 "windowstools": {
 "full_name": "antatura/WindowsTools",
 "stars": 54
+},
+"windroid": {
+"full_name": "WindySha/WinDroid",
+"stars": 1383
+},
+"windysha": {
+"full_name": "WindySha/Xpatch",
+"stars": 3075
 },
 "wio8e": null,
 "wireless-0": {

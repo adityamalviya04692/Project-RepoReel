@@ -1956,7 +1956,7 @@
   "followers": 11836,
   "followers_source": "apify",
   "kept": 3,
-  "repo_reels": 0,
+  "repo_reels": 1,
   "seen": 9,
   "verified": true
  },
@@ -2346,13 +2346,14 @@
   "seen": 1
  },
  "marketinginanutshell1": {
+  "apify_feed": "2027-01-01",
   "business": true,
   "checked": "2026-11-14",
   "followers": 408,
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "marketinglobalseoia": {
@@ -2392,25 +2393,27 @@
   "via": "nateherkai"
  },
  "maxjohnscn": {
+  "apify_feed": "2027-01-01",
   "business": false,
   "checked": "2026-10-28",
   "first_seen": "2026-10-24",
   "followers": 53080,
   "followers_source": "apify",
-  "kept": 3,
+  "kept": 5,
   "repo_reels": 0,
-  "seen": 3,
+  "seen": 11,
   "verified": true
  },
  "mbdigital.ai": {
+  "apify_feed": "2027-01-01",
   "business": false,
   "checked": "2026-12-25",
   "first_seen": "2026-12-25",
   "followers": 4010,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "mdimran.py": {
@@ -3310,6 +3313,11 @@
   "followers": null,
   "seen": 1
  },
+ "shafiquebuilds": {
+  "first_seen": "2027-01-01",
+  "followers": null,
+  "seen": 1
+ },
  "shanir.ai": {
   "first_seen": "2026-10-31",
   "followers": null,
@@ -3618,6 +3626,17 @@
   "first_seen": "2026-12-05",
   "followers": null,
   "seen": 1
+ },
+ "techbabetalks": {
+  "business": false,
+  "checked": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "followers": 11632,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
  },
  "techinsixty": {
   "business": false,
