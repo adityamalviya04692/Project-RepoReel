@@ -785,9 +785,9 @@
   "first_seen": "2026-12-14",
   "followers": 9313,
   "followers_source": "apify",
-  "kept": 4,
+  "kept": 5,
   "repo_reels": 0,
-  "seen": 4,
+  "seen": 5,
   "verified": false
  },
  "botsgone.wild": {
@@ -1030,6 +1030,17 @@
   "followers": null,
   "seen": 1
  },
+ "coding_elf": {
+  "business": false,
+  "checked": "2027-01-02",
+  "first_seen": "2027-01-02",
+  "followers": 118465,
+  "followers_source": "apify",
+  "kept": 1,
+  "repo_reels": 0,
+  "seen": 1,
+  "verified": false
+ },
  "computer__hub": {
   "first_seen": "2026-11-10",
   "followers": null,
@@ -1130,6 +1141,11 @@
   "seen": 9,
   "verified": false
  },
+ "daniknows.ia": {
+  "first_seen": "2027-01-02",
+  "followers": null,
+  "seen": 1
+ },
  "darveloff": {
   "apify_feed": "2026-12-08",
   "business": false,
@@ -1208,6 +1224,11 @@
   "repo_reels": 0,
   "seen": 9,
   "verified": false
+ },
+ "diego.scendit": {
+  "first_seen": "2027-01-02",
+  "followers": null,
+  "seen": 1
  },
  "difathenextlevel": {
   "first_seen": "2026-12-05",
@@ -2306,6 +2327,11 @@
   "seen": 10,
   "verified": false
  },
+ "lynxstudiosbcn": {
+  "first_seen": "2027-01-02",
+  "followers": null,
+  "seen": 1
+ },
  "madetoscale2026": {
   "first_seen": "2026-10-27",
   "followers": null,
@@ -2326,6 +2352,11 @@
  "mahemas.ai": {
   "first_seen": "2026-10-23",
   "kept": 0,
+  "seen": 1
+ },
+ "manohin_nocode": {
+  "first_seen": "2027-01-02",
+  "followers": null,
   "seen": 1
  },
  "marc.kaz": {
@@ -2363,6 +2394,11 @@
  },
  "marketswithsanjeevv": {
   "first_seen": "2026-12-19",
+  "followers": null,
+  "seen": 1
+ },
+ "martivegara.yt": {
+  "first_seen": "2027-01-02",
   "followers": null,
   "seen": 1
  },
@@ -2437,14 +2473,15 @@
   "seen": 1
  },
  "mobileappdaily_": {
+  "apify_feed": "2027-01-02",
   "business": false,
   "checked": "2026-12-10",
   "first_seen": "2026-12-10",
   "followers": 312175,
   "followers_source": "apify",
-  "kept": 1,
-  "repo_reels": 0,
-  "seen": 1,
+  "kept": 2,
+  "repo_reels": 1,
+  "seen": 9,
   "verified": false
  },
  "mobonews": {
@@ -2453,17 +2490,19 @@
   "seen": 1
  },
  "moeeztech_ai": {
+  "apify_feed": "2027-01-02",
   "business": false,
   "checked": "2026-11-10",
   "first_seen": "2026-11-10",
   "followers": 30757,
   "followers_source": "apify",
-  "kept": 1,
+  "kept": 2,
   "repo_reels": 1,
-  "seen": 1,
+  "seen": 9,
   "verified": true
  },
  "morensaraev": {
+  "apify_feed": "2027-01-02",
   "business": false,
   "checked": "2026-11-28",
   "first_seen": "2026-11-28",
@@ -2480,6 +2519,7 @@
   "seen": 1
  },
  "motionreel.dev": {
+  "apify_feed": "2027-01-02",
   "business": false,
   "checked": "2026-11-11",
   "first_seen": "2026-11-11",
@@ -2487,7 +2527,7 @@
   "followers_source": "apify",
   "kept": 1,
   "repo_reels": 0,
-  "seen": 1,
+  "seen": 9,
   "verified": false
  },
  "mouredev": {

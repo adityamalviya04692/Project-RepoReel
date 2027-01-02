@@ -1839,6 +1839,10 @@
 "full_name": "letta-ai/claude-subconscious",
 "stars": 2925
 },
+"claude-token-efficient": {
+"full_name": "drona23/claude-token-efficient",
+"stars": 6415
+},
 "claude-x-jev-skill": null,
 "claude3": {
 "full_name": "firecrawl/claude37TrendFinder",
@@ -2094,6 +2098,10 @@
 "full_name": "fastlion5857-1k7ob/deliverable-focused-coding-practice",
 "stars": 13
 },
+"coding_elf": {
+"full_name": "laurapdec/CodingElf",
+"stars": 1
+},
 "codingagent": {
 "full_name": "tndata/CodingAgentExplorer",
 "stars": 53
@@ -2127,9 +2135,17 @@
 "stars": 0
 },
 "codinghumor": null,
+"codingideas": {
+"full_name": "JannesT3011/CodingIdeas",
+"stars": 1
+},
 "codinginterview": {
 "full_name": "zhedahht/CodingInterviewChinese2",
 "stars": 5411
+},
+"codingisfun": {
+"full_name": "SGOD-01/codingisfun",
+"stars": 1
 },
 "codingjourney": {
 "full_name": "LaurierCS/CodingJourney",
@@ -3272,6 +3288,10 @@
 "f2": {
 "full_name": "antvis/F2",
 "stars": 7992
+},
+"f9": {
+"full_name": "f9micro/f9-kernel",
+"stars": 772
 },
 "fable": {
 "full_name": "fable-compiler/Fable",
@@ -5043,6 +5063,10 @@
 "full_name": "pcottle/learnGitBranching",
 "stars": 34175
 },
+"learnhowtocode": {
+"full_name": "wbnns/learnhowtocode",
+"stars": 8
+},
 "learning": {
 "full_name": "practical-tutorials/project-based-learning",
 "stars": 289393
@@ -5817,6 +5841,10 @@
 "full_name": "musescore/MuseScore",
 "stars": 15320
 },
+"musicapp": {
+"full_name": "SEAbdulbasit/MusicApp-KMP",
+"stars": 1215
+},
 "musicproducer": {
 "full_name": "kumarbrajesh06808-ctrl/musicproducers",
 "stars": 1
@@ -5947,6 +5975,7 @@
 "full_name": "NiazMorshed2007/reanimate",
 "stars": 3839
 },
+"niches-gooo": null,
 "ninety-seven": {
 "full_name": "sasansafari/Ninety-seven-things",
 "stars": 352
@@ -7023,6 +7052,10 @@
 "full_name": "atilsamancioglu/PythonForDataScienceNotebooks",
 "stars": 920
 },
+"pythonprogramming": {
+"full_name": "microsoft/PythonProgrammingPuzzles",
+"stars": 999
+},
 "pythonprojects": {
 "full_name": "thegeekyb0y/pythonprojects",
 "stars": 226
@@ -7699,6 +7732,10 @@
 "full_name": "securitybrief/securitybrief.github.io",
 "stars": 0
 },
+"see-through": {
+"full_name": "shitagaki-lab/see-through",
+"stars": 6586
+},
 "self-asked": null,
 "self-contained": {
 "full_name": "tpapastylianou/self-contained-runnable-python-package-template",
@@ -8072,6 +8109,10 @@
 "spot-on": {
 "full_name": "raywo/MMM-NowPlayingOnSpotify",
 "stars": 209
+},
+"spotify": {
+"full_name": "spotDL/spotify-downloader",
+"stars": 27423
 },
 "sql-data-analysis-and-visualization-projects": {
 "full_name": "ptyadana/SQL-Data-Analysis-and-Visualization-Projects",
